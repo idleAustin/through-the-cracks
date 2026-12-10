@@ -1,12 +1,12 @@
 [
   {
     "name": "Todd Snider",
-    "totalPlays": 308,
+    "totalPlays": 310,
     "uniqueSongs": 192,
     "uniqueAlbums": 59,
-    "episodeCount": 260,
+    "episodeCount": 262,
     "firstAppearance": "2013-09-04",
-    "lastAppearance": "2026-11-07"
+    "lastAppearance": "2026-12-05"
   },
   {
     "name": "Bob Dylan",
@@ -28,12 +28,12 @@
   },
   {
     "name": "Jim Lauderdale",
-    "totalPlays": 214,
+    "totalPlays": 215,
     "uniqueSongs": 112,
-    "uniqueAlbums": 34,
-    "episodeCount": 212,
+    "uniqueAlbums": 35,
+    "episodeCount": 213,
     "firstAppearance": "2013-08-15",
-    "lastAppearance": "2026-10-07"
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "John Prine",
@@ -73,48 +73,48 @@
   },
   {
     "name": "Bonnie Raitt",
-    "totalPlays": 177,
-    "uniqueSongs": 87,
+    "totalPlays": 179,
+    "uniqueSongs": 89,
     "uniqueAlbums": 24,
-    "episodeCount": 177,
+    "episodeCount": 179,
     "firstAppearance": "2013-07-20",
-    "lastAppearance": "2026-08-15"
-  },
-  {
-    "name": "Rodney Crowell",
-    "totalPlays": 175,
-    "uniqueSongs": 86,
-    "uniqueAlbums": 32,
-    "episodeCount": 174,
-    "firstAppearance": "2013-08-15",
-    "lastAppearance": "2026-10-14"
+    "lastAppearance": "2026-12-05"
   },
   {
     "name": "Dan Montgomery",
-    "totalPlays": 173,
-    "uniqueSongs": 62,
+    "totalPlays": 177,
+    "uniqueSongs": 63,
     "uniqueAlbums": 26,
-    "episodeCount": 171,
+    "episodeCount": 175,
     "firstAppearance": "2013-07-24",
-    "lastAppearance": "2026-11-07"
+    "lastAppearance": "2026-12-05"
+  },
+  {
+    "name": "Rodney Crowell",
+    "totalPlays": 176,
+    "uniqueSongs": 86,
+    "uniqueAlbums": 32,
+    "episodeCount": 175,
+    "firstAppearance": "2013-08-15",
+    "lastAppearance": "2026-11-18"
   },
   {
     "name": "Joan Osborne",
-    "totalPlays": 168,
-    "uniqueSongs": 80,
-    "uniqueAlbums": 14,
-    "episodeCount": 167,
+    "totalPlays": 171,
+    "uniqueSongs": 81,
+    "uniqueAlbums": 15,
+    "episodeCount": 170,
     "firstAppearance": "2013-07-27",
-    "lastAppearance": "2026-10-07"
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Eilen Jewell",
-    "totalPlays": 164,
-    "uniqueSongs": 57,
+    "totalPlays": 165,
+    "uniqueSongs": 58,
     "uniqueAlbums": 18,
-    "episodeCount": 164,
+    "episodeCount": 165,
     "firstAppearance": "2013-08-15",
-    "lastAppearance": "2026-10-31"
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Will Kimbrough",
@@ -153,6 +153,15 @@
     "lastAppearance": "2026-10-28"
   },
   {
+    "name": "Bruce Cockburn",
+    "totalPlays": 140,
+    "uniqueSongs": 63,
+    "uniqueAlbums": 19,
+    "episodeCount": 140,
+    "firstAppearance": "2013-07-27",
+    "lastAppearance": "2026-12-05"
+  },
+  {
     "name": "Shelby Lynne",
     "totalPlays": 140,
     "uniqueSongs": 65,
@@ -162,22 +171,13 @@
     "lastAppearance": "2026-09-05"
   },
   {
-    "name": "Bruce Cockburn",
+    "name": "Keith Sykes",
     "totalPlays": 138,
     "uniqueSongs": 62,
-    "uniqueAlbums": 19,
-    "episodeCount": 138,
-    "firstAppearance": "2013-07-27",
-    "lastAppearance": "2026-10-21"
-  },
-  {
-    "name": "Keith Sykes",
-    "totalPlays": 136,
-    "uniqueSongs": 62,
     "uniqueAlbums": 23,
-    "episodeCount": 135,
+    "episodeCount": 137,
     "firstAppearance": "2013-07-20",
-    "lastAppearance": "2026-10-17"
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Rosanne Cash",
@@ -190,12 +190,30 @@
   },
   {
     "name": "Emmylou Harris",
-    "totalPlays": 131,
+    "totalPlays": 132,
     "uniqueSongs": 61,
     "uniqueAlbums": 29,
-    "episodeCount": 128,
+    "episodeCount": 129,
     "firstAppearance": "2013-07-24",
-    "lastAppearance": "2026-09-02"
+    "lastAppearance": "2026-11-25"
+  },
+  {
+    "name": "Mary Gauthier",
+    "totalPlays": 132,
+    "uniqueSongs": 53,
+    "uniqueAlbums": 20,
+    "episodeCount": 132,
+    "firstAppearance": "2013-06-29",
+    "lastAppearance": "2026-11-28"
+  },
+  {
+    "name": "Kim Richey",
+    "totalPlays": 131,
+    "uniqueSongs": 39,
+    "uniqueAlbums": 13,
+    "episodeCount": 131,
+    "firstAppearance": "2013-06-22",
+    "lastAppearance": "2026-12-02"
   },
   {
     "name": "Over The Rhine",
@@ -207,22 +225,13 @@
     "lastAppearance": "2026-10-07"
   },
   {
-    "name": "Kim Richey",
-    "totalPlays": 130,
-    "uniqueSongs": 39,
-    "uniqueAlbums": 13,
-    "episodeCount": 130,
-    "firstAppearance": "2013-06-22",
-    "lastAppearance": "2026-07-22"
-  },
-  {
-    "name": "Mary Gauthier",
+    "name": "Aimee Mann",
     "totalPlays": 130,
     "uniqueSongs": 52,
-    "uniqueAlbums": 20,
+    "uniqueAlbums": 19,
     "episodeCount": 130,
-    "firstAppearance": "2013-06-29",
-    "lastAppearance": "2026-11-07"
+    "firstAppearance": "2013-07-24",
+    "lastAppearance": "2026-11-28"
   },
   {
     "name": "Richard Thompson",
@@ -234,22 +243,31 @@
     "lastAppearance": "2026-10-03"
   },
   {
-    "name": "Aimee Mann",
-    "totalPlays": 129,
-    "uniqueSongs": 52,
-    "uniqueAlbums": 19,
-    "episodeCount": 129,
-    "firstAppearance": "2013-07-24",
-    "lastAppearance": "2026-07-25"
-  },
-  {
     "name": "Grace Askew",
-    "totalPlays": 128,
+    "totalPlays": 129,
     "uniqueSongs": 39,
     "uniqueAlbums": 11,
-    "episodeCount": 128,
+    "episodeCount": 129,
     "firstAppearance": "2013-06-22",
-    "lastAppearance": "2026-07-29"
+    "lastAppearance": "2026-12-09"
+  },
+  {
+    "name": "Shannon McNally",
+    "totalPlays": 129,
+    "uniqueSongs": 51,
+    "uniqueAlbums": 13,
+    "episodeCount": 129,
+    "firstAppearance": "2013-07-06",
+    "lastAppearance": "2026-12-09"
+  },
+  {
+    "name": "Cory Branan",
+    "totalPlays": 128,
+    "uniqueSongs": 48,
+    "uniqueAlbums": 18,
+    "episodeCount": 127,
+    "firstAppearance": "2013-07-31",
+    "lastAppearance": "2026-12-05"
   },
   {
     "name": "Mark Edgar Stuart",
@@ -259,15 +277,6 @@
     "episodeCount": 128,
     "firstAppearance": "2013-06-29",
     "lastAppearance": "2026-09-26"
-  },
-  {
-    "name": "Shannon McNally",
-    "totalPlays": 126,
-    "uniqueSongs": 51,
-    "uniqueAlbums": 13,
-    "episodeCount": 126,
-    "firstAppearance": "2013-07-06",
-    "lastAppearance": "2026-11-11"
   },
   {
     "name": "Tedeschi Trucks Band",
@@ -288,6 +297,24 @@
     "lastAppearance": "2026-10-21"
   },
   {
+    "name": "Garrison Starr",
+    "totalPlays": 124,
+    "uniqueSongs": 53,
+    "uniqueAlbums": 18,
+    "episodeCount": 124,
+    "firstAppearance": "2013-09-04",
+    "lastAppearance": "2026-12-02"
+  },
+  {
+    "name": "Lynn Miles",
+    "totalPlays": 123,
+    "uniqueSongs": 52,
+    "uniqueAlbums": 16,
+    "episodeCount": 123,
+    "firstAppearance": "2013-07-27",
+    "lastAppearance": "2026-12-05"
+  },
+  {
     "name": "Shawn Colvin",
     "totalPlays": 123,
     "uniqueSongs": 48,
@@ -295,24 +322,6 @@
     "episodeCount": 123,
     "firstAppearance": "2013-07-24",
     "lastAppearance": "2026-10-10"
-  },
-  {
-    "name": "Cory Branan",
-    "totalPlays": 122,
-    "uniqueSongs": 46,
-    "uniqueAlbums": 18,
-    "episodeCount": 121,
-    "firstAppearance": "2013-07-31",
-    "lastAppearance": "2026-11-11"
-  },
-  {
-    "name": "Garrison Starr",
-    "totalPlays": 122,
-    "uniqueSongs": 53,
-    "uniqueAlbums": 18,
-    "episodeCount": 122,
-    "firstAppearance": "2013-09-04",
-    "lastAppearance": "2026-11-04"
   },
   {
     "name": "Donna The Buffalo",
@@ -324,13 +333,13 @@
     "lastAppearance": "2026-09-16"
   },
   {
-    "name": "Lynn Miles",
-    "totalPlays": 121,
-    "uniqueSongs": 52,
-    "uniqueAlbums": 16,
-    "episodeCount": 121,
-    "firstAppearance": "2013-07-27",
-    "lastAppearance": "2026-06-24"
+    "name": "Ray Wylie Hubbard",
+    "totalPlays": 120,
+    "uniqueSongs": 66,
+    "uniqueAlbums": 20,
+    "episodeCount": 120,
+    "firstAppearance": "2013-08-28",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Amy LaVere",
@@ -369,13 +378,22 @@
     "lastAppearance": "2026-09-09"
   },
   {
-    "name": "Ray Wylie Hubbard",
+    "name": "Ruthie Foster",
     "totalPlays": 119,
-    "uniqueSongs": 66,
-    "uniqueAlbums": 20,
+    "uniqueSongs": 56,
+    "uniqueAlbums": 8,
     "episodeCount": 119,
-    "firstAppearance": "2013-08-28",
-    "lastAppearance": "2026-11-11"
+    "firstAppearance": "2013-09-04",
+    "lastAppearance": "2026-11-25"
+  },
+  {
+    "name": "Chris Smither",
+    "totalPlays": 118,
+    "uniqueSongs": 54,
+    "uniqueAlbums": 15,
+    "episodeCount": 118,
+    "firstAppearance": "2013-11-20",
+    "lastAppearance": "2026-11-14"
   },
   {
     "name": "Madeleine Peyroux",
@@ -387,6 +405,15 @@
     "lastAppearance": "2026-09-12"
   },
   {
+    "name": "Valerie June",
+    "totalPlays": 118,
+    "uniqueSongs": 47,
+    "uniqueAlbums": 13,
+    "episodeCount": 118,
+    "firstAppearance": "2013-06-29",
+    "lastAppearance": "2026-11-21"
+  },
+  {
     "name": "Alejandro Escovedo",
     "totalPlays": 117,
     "uniqueSongs": 58,
@@ -396,31 +423,13 @@
     "lastAppearance": "2026-08-08"
   },
   {
-    "name": "Chris Smither",
-    "totalPlays": 117,
-    "uniqueSongs": 54,
-    "uniqueAlbums": 15,
-    "episodeCount": 117,
-    "firstAppearance": "2013-11-20",
-    "lastAppearance": "2026-10-21"
-  },
-  {
-    "name": "Ruthie Foster",
-    "totalPlays": 117,
-    "uniqueSongs": 55,
-    "uniqueAlbums": 8,
-    "episodeCount": 117,
-    "firstAppearance": "2013-09-04",
-    "lastAppearance": "2026-10-10"
-  },
-  {
-    "name": "Valerie June",
-    "totalPlays": 117,
-    "uniqueSongs": 47,
-    "uniqueAlbums": 13,
-    "episodeCount": 117,
-    "firstAppearance": "2013-06-29",
-    "lastAppearance": "2026-10-28"
+    "name": "The Jayhawks",
+    "totalPlays": 116,
+    "uniqueSongs": 52,
+    "uniqueAlbums": 10,
+    "episodeCount": 116,
+    "firstAppearance": "2013-08-28",
+    "lastAppearance": "2026-11-14"
   },
   {
     "name": "Loudon Wainwright III",
@@ -432,13 +441,22 @@
     "lastAppearance": "2026-10-28"
   },
   {
-    "name": "The Jayhawks",
+    "name": "Ted Horrell & The Monday Night Card",
     "totalPlays": 115,
-    "uniqueSongs": 52,
-    "uniqueAlbums": 10,
+    "uniqueSongs": 44,
+    "uniqueAlbums": 7,
     "episodeCount": 115,
-    "firstAppearance": "2013-08-28",
-    "lastAppearance": "2026-10-07"
+    "firstAppearance": "2015-07-11",
+    "lastAppearance": "2026-12-09"
+  },
+  {
+    "name": "Van Morrison",
+    "totalPlays": 115,
+    "uniqueSongs": 60,
+    "uniqueAlbums": 20,
+    "episodeCount": 115,
+    "firstAppearance": "2013-07-13",
+    "lastAppearance": "2026-11-28"
   },
   {
     "name": "Joe Henry",
@@ -468,22 +486,40 @@
     "lastAppearance": "2026-08-29"
   },
   {
-    "name": "Ted Horrell & The Monday Night Card",
+    "name": "Toni Price",
     "totalPlays": 114,
-    "uniqueSongs": 44,
-    "uniqueAlbums": 7,
-    "episodeCount": 114,
-    "firstAppearance": "2015-07-11",
-    "lastAppearance": "2026-10-28"
+    "uniqueSongs": 45,
+    "uniqueAlbums": 13,
+    "episodeCount": 112,
+    "firstAppearance": "2013-07-24",
+    "lastAppearance": "2026-12-09"
   },
   {
-    "name": "Van Morrison",
-    "totalPlays": 114,
-    "uniqueSongs": 60,
-    "uniqueAlbums": 20,
-    "episodeCount": 114,
-    "firstAppearance": "2013-07-13",
-    "lastAppearance": "2026-08-12"
+    "name": "Allison Moorer",
+    "totalPlays": 113,
+    "uniqueSongs": 43,
+    "uniqueAlbums": 11,
+    "episodeCount": 113,
+    "firstAppearance": "2013-08-03",
+    "lastAppearance": "2026-11-25"
+  },
+  {
+    "name": "Hayes Carll",
+    "totalPlays": 113,
+    "uniqueSongs": 49,
+    "uniqueAlbums": 13,
+    "episodeCount": 113,
+    "firstAppearance": "2013-09-18",
+    "lastAppearance": "2026-11-25"
+  },
+  {
+    "name": "John Hiatt",
+    "totalPlays": 113,
+    "uniqueSongs": 56,
+    "uniqueAlbums": 22,
+    "episodeCount": 113,
+    "firstAppearance": "2013-09-28",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Nanci Griffith",
@@ -513,24 +549,6 @@
     "lastAppearance": "2026-09-30"
   },
   {
-    "name": "Allison Moorer",
-    "totalPlays": 112,
-    "uniqueSongs": 43,
-    "uniqueAlbums": 11,
-    "episodeCount": 112,
-    "firstAppearance": "2013-08-03",
-    "lastAppearance": "2026-11-07"
-  },
-  {
-    "name": "Hayes Carll",
-    "totalPlays": 112,
-    "uniqueSongs": 49,
-    "uniqueAlbums": 13,
-    "episodeCount": 112,
-    "firstAppearance": "2013-09-18",
-    "lastAppearance": "2026-09-12"
-  },
-  {
     "name": "Kate Campbell",
     "totalPlays": 112,
     "uniqueSongs": 43,
@@ -540,13 +558,13 @@
     "lastAppearance": "2026-10-17"
   },
   {
-    "name": "Toni Price",
+    "name": "Randall Bramblett",
     "totalPlays": 112,
-    "uniqueSongs": 44,
-    "uniqueAlbums": 13,
-    "episodeCount": 110,
-    "firstAppearance": "2013-07-24",
-    "lastAppearance": "2026-08-15"
+    "uniqueSongs": 54,
+    "uniqueAlbums": 7,
+    "episodeCount": 112,
+    "firstAppearance": "2013-06-22",
+    "lastAppearance": "2026-11-18"
   },
   {
     "name": "Guy Clark",
@@ -558,15 +576,6 @@
     "lastAppearance": "2026-10-10"
   },
   {
-    "name": "John Hiatt",
-    "totalPlays": 111,
-    "uniqueSongs": 55,
-    "uniqueAlbums": 22,
-    "episodeCount": 111,
-    "firstAppearance": "2013-09-28",
-    "lastAppearance": "2026-07-08"
-  },
-  {
     "name": "Justin Townes Earle",
     "totalPlays": 111,
     "uniqueSongs": 38,
@@ -574,15 +583,6 @@
     "episodeCount": 103,
     "firstAppearance": "2013-08-28",
     "lastAppearance": "2026-10-21"
-  },
-  {
-    "name": "Randall Bramblett",
-    "totalPlays": 111,
-    "uniqueSongs": 53,
-    "uniqueAlbums": 7,
-    "episodeCount": 111,
-    "firstAppearance": "2013-06-22",
-    "lastAppearance": "2026-07-08"
   },
   {
     "name": "Chuck Prophet",
@@ -601,6 +601,15 @@
     "episodeCount": 110,
     "firstAppearance": "2013-07-13",
     "lastAppearance": "2026-09-26"
+  },
+  {
+    "name": "Joni Mitchell",
+    "totalPlays": 109,
+    "uniqueSongs": 48,
+    "uniqueAlbums": 13,
+    "episodeCount": 109,
+    "firstAppearance": "2013-09-25",
+    "lastAppearance": "2026-12-02"
   },
   {
     "name": "Kelsey Waldon",
@@ -630,15 +639,6 @@
     "lastAppearance": "2026-10-28"
   },
   {
-    "name": "Joni Mitchell",
-    "totalPlays": 108,
-    "uniqueSongs": 48,
-    "uniqueAlbums": 13,
-    "episodeCount": 108,
-    "firstAppearance": "2013-09-25",
-    "lastAppearance": "2026-08-12"
-  },
-  {
     "name": "Indigo Girls",
     "totalPlays": 107,
     "uniqueSongs": 49,
@@ -658,12 +658,21 @@
   },
   {
     "name": "Jesse Winchester",
-    "totalPlays": 106,
-    "uniqueSongs": 52,
+    "totalPlays": 107,
+    "uniqueSongs": 53,
     "uniqueAlbums": 17,
-    "episodeCount": 94,
+    "episodeCount": 95,
     "firstAppearance": "2013-07-24",
-    "lastAppearance": "2026-10-31"
+    "lastAppearance": "2026-11-14"
+  },
+  {
+    "name": "Mavis Staples",
+    "totalPlays": 105,
+    "uniqueSongs": 44,
+    "uniqueAlbums": 9,
+    "episodeCount": 105,
+    "firstAppearance": "2013-07-20",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Jess Klein",
@@ -675,15 +684,6 @@
     "lastAppearance": "2026-10-03"
   },
   {
-    "name": "Mavis Staples",
-    "totalPlays": 104,
-    "uniqueSongs": 43,
-    "uniqueAlbums": 9,
-    "episodeCount": 104,
-    "firstAppearance": "2013-07-20",
-    "lastAppearance": "2026-10-14"
-  },
-  {
     "name": "Short In The Sleeve",
     "totalPlays": 103,
     "uniqueSongs": 33,
@@ -691,6 +691,15 @@
     "episodeCount": 103,
     "firstAppearance": "2014-08-30",
     "lastAppearance": "2026-03-11"
+  },
+  {
+    "name": "Lori McKenna",
+    "totalPlays": 102,
+    "uniqueSongs": 48,
+    "uniqueAlbums": 14,
+    "episodeCount": 102,
+    "firstAppearance": "2013-06-22",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Los Lobos",
@@ -702,6 +711,15 @@
     "lastAppearance": "2026-08-01"
   },
   {
+    "name": "Tift Merritt",
+    "totalPlays": 102,
+    "uniqueSongs": 51,
+    "uniqueAlbums": 14,
+    "episodeCount": 102,
+    "firstAppearance": "2013-06-29",
+    "lastAppearance": "2026-11-18"
+  },
+  {
     "name": "Hem",
     "totalPlays": 101,
     "uniqueSongs": 36,
@@ -709,15 +727,6 @@
     "episodeCount": 101,
     "firstAppearance": "2013-07-13",
     "lastAppearance": "2026-08-29"
-  },
-  {
-    "name": "Lori McKenna",
-    "totalPlays": 101,
-    "uniqueSongs": 48,
-    "uniqueAlbums": 14,
-    "episodeCount": 101,
-    "firstAppearance": "2013-06-22",
-    "lastAppearance": "2026-10-10"
   },
   {
     "name": "Peter Case",
@@ -736,15 +745,6 @@
     "episodeCount": 101,
     "firstAppearance": "2013-06-22",
     "lastAppearance": "2026-11-11"
-  },
-  {
-    "name": "Tift Merritt",
-    "totalPlays": 101,
-    "uniqueSongs": 51,
-    "uniqueAlbums": 14,
-    "episodeCount": 101,
-    "firstAppearance": "2013-06-29",
-    "lastAppearance": "2026-10-10"
   },
   {
     "name": "Amy Rigby",
@@ -783,6 +783,15 @@
     "lastAppearance": "2026-10-31"
   },
   {
+    "name": "Martin Sexton",
+    "totalPlays": 97,
+    "uniqueSongs": 37,
+    "uniqueAlbums": 12,
+    "episodeCount": 95,
+    "firstAppearance": "2013-08-15",
+    "lastAppearance": "2026-12-02"
+  },
+  {
     "name": "Paul Thorn",
     "totalPlays": 97,
     "uniqueSongs": 47,
@@ -808,15 +817,6 @@
     "episodeCount": 96,
     "firstAppearance": "2013-09-04",
     "lastAppearance": "2026-11-07"
-  },
-  {
-    "name": "Martin Sexton",
-    "totalPlays": 96,
-    "uniqueSongs": 36,
-    "uniqueAlbums": 12,
-    "episodeCount": 94,
-    "firstAppearance": "2013-08-15",
-    "lastAppearance": "2026-08-15"
   },
   {
     "name": "Peter Mulvey",
@@ -855,6 +855,15 @@
     "lastAppearance": "2026-08-08"
   },
   {
+    "name": "Willie Nelson",
+    "totalPlays": 94,
+    "uniqueSongs": 55,
+    "uniqueAlbums": 16,
+    "episodeCount": 94,
+    "firstAppearance": "2018-05-12",
+    "lastAppearance": "2026-12-02"
+  },
+  {
     "name": "Courtney Marie Andrews",
     "totalPlays": 93,
     "uniqueSongs": 35,
@@ -864,15 +873,6 @@
     "lastAppearance": "2026-04-08"
   },
   {
-    "name": "Willie Nelson",
-    "totalPlays": 93,
-    "uniqueSongs": 55,
-    "uniqueAlbums": 16,
-    "episodeCount": 93,
-    "firstAppearance": "2018-05-12",
-    "lastAppearance": "2026-03-11"
-  },
-  {
     "name": "Southern Avenue",
     "totalPlays": 92,
     "uniqueSongs": 32,
@@ -880,6 +880,15 @@
     "episodeCount": 92,
     "firstAppearance": "2017-03-11",
     "lastAppearance": "2026-09-16"
+  },
+  {
+    "name": "The Beatles",
+    "totalPlays": 92,
+    "uniqueSongs": 52,
+    "uniqueAlbums": 19,
+    "episodeCount": 92,
+    "firstAppearance": "2013-07-13",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "The Roches",
@@ -900,22 +909,22 @@
     "lastAppearance": "2026-09-05"
   },
   {
-    "name": "The Beatles",
-    "totalPlays": 91,
-    "uniqueSongs": 51,
-    "uniqueAlbums": 19,
-    "episodeCount": 91,
-    "firstAppearance": "2013-07-13",
-    "lastAppearance": "2026-11-11"
+    "name": "Margaret Glaspy",
+    "totalPlays": 90,
+    "uniqueSongs": 40,
+    "uniqueAlbums": 7,
+    "episodeCount": 90,
+    "firstAppearance": "2016-08-13",
+    "lastAppearance": "2026-11-21"
   },
   {
-    "name": "Margaret Glaspy",
+    "name": "Delbert McClinton",
     "totalPlays": 89,
-    "uniqueSongs": 39,
-    "uniqueAlbums": 7,
+    "uniqueSongs": 42,
+    "uniqueAlbums": 18,
     "episodeCount": 89,
-    "firstAppearance": "2016-08-13",
-    "lastAppearance": "2026-11-11"
+    "firstAppearance": "2013-07-06",
+    "lastAppearance": "2026-12-05"
   },
   {
     "name": "Amy Helm",
@@ -925,6 +934,15 @@
     "episodeCount": 88,
     "firstAppearance": "2015-08-01",
     "lastAppearance": "2025-08-16"
+  },
+  {
+    "name": "Bob Schneider",
+    "totalPlays": 88,
+    "uniqueSongs": 41,
+    "uniqueAlbums": 8,
+    "episodeCount": 88,
+    "firstAppearance": "2013-08-17",
+    "lastAppearance": "2026-12-05"
   },
   {
     "name": "Josh Ritter",
@@ -945,6 +963,15 @@
     "lastAppearance": "2026-10-24"
   },
   {
+    "name": "Michelle Malone",
+    "totalPlays": 88,
+    "uniqueSongs": 41,
+    "uniqueAlbums": 12,
+    "episodeCount": 88,
+    "firstAppearance": "2013-09-07",
+    "lastAppearance": "2026-11-14"
+  },
+  {
     "name": "Neil Young",
     "totalPlays": 88,
     "uniqueSongs": 47,
@@ -954,40 +981,22 @@
     "lastAppearance": "2026-10-07"
   },
   {
-    "name": "Bob Schneider",
-    "totalPlays": 87,
-    "uniqueSongs": 41,
-    "uniqueAlbums": 8,
-    "episodeCount": 87,
-    "firstAppearance": "2013-08-17",
-    "lastAppearance": "2026-06-24"
-  },
-  {
-    "name": "Delbert McClinton",
-    "totalPlays": 87,
-    "uniqueSongs": 41,
-    "uniqueAlbums": 17,
-    "episodeCount": 87,
-    "firstAppearance": "2013-07-06",
-    "lastAppearance": "2026-04-01"
-  },
-  {
-    "name": "Michelle Malone",
-    "totalPlays": 87,
-    "uniqueSongs": 41,
-    "uniqueAlbums": 12,
-    "episodeCount": 87,
-    "firstAppearance": "2013-09-07",
-    "lastAppearance": "2026-07-15"
-  },
-  {
     "name": "Darden Smith",
-    "totalPlays": 86,
+    "totalPlays": 87,
     "uniqueSongs": 38,
-    "uniqueAlbums": 12,
-    "episodeCount": 86,
+    "uniqueAlbums": 13,
+    "episodeCount": 87,
     "firstAppearance": "2013-07-06",
-    "lastAppearance": "2026-10-17"
+    "lastAppearance": "2026-11-21"
+  },
+  {
+    "name": "Rufus Wainwright",
+    "totalPlays": 87,
+    "uniqueSongs": 46,
+    "uniqueAlbums": 12,
+    "episodeCount": 87,
+    "firstAppearance": "2013-09-18",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Dayna Kurtz",
@@ -1045,21 +1054,21 @@
   },
   {
     "name": "Marcia Ball",
-    "totalPlays": 84,
-    "uniqueSongs": 32,
+    "totalPlays": 85,
+    "uniqueSongs": 33,
     "uniqueAlbums": 13,
-    "episodeCount": 84,
+    "episodeCount": 85,
     "firstAppearance": "2013-08-15",
-    "lastAppearance": "2026-05-23"
+    "lastAppearance": "2026-11-14"
   },
   {
     "name": "Marshall Chapman",
-    "totalPlays": 84,
+    "totalPlays": 85,
     "uniqueSongs": 29,
     "uniqueAlbums": 8,
-    "episodeCount": 84,
+    "episodeCount": 85,
     "firstAppearance": "2013-07-06",
-    "lastAppearance": "2026-08-08"
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Patty Larkin",
@@ -1080,15 +1089,6 @@
     "lastAppearance": "2026-03-25"
   },
   {
-    "name": "Rufus Wainwright",
-    "totalPlays": 84,
-    "uniqueSongs": 45,
-    "uniqueAlbums": 12,
-    "episodeCount": 84,
-    "firstAppearance": "2013-09-18",
-    "lastAppearance": "2026-08-12"
-  },
-  {
     "name": "Sam Phillips",
     "totalPlays": 84,
     "uniqueSongs": 37,
@@ -1107,6 +1107,24 @@
     "lastAppearance": "2026-10-28"
   },
   {
+    "name": "Catie Curtis",
+    "totalPlays": 83,
+    "uniqueSongs": 50,
+    "uniqueAlbums": 15,
+    "episodeCount": 83,
+    "firstAppearance": "2013-07-27",
+    "lastAppearance": "2026-11-18"
+  },
+  {
+    "name": "Rhiannon Giddens",
+    "totalPlays": 83,
+    "uniqueSongs": 36,
+    "uniqueAlbums": 10,
+    "episodeCount": 83,
+    "firstAppearance": "2014-09-13",
+    "lastAppearance": "2026-11-21"
+  },
+  {
     "name": "Tommy Womack",
     "totalPlays": 83,
     "uniqueSongs": 37,
@@ -1116,13 +1134,13 @@
     "lastAppearance": "2026-07-18"
   },
   {
-    "name": "Catie Curtis",
+    "name": "Kinky Friedman",
     "totalPlays": 82,
-    "uniqueSongs": 49,
-    "uniqueAlbums": 15,
+    "uniqueSongs": 28,
+    "uniqueAlbums": 5,
     "episodeCount": 82,
-    "firstAppearance": "2013-07-27",
-    "lastAppearance": "2026-10-10"
+    "firstAppearance": "2013-06-29",
+    "lastAppearance": "2026-11-18"
   },
   {
     "name": "Nick Lowe",
@@ -1134,22 +1152,13 @@
     "lastAppearance": "2026-08-15"
   },
   {
-    "name": "Rhiannon Giddens",
-    "totalPlays": 82,
-    "uniqueSongs": 35,
-    "uniqueAlbums": 10,
-    "episodeCount": 82,
-    "firstAppearance": "2014-09-13",
-    "lastAppearance": "2026-10-24"
-  },
-  {
-    "name": "Kinky Friedman",
+    "name": "The Stray Birds",
     "totalPlays": 81,
-    "uniqueSongs": 28,
-    "uniqueAlbums": 5,
+    "uniqueSongs": 27,
+    "uniqueAlbums": 7,
     "episodeCount": 81,
-    "firstAppearance": "2013-06-29",
-    "lastAppearance": "2026-05-13"
+    "firstAppearance": "2013-10-02",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Amy Speace",
@@ -1215,15 +1224,6 @@
     "lastAppearance": "2026-09-16"
   },
   {
-    "name": "The Stray Birds",
-    "totalPlays": 79,
-    "uniqueSongs": 27,
-    "uniqueAlbums": 7,
-    "episodeCount": 79,
-    "firstAppearance": "2013-10-02",
-    "lastAppearance": "2026-06-10"
-  },
-  {
     "name": "The Bottle Rockets",
     "totalPlays": 78,
     "uniqueSongs": 38,
@@ -1240,6 +1240,15 @@
     "episodeCount": 78,
     "firstAppearance": "2015-10-24",
     "lastAppearance": "2026-09-16"
+  },
+  {
+    "name": "Bailey Bigger",
+    "totalPlays": 77,
+    "uniqueSongs": 26,
+    "uniqueAlbums": 7,
+    "episodeCount": 77,
+    "firstAppearance": "2020-01-04",
+    "lastAppearance": "2026-11-14"
   },
   {
     "name": "Drew Holcomb & The Neighbors",
@@ -1269,15 +1278,6 @@
     "lastAppearance": "2026-08-12"
   },
   {
-    "name": "Bailey Bigger",
-    "totalPlays": 76,
-    "uniqueSongs": 25,
-    "uniqueAlbums": 7,
-    "episodeCount": 76,
-    "firstAppearance": "2020-01-04",
-    "lastAppearance": "2026-02-14"
-  },
-  {
     "name": "Ry Cooder",
     "totalPlays": 75,
     "uniqueSongs": 36,
@@ -1285,6 +1285,15 @@
     "episodeCount": 75,
     "firstAppearance": "2013-08-24",
     "lastAppearance": "2026-06-20"
+  },
+  {
+    "name": "Aaron Lee Tasjan",
+    "totalPlays": 74,
+    "uniqueSongs": 31,
+    "uniqueAlbums": 6,
+    "episodeCount": 74,
+    "firstAppearance": "2018-09-08",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Anais Mitchell",
@@ -1314,6 +1323,15 @@
     "lastAppearance": "2026-04-04"
   },
   {
+    "name": "Graham Winchester",
+    "totalPlays": 74,
+    "uniqueSongs": 27,
+    "uniqueAlbums": 7,
+    "episodeCount": 74,
+    "firstAppearance": "2020-06-20",
+    "lastAppearance": "2026-12-09"
+  },
+  {
     "name": "Rickie Lee Jones",
     "totalPlays": 74,
     "uniqueSongs": 40,
@@ -1332,15 +1350,6 @@
     "lastAppearance": "2026-09-30"
   },
   {
-    "name": "Aaron Lee Tasjan",
-    "totalPlays": 73,
-    "uniqueSongs": 31,
-    "uniqueAlbums": 6,
-    "episodeCount": 73,
-    "firstAppearance": "2018-09-08",
-    "lastAppearance": "2026-11-07"
-  },
-  {
     "name": "Chuck Brodsky",
     "totalPlays": 73,
     "uniqueSongs": 34,
@@ -1348,15 +1357,6 @@
     "episodeCount": 73,
     "firstAppearance": "2013-08-15",
     "lastAppearance": "2026-11-11"
-  },
-  {
-    "name": "Graham Winchester",
-    "totalPlays": 73,
-    "uniqueSongs": 27,
-    "uniqueAlbums": 7,
-    "episodeCount": 73,
-    "firstAppearance": "2020-06-20",
-    "lastAppearance": "2026-11-07"
   },
   {
     "name": "Iris Dement",
@@ -1375,6 +1375,15 @@
     "episodeCount": 73,
     "firstAppearance": "2014-02-01",
     "lastAppearance": "2026-09-05"
+  },
+  {
+    "name": "Jonatha Brooke",
+    "totalPlays": 72,
+    "uniqueSongs": 28,
+    "uniqueAlbums": 14,
+    "episodeCount": 72,
+    "firstAppearance": "2013-08-21",
+    "lastAppearance": "2026-11-21"
   },
   {
     "name": "Jonell Mosser",
@@ -1422,15 +1431,6 @@
     "lastAppearance": "2026-10-31"
   },
   {
-    "name": "Jonatha Brooke",
-    "totalPlays": 71,
-    "uniqueSongs": 28,
-    "uniqueAlbums": 14,
-    "episodeCount": 71,
-    "firstAppearance": "2013-08-21",
-    "lastAppearance": "2026-07-22"
-  },
-  {
     "name": "Marshall Crenshaw",
     "totalPlays": 71,
     "uniqueSongs": 30,
@@ -1476,6 +1476,24 @@
     "lastAppearance": "2026-07-08"
   },
   {
+    "name": "Nora Jane Struthers",
+    "totalPlays": 70,
+    "uniqueSongs": 32,
+    "uniqueAlbums": 9,
+    "episodeCount": 70,
+    "firstAppearance": "2013-08-24",
+    "lastAppearance": "2026-12-05"
+  },
+  {
+    "name": "Paul Kelly",
+    "totalPlays": 70,
+    "uniqueSongs": 42,
+    "uniqueAlbums": 12,
+    "episodeCount": 70,
+    "firstAppearance": "2015-01-24",
+    "lastAppearance": "2026-11-25"
+  },
+  {
     "name": "Sid Selvidge",
     "totalPlays": 70,
     "uniqueSongs": 26,
@@ -1494,6 +1512,24 @@
     "lastAppearance": "2026-08-22"
   },
   {
+    "name": "The Flatlanders",
+    "totalPlays": 70,
+    "uniqueSongs": 33,
+    "uniqueAlbums": 7,
+    "episodeCount": 68,
+    "firstAppearance": "2013-08-08",
+    "lastAppearance": "2026-11-25"
+  },
+  {
+    "name": "Brigitte Demeyer",
+    "totalPlays": 69,
+    "uniqueSongs": 28,
+    "uniqueAlbums": 4,
+    "episodeCount": 69,
+    "firstAppearance": "2013-07-06",
+    "lastAppearance": "2026-11-18"
+  },
+  {
     "name": "Caroline Herring",
     "totalPlays": 69,
     "uniqueSongs": 24,
@@ -1503,31 +1539,13 @@
     "lastAppearance": "2026-07-18"
   },
   {
-    "name": "Nora Jane Struthers",
+    "name": "Shovels & Rope",
     "totalPlays": 69,
-    "uniqueSongs": 32,
-    "uniqueAlbums": 9,
+    "uniqueSongs": 29,
+    "uniqueAlbums": 4,
     "episodeCount": 69,
-    "firstAppearance": "2013-08-24",
-    "lastAppearance": "2026-07-11"
-  },
-  {
-    "name": "Paul Kelly",
-    "totalPlays": 69,
-    "uniqueSongs": 42,
-    "uniqueAlbums": 12,
-    "episodeCount": 69,
-    "firstAppearance": "2015-01-24",
-    "lastAppearance": "2026-03-18"
-  },
-  {
-    "name": "The Flatlanders",
-    "totalPlays": 69,
-    "uniqueSongs": 32,
-    "uniqueAlbums": 7,
-    "episodeCount": 67,
-    "firstAppearance": "2013-08-08",
-    "lastAppearance": "2026-07-15"
+    "firstAppearance": "2014-12-27",
+    "lastAppearance": "2026-11-21"
   },
   {
     "name": "Brandi Carlile",
@@ -1537,15 +1555,6 @@
     "episodeCount": 67,
     "firstAppearance": "2013-09-18",
     "lastAppearance": "2026-08-29"
-  },
-  {
-    "name": "Brigitte Demeyer",
-    "totalPlays": 68,
-    "uniqueSongs": 28,
-    "uniqueAlbums": 4,
-    "episodeCount": 68,
-    "firstAppearance": "2013-07-06",
-    "lastAppearance": "2026-08-12"
   },
   {
     "name": "Jimmy LaFave",
@@ -1575,15 +1584,6 @@
     "lastAppearance": "2026-03-18"
   },
   {
-    "name": "Shovels & Rope",
-    "totalPlays": 68,
-    "uniqueSongs": 29,
-    "uniqueAlbums": 4,
-    "episodeCount": 68,
-    "firstAppearance": "2014-12-27",
-    "lastAppearance": "2026-02-21"
-  },
-  {
     "name": "The Wealthy West",
     "totalPlays": 68,
     "uniqueSongs": 19,
@@ -1609,6 +1609,24 @@
     "episodeCount": 67,
     "firstAppearance": "2013-08-28",
     "lastAppearance": "2026-09-12"
+  },
+  {
+    "name": "Jon Dee Graham",
+    "totalPlays": 67,
+    "uniqueSongs": 31,
+    "uniqueAlbums": 9,
+    "episodeCount": 66,
+    "firstAppearance": "2013-06-29",
+    "lastAppearance": "2026-11-21"
+  },
+  {
+    "name": "Teddy Thompson",
+    "totalPlays": 67,
+    "uniqueSongs": 33,
+    "uniqueAlbums": 8,
+    "episodeCount": 67,
+    "firstAppearance": "2013-09-28",
+    "lastAppearance": "2026-12-02"
   },
   {
     "name": "Bonny Light Horseman",
@@ -1638,13 +1656,13 @@
     "lastAppearance": "2026-08-22"
   },
   {
-    "name": "Jon Dee Graham",
+    "name": "Nicki Bluhm",
     "totalPlays": 66,
-    "uniqueSongs": 31,
+    "uniqueSongs": 34,
     "uniqueAlbums": 9,
-    "episodeCount": 65,
-    "firstAppearance": "2013-06-29",
-    "lastAppearance": "2026-05-23"
+    "episodeCount": 66,
+    "firstAppearance": "2018-06-09",
+    "lastAppearance": "2026-12-05"
   },
   {
     "name": "Pierce Pettis",
@@ -1674,15 +1692,6 @@
     "lastAppearance": "2026-10-24"
   },
   {
-    "name": "Teddy Thompson",
-    "totalPlays": 66,
-    "uniqueSongs": 32,
-    "uniqueAlbums": 8,
-    "episodeCount": 66,
-    "firstAppearance": "2013-09-28",
-    "lastAppearance": "2026-09-23"
-  },
-  {
     "name": "Tom Waits",
     "totalPlays": 66,
     "uniqueSongs": 31,
@@ -1690,6 +1699,15 @@
     "episodeCount": 66,
     "firstAppearance": "2013-09-07",
     "lastAppearance": "2026-10-31"
+  },
+  {
+    "name": "Erin McKeown",
+    "totalPlays": 65,
+    "uniqueSongs": 28,
+    "uniqueAlbums": 8,
+    "episodeCount": 65,
+    "firstAppearance": "2013-06-22",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Hard Working Americans",
@@ -1737,13 +1755,13 @@
     "lastAppearance": "2026-08-01"
   },
   {
-    "name": "Erin McKeown",
+    "name": "Darrell Scott",
     "totalPlays": 64,
-    "uniqueSongs": 28,
-    "uniqueAlbums": 8,
+    "uniqueSongs": 35,
+    "uniqueAlbums": 10,
     "episodeCount": 64,
-    "firstAppearance": "2013-06-22",
-    "lastAppearance": "2026-09-30"
+    "firstAppearance": "2013-08-21",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Gillian Welch",
@@ -1753,6 +1771,15 @@
     "episodeCount": 64,
     "firstAppearance": "2013-07-27",
     "lastAppearance": "2026-09-26"
+  },
+  {
+    "name": "Greg Trooper",
+    "totalPlays": 64,
+    "uniqueSongs": 26,
+    "uniqueAlbums": 8,
+    "episodeCount": 60,
+    "firstAppearance": "2013-10-12",
+    "lastAppearance": "2026-11-14"
   },
   {
     "name": "Jimmie Dale Gilmore",
@@ -1782,24 +1809,6 @@
     "lastAppearance": "2026-08-22"
   },
   {
-    "name": "Darrell Scott",
-    "totalPlays": 63,
-    "uniqueSongs": 34,
-    "uniqueAlbums": 10,
-    "episodeCount": 63,
-    "firstAppearance": "2013-08-21",
-    "lastAppearance": "2026-11-04"
-  },
-  {
-    "name": "Greg Trooper",
-    "totalPlays": 63,
-    "uniqueSongs": 25,
-    "uniqueAlbums": 8,
-    "episodeCount": 59,
-    "firstAppearance": "2013-10-12",
-    "lastAppearance": "2026-08-01"
-  },
-  {
     "name": "Louise Taylor",
     "totalPlays": 63,
     "uniqueSongs": 21,
@@ -1825,6 +1834,15 @@
     "episodeCount": 63,
     "firstAppearance": "2013-07-13",
     "lastAppearance": "2026-07-22"
+  },
+  {
+    "name": "Sarah Harmer",
+    "totalPlays": 62,
+    "uniqueSongs": 27,
+    "uniqueAlbums": 6,
+    "episodeCount": 62,
+    "firstAppearance": "2013-10-19",
+    "lastAppearance": "2026-11-14"
   },
   {
     "name": "Sue Foley",
@@ -1870,24 +1888,6 @@
     "episodeCount": 61,
     "firstAppearance": "2013-08-28",
     "lastAppearance": "2026-10-31"
-  },
-  {
-    "name": "Nicki Bluhm",
-    "totalPlays": 61,
-    "uniqueSongs": 33,
-    "uniqueAlbums": 8,
-    "episodeCount": 61,
-    "firstAppearance": "2018-06-09",
-    "lastAppearance": "2026-11-11"
-  },
-  {
-    "name": "Sarah Harmer",
-    "totalPlays": 61,
-    "uniqueSongs": 27,
-    "uniqueAlbums": 6,
-    "episodeCount": 61,
-    "firstAppearance": "2013-10-19",
-    "lastAppearance": "2026-09-02"
   },
   {
     "name": "William Lee Ellis",
@@ -1998,6 +1998,15 @@
     "lastAppearance": "2026-08-05"
   },
   {
+    "name": "Terri Binion",
+    "totalPlays": 59,
+    "uniqueSongs": 20,
+    "uniqueAlbums": 4,
+    "episodeCount": 59,
+    "firstAppearance": "2013-09-21",
+    "lastAppearance": "2026-12-02"
+  },
+  {
     "name": "Dave Carter & Tracy Grammer",
     "totalPlays": 58,
     "uniqueSongs": 21,
@@ -2016,15 +2025,6 @@
     "lastAppearance": "2026-10-17"
   },
   {
-    "name": "Terri Binion",
-    "totalPlays": 58,
-    "uniqueSongs": 20,
-    "uniqueAlbums": 4,
-    "episodeCount": 58,
-    "firstAppearance": "2013-09-21",
-    "lastAppearance": "2026-07-22"
-  },
-  {
     "name": "Bill Kirchen",
     "totalPlays": 57,
     "uniqueSongs": 23,
@@ -2032,6 +2032,15 @@
     "episodeCount": 57,
     "firstAppearance": "2013-08-10",
     "lastAppearance": "2026-09-30"
+  },
+  {
+    "name": "Continental Drifters",
+    "totalPlays": 57,
+    "uniqueSongs": 20,
+    "uniqueAlbums": 11,
+    "episodeCount": 57,
+    "firstAppearance": "2013-10-09",
+    "lastAppearance": "2026-11-14"
   },
   {
     "name": "John Murry",
@@ -2079,13 +2088,13 @@
     "lastAppearance": "2026-10-31"
   },
   {
-    "name": "Continental Drifters",
+    "name": "Anny Celsi",
     "totalPlays": 56,
-    "uniqueSongs": 20,
-    "uniqueAlbums": 11,
+    "uniqueSongs": 17,
+    "uniqueAlbums": 4,
     "episodeCount": 56,
-    "firstAppearance": "2013-10-09",
-    "lastAppearance": "2026-10-31"
+    "firstAppearance": "2013-10-23",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Jeb Loy Nichols",
@@ -2106,6 +2115,15 @@
     "lastAppearance": "2026-03-25"
   },
   {
+    "name": "Kevin Gordon",
+    "totalPlays": 56,
+    "uniqueSongs": 24,
+    "uniqueAlbums": 7,
+    "episodeCount": 56,
+    "firstAppearance": "2013-09-21",
+    "lastAppearance": "2026-12-05"
+  },
+  {
     "name": "Lizz Wright",
     "totalPlays": 56,
     "uniqueSongs": 23,
@@ -2124,15 +2142,6 @@
     "lastAppearance": "2025-11-29"
   },
   {
-    "name": "Anny Celsi",
-    "totalPlays": 55,
-    "uniqueSongs": 16,
-    "uniqueAlbums": 4,
-    "episodeCount": 55,
-    "firstAppearance": "2013-10-23",
-    "lastAppearance": "2026-09-19"
-  },
-  {
     "name": "Aoife O'Donovan",
     "totalPlays": 55,
     "uniqueSongs": 19,
@@ -2149,6 +2158,15 @@
     "episodeCount": 54,
     "firstAppearance": "2013-06-22",
     "lastAppearance": "2026-07-15"
+  },
+  {
+    "name": "Heather Eatman",
+    "totalPlays": 55,
+    "uniqueSongs": 25,
+    "uniqueAlbums": 4,
+    "episodeCount": 55,
+    "firstAppearance": "2015-01-07",
+    "lastAppearance": "2026-11-21"
   },
   {
     "name": "Hurray For The Riff Raff",
@@ -2178,15 +2196,6 @@
     "lastAppearance": "2026-10-21"
   },
   {
-    "name": "Kevin Gordon",
-    "totalPlays": 55,
-    "uniqueSongs": 24,
-    "uniqueAlbums": 7,
-    "episodeCount": 55,
-    "firstAppearance": "2013-09-21",
-    "lastAppearance": "2026-05-20"
-  },
-  {
     "name": "Larry Campbell & Teresa Williams",
     "totalPlays": 55,
     "uniqueSongs": 21,
@@ -2194,6 +2203,15 @@
     "episodeCount": 55,
     "firstAppearance": "2015-07-04",
     "lastAppearance": "2026-03-25"
+  },
+  {
+    "name": "Laura Love",
+    "totalPlays": 55,
+    "uniqueSongs": 28,
+    "uniqueAlbums": 6,
+    "episodeCount": 55,
+    "firstAppearance": "2013-09-14",
+    "lastAppearance": "2026-11-18"
   },
   {
     "name": "Nancy Apple",
@@ -2223,6 +2241,15 @@
     "lastAppearance": "2026-10-14"
   },
   {
+    "name": "Ben Vaughn",
+    "totalPlays": 54,
+    "uniqueSongs": 30,
+    "uniqueAlbums": 8,
+    "episodeCount": 53,
+    "firstAppearance": "2013-07-24",
+    "lastAppearance": "2026-12-09"
+  },
+  {
     "name": "Birds Of Chicago",
     "totalPlays": 54,
     "uniqueSongs": 23,
@@ -2250,15 +2277,6 @@
     "lastAppearance": "2026-08-29"
   },
   {
-    "name": "Heather Eatman",
-    "totalPlays": 54,
-    "uniqueSongs": 25,
-    "uniqueAlbums": 4,
-    "episodeCount": 54,
-    "firstAppearance": "2015-01-07",
-    "lastAppearance": "2026-02-14"
-  },
-  {
     "name": "k.d. lang",
     "totalPlays": 54,
     "uniqueSongs": 22,
@@ -2266,15 +2284,6 @@
     "episodeCount": 54,
     "firstAppearance": "2013-09-04",
     "lastAppearance": "2026-09-12"
-  },
-  {
-    "name": "Laura Love",
-    "totalPlays": 54,
-    "uniqueSongs": 27,
-    "uniqueAlbums": 6,
-    "episodeCount": 54,
-    "firstAppearance": "2013-09-14",
-    "lastAppearance": "2026-06-24"
   },
   {
     "name": "Motel Mirrors",
@@ -2286,6 +2295,15 @@
     "lastAppearance": "2026-08-29"
   },
   {
+    "name": "Reba Russell Band",
+    "totalPlays": 54,
+    "uniqueSongs": 23,
+    "uniqueAlbums": 8,
+    "episodeCount": 54,
+    "firstAppearance": "2013-07-20",
+    "lastAppearance": "2026-12-09"
+  },
+  {
     "name": "The Waifs",
     "totalPlays": 54,
     "uniqueSongs": 23,
@@ -2293,6 +2311,15 @@
     "episodeCount": 54,
     "firstAppearance": "2013-09-18",
     "lastAppearance": "2026-06-13"
+  },
+  {
+    "name": "Timbuk 3",
+    "totalPlays": 54,
+    "uniqueSongs": 21,
+    "uniqueAlbums": 8,
+    "episodeCount": 54,
+    "firstAppearance": "2013-08-08",
+    "lastAppearance": "2026-11-21"
   },
   {
     "name": "Warren Zevon",
@@ -2304,6 +2331,15 @@
     "lastAppearance": "2026-09-23"
   },
   {
+    "name": "Daddy",
+    "totalPlays": 53,
+    "uniqueSongs": 20,
+    "uniqueAlbums": 6,
+    "episodeCount": 53,
+    "firstAppearance": "2013-07-24",
+    "lastAppearance": "2026-12-02"
+  },
+  {
     "name": "Melissa Ferrick",
     "totalPlays": 53,
     "uniqueSongs": 23,
@@ -2313,13 +2349,13 @@
     "lastAppearance": "2026-10-14"
   },
   {
-    "name": "Reba Russell Band",
+    "name": "T-Bone Burnett",
     "totalPlays": 53,
     "uniqueSongs": 23,
-    "uniqueAlbums": 8,
+    "uniqueAlbums": 5,
     "episodeCount": 53,
-    "firstAppearance": "2013-07-20",
-    "lastAppearance": "2026-11-11"
+    "firstAppearance": "2013-09-04",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Tegan & Sara",
@@ -2331,24 +2367,6 @@
     "lastAppearance": "2026-03-21"
   },
   {
-    "name": "Timbuk 3",
-    "totalPlays": 53,
-    "uniqueSongs": 20,
-    "uniqueAlbums": 8,
-    "episodeCount": 53,
-    "firstAppearance": "2013-08-08",
-    "lastAppearance": "2026-07-04"
-  },
-  {
-    "name": "Daddy",
-    "totalPlays": 52,
-    "uniqueSongs": 20,
-    "uniqueAlbums": 6,
-    "episodeCount": 52,
-    "firstAppearance": "2013-07-24",
-    "lastAppearance": "2026-05-27"
-  },
-  {
     "name": "Elvis Costello",
     "totalPlays": 52,
     "uniqueSongs": 32,
@@ -2358,15 +2376,6 @@
     "lastAppearance": "2026-07-25"
   },
   {
-    "name": "T-Bone Burnett",
-    "totalPlays": 52,
-    "uniqueSongs": 22,
-    "uniqueAlbums": 5,
-    "episodeCount": 52,
-    "firstAppearance": "2013-09-04",
-    "lastAppearance": "2026-06-20"
-  },
-  {
     "name": "Arlo Guthrie",
     "totalPlays": 51,
     "uniqueSongs": 27,
@@ -2374,6 +2383,15 @@
     "episodeCount": 51,
     "firstAppearance": "2013-09-28",
     "lastAppearance": "2026-10-28"
+  },
+  {
+    "name": "Buddy Miller",
+    "totalPlays": 51,
+    "uniqueSongs": 29,
+    "uniqueAlbums": 11,
+    "episodeCount": 51,
+    "firstAppearance": "2013-08-17",
+    "lastAppearance": "2026-11-28"
   },
   {
     "name": "Dar Williams",
@@ -2394,6 +2412,15 @@
     "lastAppearance": "2026-02-25"
   },
   {
+    "name": "Margo Cilker",
+    "totalPlays": 51,
+    "uniqueSongs": 25,
+    "uniqueAlbums": 5,
+    "episodeCount": 51,
+    "firstAppearance": "2022-01-15",
+    "lastAppearance": "2026-12-05"
+  },
+  {
     "name": "Michelle Shocked",
     "totalPlays": 51,
     "uniqueSongs": 26,
@@ -2412,6 +2439,15 @@
     "lastAppearance": "2026-09-26"
   },
   {
+    "name": "Rebecca Almond",
+    "totalPlays": 51,
+    "uniqueSongs": 7,
+    "uniqueAlbums": 1,
+    "episodeCount": 51,
+    "firstAppearance": "2013-07-31",
+    "lastAppearance": "2026-12-09"
+  },
+  {
     "name": "Sonny Landreth",
     "totalPlays": 51,
     "uniqueSongs": 20,
@@ -2428,15 +2464,6 @@
     "episodeCount": 51,
     "firstAppearance": "2013-09-04",
     "lastAppearance": "2026-09-09"
-  },
-  {
-    "name": "Buddy Miller",
-    "totalPlays": 50,
-    "uniqueSongs": 29,
-    "uniqueAlbums": 11,
-    "episodeCount": 50,
-    "firstAppearance": "2013-08-17",
-    "lastAppearance": "2026-10-10"
   },
   {
     "name": "Dan Bern",
@@ -2475,6 +2502,15 @@
     "lastAppearance": "2026-09-23"
   },
   {
+    "name": "Jonathan Byrd",
+    "totalPlays": 50,
+    "uniqueSongs": 21,
+    "uniqueAlbums": 5,
+    "episodeCount": 50,
+    "firstAppearance": "2013-08-10",
+    "lastAppearance": "2026-11-18"
+  },
+  {
     "name": "Kelly Willis & Bruce Robison",
     "totalPlays": 50,
     "uniqueSongs": 18,
@@ -2493,31 +2529,13 @@
     "lastAppearance": "2026-08-08"
   },
   {
-    "name": "Rebecca Almond",
-    "totalPlays": 50,
-    "uniqueSongs": 7,
-    "uniqueAlbums": 1,
-    "episodeCount": 50,
-    "firstAppearance": "2013-07-31",
-    "lastAppearance": "2026-08-01"
-  },
-  {
-    "name": "Jonathan Byrd",
+    "name": "Libbi Bosworth",
     "totalPlays": 49,
-    "uniqueSongs": 21,
-    "uniqueAlbums": 5,
+    "uniqueSongs": 12,
+    "uniqueAlbums": 2,
     "episodeCount": 49,
-    "firstAppearance": "2013-08-10",
-    "lastAppearance": "2026-08-08"
-  },
-  {
-    "name": "Ben Vaughn",
-    "totalPlays": 48,
-    "uniqueSongs": 25,
-    "uniqueAlbums": 8,
-    "episodeCount": 47,
-    "firstAppearance": "2013-07-24",
-    "lastAppearance": "2026-11-11"
+    "firstAppearance": "2013-10-19",
+    "lastAppearance": "2026-12-05"
   },
   {
     "name": "Caitlin Rose",
@@ -2538,13 +2556,31 @@
     "lastAppearance": "2026-01-07"
   },
   {
-    "name": "Libbi Bosworth",
+    "name": "George Harrison",
     "totalPlays": 48,
-    "uniqueSongs": 12,
-    "uniqueAlbums": 2,
+    "uniqueSongs": 16,
+    "uniqueAlbums": 4,
     "episodeCount": 48,
-    "firstAppearance": "2013-10-19",
-    "lastAppearance": "2026-08-12"
+    "firstAppearance": "2013-09-04",
+    "lastAppearance": "2026-12-05"
+  },
+  {
+    "name": "Ray Davies",
+    "totalPlays": 48,
+    "uniqueSongs": 23,
+    "uniqueAlbums": 7,
+    "episodeCount": 48,
+    "firstAppearance": "2014-02-19",
+    "lastAppearance": "2026-11-28"
+  },
+  {
+    "name": "Reigning Sound",
+    "totalPlays": 48,
+    "uniqueSongs": 20,
+    "uniqueAlbums": 7,
+    "episodeCount": 48,
+    "firstAppearance": "2015-01-17",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Rev Neil Down",
@@ -2619,15 +2655,6 @@
     "lastAppearance": "2026-11-04"
   },
   {
-    "name": "George Harrison",
-    "totalPlays": 47,
-    "uniqueSongs": 15,
-    "uniqueAlbums": 4,
-    "episodeCount": 47,
-    "firstAppearance": "2013-09-04",
-    "lastAppearance": "2026-07-22"
-  },
-  {
     "name": "Jorma Kaukonen",
     "totalPlays": 47,
     "uniqueSongs": 15,
@@ -2646,24 +2673,6 @@
     "lastAppearance": "2026-09-05"
   },
   {
-    "name": "Ray Davies",
-    "totalPlays": 47,
-    "uniqueSongs": 23,
-    "uniqueAlbums": 7,
-    "episodeCount": 47,
-    "firstAppearance": "2014-02-19",
-    "lastAppearance": "2026-08-08"
-  },
-  {
-    "name": "Reigning Sound",
-    "totalPlays": 47,
-    "uniqueSongs": 20,
-    "uniqueAlbums": 7,
-    "episodeCount": 47,
-    "firstAppearance": "2015-01-17",
-    "lastAppearance": "2026-08-22"
-  },
-  {
     "name": "Gamble Brothers Band",
     "totalPlays": 46,
     "uniqueSongs": 12,
@@ -2673,6 +2682,24 @@
     "lastAppearance": "2026-09-30"
   },
   {
+    "name": "Jeff Hulett",
+    "totalPlays": 46,
+    "uniqueSongs": 18,
+    "uniqueAlbums": 5,
+    "episodeCount": 46,
+    "firstAppearance": "2022-07-02",
+    "lastAppearance": "2026-11-14"
+  },
+  {
+    "name": "Melody Gardot",
+    "totalPlays": 46,
+    "uniqueSongs": 14,
+    "uniqueAlbums": 4,
+    "episodeCount": 46,
+    "firstAppearance": "2015-08-29",
+    "lastAppearance": "2026-11-28"
+  },
+  {
     "name": "Nicki Bluhm & The Gramblers",
     "totalPlays": 46,
     "uniqueSongs": 12,
@@ -2680,6 +2707,15 @@
     "episodeCount": 46,
     "firstAppearance": "2013-11-30",
     "lastAppearance": "2022-03-09"
+  },
+  {
+    "name": "Watkins Family Hour",
+    "totalPlays": 46,
+    "uniqueSongs": 16,
+    "uniqueAlbums": 3,
+    "episodeCount": 46,
+    "firstAppearance": "2015-08-22",
+    "lastAppearance": "2026-12-02"
   },
   {
     "name": "Wendy Bucklew",
@@ -2700,6 +2736,15 @@
     "lastAppearance": "2026-08-01"
   },
   {
+    "name": "Ida Mae",
+    "totalPlays": 45,
+    "uniqueSongs": 23,
+    "uniqueAlbums": 3,
+    "episodeCount": 45,
+    "firstAppearance": "2021-08-25",
+    "lastAppearance": "2026-11-28"
+  },
+  {
     "name": "Jason Isbell & The 400 Unit",
     "totalPlays": 45,
     "uniqueSongs": 22,
@@ -2709,15 +2754,6 @@
     "lastAppearance": "2025-03-08"
   },
   {
-    "name": "Jeff Hulett",
-    "totalPlays": 45,
-    "uniqueSongs": 18,
-    "uniqueAlbums": 5,
-    "episodeCount": 45,
-    "firstAppearance": "2022-07-02",
-    "lastAppearance": "2026-11-04"
-  },
-  {
     "name": "Levon Helm",
     "totalPlays": 45,
     "uniqueSongs": 16,
@@ -2725,24 +2761,6 @@
     "episodeCount": 45,
     "firstAppearance": "2013-08-08",
     "lastAppearance": "2026-08-22"
-  },
-  {
-    "name": "Margo Cilker",
-    "totalPlays": 45,
-    "uniqueSongs": 22,
-    "uniqueAlbums": 5,
-    "episodeCount": 45,
-    "firstAppearance": "2022-01-15",
-    "lastAppearance": "2026-11-11"
-  },
-  {
-    "name": "Melody Gardot",
-    "totalPlays": 45,
-    "uniqueSongs": 14,
-    "uniqueAlbums": 4,
-    "episodeCount": 45,
-    "firstAppearance": "2015-08-29",
-    "lastAppearance": "2026-02-25"
   },
   {
     "name": "Oliver Wood",
@@ -2770,6 +2788,15 @@
     "episodeCount": 45,
     "firstAppearance": "2014-06-21",
     "lastAppearance": "2026-11-04"
+  },
+  {
+    "name": "Tony Joe White",
+    "totalPlays": 45,
+    "uniqueSongs": 23,
+    "uniqueAlbums": 7,
+    "episodeCount": 45,
+    "firstAppearance": "2016-08-13",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Ashleigh Flynn",
@@ -2808,13 +2835,13 @@
     "lastAppearance": "2026-10-10"
   },
   {
-    "name": "Ida Mae",
+    "name": "Joan Armatrading",
     "totalPlays": 44,
-    "uniqueSongs": 23,
-    "uniqueAlbums": 3,
+    "uniqueSongs": 26,
+    "uniqueAlbums": 10,
     "episodeCount": 44,
-    "firstAppearance": "2021-08-25",
-    "lastAppearance": "2026-02-14"
+    "firstAppearance": "2014-01-11",
+    "lastAppearance": "2026-11-21"
   },
   {
     "name": "Memphis Dawls",
@@ -2853,13 +2880,13 @@
     "lastAppearance": "2026-07-25"
   },
   {
-    "name": "Tony Joe White",
+    "name": "Shemekia Copeland",
     "totalPlays": 44,
-    "uniqueSongs": 23,
+    "uniqueSongs": 25,
     "uniqueAlbums": 7,
     "episodeCount": 44,
-    "firstAppearance": "2016-08-13",
-    "lastAppearance": "2026-03-04"
+    "firstAppearance": "2021-12-15",
+    "lastAppearance": "2026-11-18"
   },
   {
     "name": "Tracy Chapman",
@@ -2871,15 +2898,6 @@
     "lastAppearance": "2026-10-03"
   },
   {
-    "name": "Watkins Family Hour",
-    "totalPlays": 44,
-    "uniqueSongs": 15,
-    "uniqueAlbums": 3,
-    "episodeCount": 44,
-    "firstAppearance": "2015-08-22",
-    "lastAppearance": "2025-02-26"
-  },
-  {
     "name": "Clare Burson",
     "totalPlays": 43,
     "uniqueSongs": 18,
@@ -2887,15 +2905,6 @@
     "episodeCount": 43,
     "firstAppearance": "2013-08-03",
     "lastAppearance": "2026-11-07"
-  },
-  {
-    "name": "Joan Armatrading",
-    "totalPlays": 43,
-    "uniqueSongs": 25,
-    "uniqueAlbums": 9,
-    "episodeCount": 43,
-    "firstAppearance": "2014-01-11",
-    "lastAppearance": "2026-03-07"
   },
   {
     "name": "Memphis Ukulele Band",
@@ -2925,15 +2934,6 @@
     "lastAppearance": "2026-05-20"
   },
   {
-    "name": "Shemekia Copeland",
-    "totalPlays": 43,
-    "uniqueSongs": 25,
-    "uniqueAlbums": 7,
-    "episodeCount": 43,
-    "firstAppearance": "2021-12-15",
-    "lastAppearance": "2026-02-21"
-  },
-  {
     "name": "Audience",
     "totalPlays": 42,
     "uniqueSongs": 14,
@@ -2943,6 +2943,24 @@
     "lastAppearance": "2026-10-31"
   },
   {
+    "name": "Big Star",
+    "totalPlays": 42,
+    "uniqueSongs": 16,
+    "uniqueAlbums": 3,
+    "episodeCount": 42,
+    "firstAppearance": "2013-10-12",
+    "lastAppearance": "2026-11-25"
+  },
+  {
+    "name": "Brandy Zdan",
+    "totalPlays": 42,
+    "uniqueSongs": 18,
+    "uniqueAlbums": 3,
+    "episodeCount": 42,
+    "firstAppearance": "2016-01-02",
+    "lastAppearance": "2026-11-21"
+  },
+  {
     "name": "Cheri Knight",
     "totalPlays": 42,
     "uniqueSongs": 11,
@@ -2950,6 +2968,15 @@
     "episodeCount": 42,
     "firstAppearance": "2013-08-08",
     "lastAppearance": "2026-08-19"
+  },
+  {
+    "name": "Cowboy Junkies",
+    "totalPlays": 42,
+    "uniqueSongs": 26,
+    "uniqueAlbums": 7,
+    "episodeCount": 42,
+    "firstAppearance": "2016-06-25",
+    "lastAppearance": "2026-11-21"
   },
   {
     "name": "Crooked Still",
@@ -2979,6 +3006,15 @@
     "lastAppearance": "2026-10-21"
   },
   {
+    "name": "Kelley McRae",
+    "totalPlays": 42,
+    "uniqueSongs": 10,
+    "uniqueAlbums": 2,
+    "episodeCount": 42,
+    "firstAppearance": "2016-01-09",
+    "lastAppearance": "2026-12-02"
+  },
+  {
     "name": "Richie Havens",
     "totalPlays": 42,
     "uniqueSongs": 13,
@@ -2995,6 +3031,15 @@
     "episodeCount": 42,
     "firstAppearance": "2013-09-21",
     "lastAppearance": "2026-03-21"
+  },
+  {
+    "name": "Star & Micey",
+    "totalPlays": 42,
+    "uniqueSongs": 23,
+    "uniqueAlbums": 3,
+    "episodeCount": 42,
+    "firstAppearance": "2013-09-28",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Stephen Bruton",
@@ -3024,24 +3069,6 @@
     "lastAppearance": "2026-10-10"
   },
   {
-    "name": "Brandy Zdan",
-    "totalPlays": 41,
-    "uniqueSongs": 18,
-    "uniqueAlbums": 3,
-    "episodeCount": 41,
-    "firstAppearance": "2016-01-02",
-    "lastAppearance": "2026-02-11"
-  },
-  {
-    "name": "Cowboy Junkies",
-    "totalPlays": 41,
-    "uniqueSongs": 25,
-    "uniqueAlbums": 7,
-    "episodeCount": 41,
-    "firstAppearance": "2016-06-25",
-    "lastAppearance": "2026-02-28"
-  },
-  {
     "name": "Graham Parker",
     "totalPlays": 41,
     "uniqueSongs": 17,
@@ -3067,15 +3094,6 @@
     "episodeCount": 41,
     "firstAppearance": "2013-07-24",
     "lastAppearance": "2026-10-17"
-  },
-  {
-    "name": "Kelley McRae",
-    "totalPlays": 41,
-    "uniqueSongs": 10,
-    "uniqueAlbums": 2,
-    "episodeCount": 41,
-    "firstAppearance": "2016-01-09",
-    "lastAppearance": "2026-02-28"
   },
   {
     "name": "Lilly Hiatt",
@@ -3112,15 +3130,6 @@
     "episodeCount": 40,
     "firstAppearance": "2021-06-23",
     "lastAppearance": "2026-11-07"
-  },
-  {
-    "name": "Big Star",
-    "totalPlays": 40,
-    "uniqueSongs": 16,
-    "uniqueAlbums": 3,
-    "episodeCount": 40,
-    "firstAppearance": "2013-10-12",
-    "lastAppearance": "2026-07-18"
   },
   {
     "name": "Julie Christensen",
@@ -3267,6 +3276,15 @@
     "lastAppearance": "2026-06-03"
   },
   {
+    "name": "David Halley",
+    "totalPlays": 38,
+    "uniqueSongs": 10,
+    "uniqueAlbums": 4,
+    "episodeCount": 38,
+    "firstAppearance": "2014-01-08",
+    "lastAppearance": "2026-11-28"
+  },
+  {
     "name": "James Luther Dickinson",
     "totalPlays": 38,
     "uniqueSongs": 15,
@@ -3283,15 +3301,6 @@
     "episodeCount": 38,
     "firstAppearance": "2021-01-27",
     "lastAppearance": "2026-08-22"
-  },
-  {
-    "name": "Star & Micey",
-    "totalPlays": 38,
-    "uniqueSongs": 20,
-    "uniqueAlbums": 3,
-    "episodeCount": 38,
-    "firstAppearance": "2013-09-28",
-    "lastAppearance": "2026-10-28"
   },
   {
     "name": "Sugarcane Jane",
@@ -3357,6 +3366,15 @@
     "lastAppearance": "2026-08-19"
   },
   {
+    "name": "Biff Rose",
+    "totalPlays": 37,
+    "uniqueSongs": 14,
+    "uniqueAlbums": 3,
+    "episodeCount": 37,
+    "firstAppearance": "2013-07-31",
+    "lastAppearance": "2026-12-02"
+  },
+  {
     "name": "Black Prairie",
     "totalPlays": 37,
     "uniqueSongs": 6,
@@ -3366,13 +3384,22 @@
     "lastAppearance": "2026-03-14"
   },
   {
-    "name": "David Halley",
+    "name": "Don Bryant",
     "totalPlays": 37,
     "uniqueSongs": 10,
-    "uniqueAlbums": 4,
+    "uniqueAlbums": 3,
     "episodeCount": 37,
-    "firstAppearance": "2014-01-08",
-    "lastAppearance": "2026-08-08"
+    "firstAppearance": "2020-06-17",
+    "lastAppearance": "2026-12-02"
+  },
+  {
+    "name": "Jana Jana",
+    "totalPlays": 37,
+    "uniqueSongs": 5,
+    "uniqueAlbums": 2,
+    "episodeCount": 37,
+    "firstAppearance": "2018-11-03",
+    "lastAppearance": "2026-11-28"
   },
   {
     "name": "John Mayall",
@@ -3402,6 +3429,15 @@
     "lastAppearance": "2026-11-11"
   },
   {
+    "name": "Nick Drake",
+    "totalPlays": 37,
+    "uniqueSongs": 12,
+    "uniqueAlbums": 8,
+    "episodeCount": 37,
+    "firstAppearance": "2013-11-06",
+    "lastAppearance": "2026-11-18"
+  },
+  {
     "name": "The Warren Hood Band",
     "totalPlays": 37,
     "uniqueSongs": 10,
@@ -3418,15 +3454,6 @@
     "episodeCount": 37,
     "firstAppearance": "2014-03-01",
     "lastAppearance": "2026-09-02"
-  },
-  {
-    "name": "Biff Rose",
-    "totalPlays": 36,
-    "uniqueSongs": 14,
-    "uniqueAlbums": 3,
-    "episodeCount": 36,
-    "firstAppearance": "2013-07-31",
-    "lastAppearance": "2026-06-06"
   },
   {
     "name": "Cedric Burnside",
@@ -3456,24 +3483,6 @@
     "lastAppearance": "2026-10-24"
   },
   {
-    "name": "Don Bryant",
-    "totalPlays": 36,
-    "uniqueSongs": 10,
-    "uniqueAlbums": 3,
-    "episodeCount": 36,
-    "firstAppearance": "2020-06-17",
-    "lastAppearance": "2026-02-21"
-  },
-  {
-    "name": "Jana Jana",
-    "totalPlays": 36,
-    "uniqueSongs": 5,
-    "uniqueAlbums": 2,
-    "episodeCount": 36,
-    "firstAppearance": "2018-11-03",
-    "lastAppearance": "2026-04-01"
-  },
-  {
     "name": "John Lennon",
     "totalPlays": 36,
     "uniqueSongs": 21,
@@ -3492,6 +3501,15 @@
     "lastAppearance": "2026-11-04"
   },
   {
+    "name": "Marti Jones",
+    "totalPlays": 36,
+    "uniqueSongs": 10,
+    "uniqueAlbums": 4,
+    "episodeCount": 36,
+    "firstAppearance": "2013-09-04",
+    "lastAppearance": "2026-11-21"
+  },
+  {
     "name": "Michael Hall",
     "totalPlays": 36,
     "uniqueSongs": 13,
@@ -3508,15 +3526,6 @@
     "episodeCount": 36,
     "firstAppearance": "2013-10-30",
     "lastAppearance": "2026-10-31"
-  },
-  {
-    "name": "Nick Drake",
-    "totalPlays": 36,
-    "uniqueSongs": 12,
-    "uniqueAlbums": 8,
-    "episodeCount": 36,
-    "firstAppearance": "2013-11-06",
-    "lastAppearance": "2026-08-15"
   },
   {
     "name": "Pure Prairie League",
@@ -3573,6 +3582,15 @@
     "lastAppearance": "2025-09-10"
   },
   {
+    "name": "Elvis Costello & The Attractions",
+    "totalPlays": 35,
+    "uniqueSongs": 17,
+    "uniqueAlbums": 6,
+    "episodeCount": 35,
+    "firstAppearance": "2013-08-21",
+    "lastAppearance": "2026-12-05"
+  },
+  {
     "name": "Jed & Kelley",
     "totalPlays": 35,
     "uniqueSongs": 13,
@@ -3600,15 +3618,6 @@
     "lastAppearance": "2026-08-26"
   },
   {
-    "name": "Marti Jones",
-    "totalPlays": 35,
-    "uniqueSongs": 10,
-    "uniqueAlbums": 4,
-    "episodeCount": 35,
-    "firstAppearance": "2013-09-04",
-    "lastAppearance": "2026-05-30"
-  },
-  {
     "name": "Sarah Lee Guthrie & Johnny Irion",
     "totalPlays": 35,
     "uniqueSongs": 10,
@@ -3616,6 +3625,15 @@
     "episodeCount": 35,
     "firstAppearance": "2013-08-31",
     "lastAppearance": "2026-03-07"
+  },
+  {
+    "name": "Sunny War",
+    "totalPlays": 35,
+    "uniqueSongs": 18,
+    "uniqueAlbums": 2,
+    "episodeCount": 35,
+    "firstAppearance": "2023-07-19",
+    "lastAppearance": "2026-12-02"
   },
   {
     "name": "Tom Russell",
@@ -3636,13 +3654,13 @@
     "lastAppearance": "2026-09-23"
   },
   {
-    "name": "Elvis Costello & The Attractions",
+    "name": "Dolly Varden",
     "totalPlays": 34,
-    "uniqueSongs": 17,
-    "uniqueAlbums": 6,
+    "uniqueSongs": 15,
+    "uniqueAlbums": 4,
     "episodeCount": 34,
-    "firstAppearance": "2013-08-21",
-    "lastAppearance": "2026-06-10"
+    "firstAppearance": "2013-08-03",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "John Hammond",
@@ -3654,6 +3672,15 @@
     "lastAppearance": "2026-09-05"
   },
   {
+    "name": "Judy Collins",
+    "totalPlays": 34,
+    "uniqueSongs": 16,
+    "uniqueAlbums": 5,
+    "episodeCount": 34,
+    "firstAppearance": "2013-12-28",
+    "lastAppearance": "2026-11-18"
+  },
+  {
     "name": "Larry Raspberry & The High Steppers",
     "totalPlays": 34,
     "uniqueSongs": 9,
@@ -3663,6 +3690,15 @@
     "lastAppearance": "2026-06-24"
   },
   {
+    "name": "Linda Gail Lewis & Robbie Fulks",
+    "totalPlays": 34,
+    "uniqueSongs": 10,
+    "uniqueAlbums": 4,
+    "episodeCount": 34,
+    "firstAppearance": "2019-01-05",
+    "lastAppearance": "2026-12-09"
+  },
+  {
     "name": "McKendree Spring",
     "totalPlays": 34,
     "uniqueSongs": 6,
@@ -3670,15 +3706,6 @@
     "episodeCount": 34,
     "firstAppearance": "2014-01-01",
     "lastAppearance": "2026-07-01"
-  },
-  {
-    "name": "Sunny War",
-    "totalPlays": 34,
-    "uniqueSongs": 18,
-    "uniqueAlbums": 2,
-    "episodeCount": 34,
-    "firstAppearance": "2023-07-19",
-    "lastAppearance": "2026-10-31"
   },
   {
     "name": "The Little Willies",
@@ -3744,15 +3771,6 @@
     "lastAppearance": "2026-10-28"
   },
   {
-    "name": "Dolly Varden",
-    "totalPlays": 33,
-    "uniqueSongs": 15,
-    "uniqueAlbums": 4,
-    "episodeCount": 33,
-    "firstAppearance": "2013-08-03",
-    "lastAppearance": "2026-05-27"
-  },
-  {
     "name": "Ed Romanoff",
     "totalPlays": 33,
     "uniqueSongs": 12,
@@ -3760,6 +3778,15 @@
     "episodeCount": 33,
     "firstAppearance": "2014-07-09",
     "lastAppearance": "2026-08-26"
+  },
+  {
+    "name": "Grayson Capps",
+    "totalPlays": 33,
+    "uniqueSongs": 11,
+    "uniqueAlbums": 2,
+    "episodeCount": 33,
+    "firstAppearance": "2015-02-11",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Holly And The Heathens",
@@ -3778,24 +3805,6 @@
     "episodeCount": 33,
     "firstAppearance": "2015-06-27",
     "lastAppearance": "2026-10-24"
-  },
-  {
-    "name": "Judy Collins",
-    "totalPlays": 33,
-    "uniqueSongs": 16,
-    "uniqueAlbums": 5,
-    "episodeCount": 33,
-    "firstAppearance": "2013-12-28",
-    "lastAppearance": "2026-02-28"
-  },
-  {
-    "name": "Linda Gail Lewis & Robbie Fulks",
-    "totalPlays": 33,
-    "uniqueSongs": 10,
-    "uniqueAlbums": 3,
-    "episodeCount": 33,
-    "firstAppearance": "2019-01-05",
-    "lastAppearance": "2026-02-14"
   },
   {
     "name": "Little Feat",
@@ -3823,6 +3832,15 @@
     "episodeCount": 33,
     "firstAppearance": "2013-06-29",
     "lastAppearance": "2026-10-14"
+  },
+  {
+    "name": "Mose Allison",
+    "totalPlays": 33,
+    "uniqueSongs": 15,
+    "uniqueAlbums": 12,
+    "episodeCount": 33,
+    "firstAppearance": "2013-08-08",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "The Mastersons",
@@ -3870,6 +3888,24 @@
     "lastAppearance": "2026-09-12"
   },
   {
+    "name": "Davis Coen",
+    "totalPlays": 32,
+    "uniqueSongs": 12,
+    "uniqueAlbums": 5,
+    "episodeCount": 32,
+    "firstAppearance": "2013-07-20",
+    "lastAppearance": "2026-11-28"
+  },
+  {
+    "name": "Donovan",
+    "totalPlays": 32,
+    "uniqueSongs": 13,
+    "uniqueAlbums": 5,
+    "episodeCount": 32,
+    "firstAppearance": "2013-12-04",
+    "lastAppearance": "2026-12-05"
+  },
+  {
     "name": "Fred Neil",
     "totalPlays": 32,
     "uniqueSongs": 12,
@@ -3879,15 +3915,6 @@
     "lastAppearance": "2026-10-28"
   },
   {
-    "name": "Grayson Capps",
-    "totalPlays": 32,
-    "uniqueSongs": 11,
-    "uniqueAlbums": 2,
-    "episodeCount": 32,
-    "firstAppearance": "2015-02-11",
-    "lastAppearance": "2026-09-16"
-  },
-  {
     "name": "Jules Shear",
     "totalPlays": 32,
     "uniqueSongs": 19,
@@ -3895,6 +3922,15 @@
     "episodeCount": 32,
     "firstAppearance": "2014-11-29",
     "lastAppearance": "2026-08-19"
+  },
+  {
+    "name": "Kait Lawson",
+    "totalPlays": 32,
+    "uniqueSongs": 6,
+    "uniqueAlbums": 1,
+    "episodeCount": 32,
+    "firstAppearance": "2013-11-02",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Leo Kottke & Mike Gordon",
@@ -3915,15 +3951,6 @@
     "lastAppearance": "2026-10-07"
   },
   {
-    "name": "Mose Allison",
-    "totalPlays": 32,
-    "uniqueSongs": 15,
-    "uniqueAlbums": 12,
-    "episodeCount": 32,
-    "firstAppearance": "2013-08-08",
-    "lastAppearance": "2026-06-03"
-  },
-  {
     "name": "Radney Foster",
     "totalPlays": 32,
     "uniqueSongs": 11,
@@ -3940,6 +3967,24 @@
     "episodeCount": 32,
     "firstAppearance": "2017-08-12",
     "lastAppearance": "2026-03-11"
+  },
+  {
+    "name": "Sugar & The Hi Lows",
+    "totalPlays": 32,
+    "uniqueSongs": 16,
+    "uniqueAlbums": 9,
+    "episodeCount": 32,
+    "firstAppearance": "2014-02-01",
+    "lastAppearance": "2026-11-18"
+  },
+  {
+    "name": "Tim Krekel",
+    "totalPlays": 32,
+    "uniqueSongs": 8,
+    "uniqueAlbums": 2,
+    "episodeCount": 32,
+    "firstAppearance": "2013-08-28",
+    "lastAppearance": "2026-12-02"
   },
   {
     "name": "Al Anderson",
@@ -3969,22 +4014,22 @@
     "lastAppearance": "2026-11-11"
   },
   {
-    "name": "Davis Coen",
+    "name": "Help Yourself",
     "totalPlays": 31,
-    "uniqueSongs": 12,
-    "uniqueAlbums": 5,
+    "uniqueSongs": 9,
+    "uniqueAlbums": 2,
     "episodeCount": 31,
-    "firstAppearance": "2013-07-20",
-    "lastAppearance": "2026-05-23"
+    "firstAppearance": "2014-12-10",
+    "lastAppearance": "2026-11-14"
   },
   {
-    "name": "Donovan",
+    "name": "Jimmy Stephens, Jr. & The BCRD",
     "totalPlays": 31,
-    "uniqueSongs": 13,
-    "uniqueAlbums": 4,
+    "uniqueSongs": 7,
+    "uniqueAlbums": 2,
     "episodeCount": 31,
-    "firstAppearance": "2013-12-04",
-    "lastAppearance": "2026-07-18"
+    "firstAppearance": "2017-01-07",
+    "lastAppearance": "2026-12-05"
   },
   {
     "name": "Joy Of Cooking",
@@ -3996,15 +4041,6 @@
     "lastAppearance": "2026-09-23"
   },
   {
-    "name": "Kait Lawson",
-    "totalPlays": 31,
-    "uniqueSongs": 6,
-    "uniqueAlbums": 1,
-    "episodeCount": 31,
-    "firstAppearance": "2013-11-02",
-    "lastAppearance": "2026-02-28"
-  },
-  {
     "name": "Michael Nesmith",
     "totalPlays": 31,
     "uniqueSongs": 16,
@@ -4012,6 +4048,15 @@
     "episodeCount": 31,
     "firstAppearance": "2013-08-15",
     "lastAppearance": "2026-09-30"
+  },
+  {
+    "name": "Ollabelle",
+    "totalPlays": 31,
+    "uniqueSongs": 11,
+    "uniqueAlbums": 4,
+    "episodeCount": 31,
+    "firstAppearance": "2013-11-30",
+    "lastAppearance": "2026-11-14"
   },
   {
     "name": "Plainsong",
@@ -4023,22 +4068,13 @@
     "lastAppearance": "2025-11-01"
   },
   {
-    "name": "Sugar & The Hi Lows",
+    "name": "Will Sexton",
     "totalPlays": 31,
-    "uniqueSongs": 16,
-    "uniqueAlbums": 9,
-    "episodeCount": 31,
-    "firstAppearance": "2014-02-01",
-    "lastAppearance": "2026-02-11"
-  },
-  {
-    "name": "Tim Krekel",
-    "totalPlays": 31,
-    "uniqueSongs": 8,
+    "uniqueSongs": 12,
     "uniqueAlbums": 2,
     "episodeCount": 31,
-    "firstAppearance": "2013-08-28",
-    "lastAppearance": "2026-05-13"
+    "firstAppearance": "2020-03-14",
+    "lastAppearance": "2026-11-18"
   },
   {
     "name": "case/lang/veirs",
@@ -4059,15 +4095,6 @@
     "lastAppearance": "2026-09-30"
   },
   {
-    "name": "Help Yourself",
-    "totalPlays": 30,
-    "uniqueSongs": 9,
-    "uniqueAlbums": 2,
-    "episodeCount": 30,
-    "firstAppearance": "2014-12-10",
-    "lastAppearance": "2026-01-28"
-  },
-  {
     "name": "Hoyt Axton",
     "totalPlays": 30,
     "uniqueSongs": 10,
@@ -4077,13 +4104,13 @@
     "lastAppearance": "2026-09-19"
   },
   {
-    "name": "Jimmy Stephens, Jr. & The BCRD",
+    "name": "It's A Beautiful Day",
     "totalPlays": 30,
-    "uniqueSongs": 7,
+    "uniqueSongs": 4,
     "uniqueAlbums": 2,
     "episodeCount": 30,
-    "firstAppearance": "2017-01-07",
-    "lastAppearance": "2026-02-21"
+    "firstAppearance": "2014-08-27",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Mo Kenney",
@@ -4104,13 +4131,13 @@
     "lastAppearance": "2026-04-25"
   },
   {
-    "name": "Ollabelle",
+    "name": "Skip Battin",
     "totalPlays": 30,
-    "uniqueSongs": 11,
-    "uniqueAlbums": 4,
+    "uniqueSongs": 7,
+    "uniqueAlbums": 1,
     "episodeCount": 30,
-    "firstAppearance": "2013-11-30",
-    "lastAppearance": "2026-02-04"
+    "firstAppearance": "2014-10-01",
+    "lastAppearance": "2026-11-14"
   },
   {
     "name": "The Be Good Tanyas",
@@ -4131,13 +4158,13 @@
     "lastAppearance": "2026-01-21"
   },
   {
-    "name": "Will Sexton",
+    "name": "Victor Mecyssne",
     "totalPlays": 30,
-    "uniqueSongs": 11,
+    "uniqueSongs": 12,
     "uniqueAlbums": 2,
     "episodeCount": 30,
-    "firstAppearance": "2020-03-14",
-    "lastAppearance": "2026-01-28"
+    "firstAppearance": "2013-10-12",
+    "lastAppearance": "2026-11-14"
   },
   {
     "name": "William Bell",
@@ -4185,15 +4212,6 @@
     "lastAppearance": "2026-08-19"
   },
   {
-    "name": "It's A Beautiful Day",
-    "totalPlays": 29,
-    "uniqueSongs": 4,
-    "uniqueAlbums": 2,
-    "episodeCount": 29,
-    "firstAppearance": "2014-08-27",
-    "lastAppearance": "2026-02-25"
-  },
-  {
     "name": "J.D. Souther",
     "totalPlays": 29,
     "uniqueSongs": 6,
@@ -4221,6 +4239,24 @@
     "lastAppearance": "2026-07-01"
   },
   {
+    "name": "Madison Cunningham",
+    "totalPlays": 29,
+    "uniqueSongs": 16,
+    "uniqueAlbums": 2,
+    "episodeCount": 29,
+    "firstAppearance": "2023-03-18",
+    "lastAppearance": "2026-12-02"
+  },
+  {
+    "name": "Mary Lee's Corvette",
+    "totalPlays": 29,
+    "uniqueSongs": 8,
+    "uniqueAlbums": 12,
+    "episodeCount": 29,
+    "firstAppearance": "2015-03-25",
+    "lastAppearance": "2026-12-05"
+  },
+  {
     "name": "Me & Leah",
     "totalPlays": 29,
     "uniqueSongs": 7,
@@ -4230,22 +4266,13 @@
     "lastAppearance": "2022-10-26"
   },
   {
-    "name": "Skip Battin",
+    "name": "Susan McKeown & The Chanting House",
     "totalPlays": 29,
-    "uniqueSongs": 7,
+    "uniqueSongs": 10,
     "uniqueAlbums": 1,
     "episodeCount": 29,
-    "firstAppearance": "2014-10-01",
-    "lastAppearance": "2026-02-07"
-  },
-  {
-    "name": "Victor Mecyssne",
-    "totalPlays": 29,
-    "uniqueSongs": 12,
-    "uniqueAlbums": 2,
-    "episodeCount": 29,
-    "firstAppearance": "2013-10-12",
-    "lastAppearance": "2025-08-16"
+    "firstAppearance": "2014-03-15",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Al Stewart",
@@ -4284,24 +4311,6 @@
     "lastAppearance": "2026-05-20"
   },
   {
-    "name": "Madison Cunningham",
-    "totalPlays": 28,
-    "uniqueSongs": 16,
-    "uniqueAlbums": 2,
-    "episodeCount": 28,
-    "firstAppearance": "2023-03-18",
-    "lastAppearance": "2026-02-14"
-  },
-  {
-    "name": "Mary Lee's Corvette",
-    "totalPlays": 28,
-    "uniqueSongs": 8,
-    "uniqueAlbums": 12,
-    "episodeCount": 28,
-    "firstAppearance": "2015-03-25",
-    "lastAppearance": "2026-02-28"
-  },
-  {
     "name": "Peter Wolf",
     "totalPlays": 28,
     "uniqueSongs": 13,
@@ -4317,15 +4326,6 @@
     "uniqueAlbums": 2,
     "episodeCount": 28,
     "firstAppearance": "2013-08-21",
-    "lastAppearance": "2026-08-05"
-  },
-  {
-    "name": "Susan McKeown & The Chanting House",
-    "totalPlays": 28,
-    "uniqueSongs": 9,
-    "uniqueAlbums": 1,
-    "episodeCount": 28,
-    "firstAppearance": "2014-03-15",
     "lastAppearance": "2026-08-05"
   },
   {
@@ -4365,6 +4365,15 @@
     "lastAppearance": "2026-07-15"
   },
   {
+    "name": "David Crosby",
+    "totalPlays": 27,
+    "uniqueSongs": 6,
+    "uniqueAlbums": 1,
+    "episodeCount": 27,
+    "firstAppearance": "2013-12-07",
+    "lastAppearance": "2026-11-21"
+  },
+  {
     "name": "Graham Nash",
     "totalPlays": 27,
     "uniqueSongs": 9,
@@ -4399,6 +4408,15 @@
     "episodeCount": 27,
     "firstAppearance": "2013-07-20",
     "lastAppearance": "2026-10-28"
+  },
+  {
+    "name": "Mary Stuart",
+    "totalPlays": 27,
+    "uniqueSongs": 8,
+    "uniqueAlbums": 3,
+    "episodeCount": 27,
+    "firstAppearance": "2013-12-04",
+    "lastAppearance": "2026-11-28"
   },
   {
     "name": "Mike + Ruthy",
@@ -4464,15 +4482,6 @@
     "lastAppearance": "2026-10-24"
   },
   {
-    "name": "David Crosby",
-    "totalPlays": 26,
-    "uniqueSongs": 6,
-    "uniqueAlbums": 1,
-    "episodeCount": 26,
-    "firstAppearance": "2013-12-07",
-    "lastAppearance": "2026-04-25"
-  },
-  {
     "name": "Flying Burrito Brothers",
     "totalPlays": 26,
     "uniqueSongs": 12,
@@ -4500,13 +4509,13 @@
     "lastAppearance": "2026-10-07"
   },
   {
-    "name": "Mary Stuart",
+    "name": "Robert Plant",
     "totalPlays": 26,
-    "uniqueSongs": 8,
-    "uniqueAlbums": 3,
+    "uniqueSongs": 13,
+    "uniqueAlbums": 4,
     "episodeCount": 26,
-    "firstAppearance": "2013-12-04",
-    "lastAppearance": "2026-07-18"
+    "firstAppearance": "2014-02-15",
+    "lastAppearance": "2026-12-02"
   },
   {
     "name": "Susan Cowsill",
@@ -4543,6 +4552,15 @@
     "episodeCount": 25,
     "firstAppearance": "2013-07-27",
     "lastAppearance": "2026-09-05"
+  },
+  {
+    "name": "Brennen Leigh",
+    "totalPlays": 25,
+    "uniqueSongs": 20,
+    "uniqueAlbums": 7,
+    "episodeCount": 25,
+    "firstAppearance": "2023-08-16",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Colin Linden & Luther Dickinson",
@@ -4653,15 +4671,6 @@
     "lastAppearance": "2023-12-06"
   },
   {
-    "name": "Brennen Leigh",
-    "totalPlays": 24,
-    "uniqueSongs": 19,
-    "uniqueAlbums": 7,
-    "episodeCount": 24,
-    "firstAppearance": "2023-08-16",
-    "lastAppearance": "2026-09-16"
-  },
-  {
     "name": "Crazy Horse",
     "totalPlays": 24,
     "uniqueSongs": 8,
@@ -4680,6 +4689,15 @@
     "lastAppearance": "2026-09-09"
   },
   {
+    "name": "Eddie L. Smith",
+    "totalPlays": 24,
+    "uniqueSongs": 6,
+    "uniqueAlbums": 3,
+    "episodeCount": 24,
+    "firstAppearance": "2015-02-28",
+    "lastAppearance": "2026-11-28"
+  },
+  {
     "name": "Nora Jane Struthers & The Party Line",
     "totalPlays": 24,
     "uniqueSongs": 12,
@@ -4687,15 +4705,6 @@
     "episodeCount": 24,
     "firstAppearance": "2013-08-17",
     "lastAppearance": "2023-04-19"
-  },
-  {
-    "name": "Robert Plant",
-    "totalPlays": 24,
-    "uniqueSongs": 13,
-    "uniqueAlbums": 4,
-    "episodeCount": 24,
-    "firstAppearance": "2014-02-15",
-    "lastAppearance": "2026-11-11"
   },
   {
     "name": "Robinella",
@@ -4761,6 +4770,15 @@
     "lastAppearance": "2026-08-29"
   },
   {
+    "name": "Wyly Bigger",
+    "totalPlays": 24,
+    "uniqueSongs": 11,
+    "uniqueAlbums": 2,
+    "episodeCount": 24,
+    "firstAppearance": "2024-06-01",
+    "lastAppearance": "2026-11-28"
+  },
+  {
     "name": "Chip Taylor & Carrie Rodriguez",
     "totalPlays": 23,
     "uniqueSongs": 15,
@@ -4768,15 +4786,6 @@
     "episodeCount": 21,
     "firstAppearance": "2013-09-18",
     "lastAppearance": "2026-06-13"
-  },
-  {
-    "name": "Eddie L. Smith",
-    "totalPlays": 23,
-    "uniqueSongs": 6,
-    "uniqueAlbums": 3,
-    "episodeCount": 23,
-    "firstAppearance": "2015-02-28",
-    "lastAppearance": "2026-02-11"
   },
   {
     "name": "Elvis Costello & The Imposters",
@@ -4941,6 +4950,15 @@
     "lastAppearance": "2026-04-08"
   },
   {
+    "name": "Rick Danko",
+    "totalPlays": 22,
+    "uniqueSongs": 7,
+    "uniqueAlbums": 2,
+    "episodeCount": 22,
+    "firstAppearance": "2014-10-11",
+    "lastAppearance": "2026-11-18"
+  },
+  {
     "name": "The Backsliders",
     "totalPlays": 22,
     "uniqueSongs": 11,
@@ -5004,6 +5022,15 @@
     "lastAppearance": "2026-07-18"
   },
   {
+    "name": "Konner James",
+    "totalPlays": 21,
+    "uniqueSongs": 13,
+    "uniqueAlbums": 1,
+    "episodeCount": 21,
+    "firstAppearance": "2021-11-10",
+    "lastAppearance": "2026-12-09"
+  },
+  {
     "name": "Lamar Sorrento",
     "totalPlays": 21,
     "uniqueSongs": 12,
@@ -5022,24 +5049,6 @@
     "lastAppearance": "2025-02-15"
   },
   {
-    "name": "Rick Danko",
-    "totalPlays": 21,
-    "uniqueSongs": 6,
-    "uniqueAlbums": 2,
-    "episodeCount": 21,
-    "firstAppearance": "2014-10-11",
-    "lastAppearance": "2025-08-13"
-  },
-  {
-    "name": "Wyly Bigger",
-    "totalPlays": 21,
-    "uniqueSongs": 11,
-    "uniqueAlbums": 2,
-    "episodeCount": 21,
-    "firstAppearance": "2024-06-01",
-    "lastAppearance": "2026-11-11"
-  },
-  {
     "name": "Andy Grooms Living Room",
     "totalPlays": 20,
     "uniqueSongs": 5,
@@ -5049,6 +5058,15 @@
     "lastAppearance": "2026-04-22"
   },
   {
+    "name": "Elizabeth King & The Gospel Souls",
+    "totalPlays": 20,
+    "uniqueSongs": 7,
+    "uniqueAlbums": 2,
+    "episodeCount": 20,
+    "firstAppearance": "2021-06-09",
+    "lastAppearance": "2026-11-28"
+  },
+  {
     "name": "Grin",
     "totalPlays": 20,
     "uniqueSongs": 11,
@@ -5056,15 +5074,6 @@
     "episodeCount": 20,
     "firstAppearance": "2013-10-23",
     "lastAppearance": "2026-11-04"
-  },
-  {
-    "name": "Konner James",
-    "totalPlays": 20,
-    "uniqueSongs": 13,
-    "uniqueAlbums": 1,
-    "episodeCount": 20,
-    "firstAppearance": "2021-11-10",
-    "lastAppearance": "2026-02-28"
   },
   {
     "name": "Old & In The Way",
@@ -5175,13 +5184,13 @@
     "lastAppearance": "2026-08-29"
   },
   {
-    "name": "Elizabeth King & The Gospel Souls",
+    "name": "Davy Ray Bennett",
     "totalPlays": 19,
-    "uniqueSongs": 7,
-    "uniqueAlbums": 2,
+    "uniqueSongs": 10,
+    "uniqueAlbums": 1,
     "episodeCount": 19,
-    "firstAppearance": "2021-06-09",
-    "lastAppearance": "2026-02-21"
+    "firstAppearance": "2025-01-08",
+    "lastAppearance": "2026-11-21"
   },
   {
     "name": "Graham Parker & The Rumour",
@@ -5191,6 +5200,15 @@
     "episodeCount": 19,
     "firstAppearance": "2013-08-15",
     "lastAppearance": "2026-05-23"
+  },
+  {
+    "name": "Jaimee Harris",
+    "totalPlays": 19,
+    "uniqueSongs": 6,
+    "uniqueAlbums": 1,
+    "episodeCount": 19,
+    "firstAppearance": "2023-03-04",
+    "lastAppearance": "2026-12-05"
   },
   {
     "name": "Jeb Loy Nichols & The Westwood All-Stars",
@@ -5274,15 +5292,6 @@
     "lastAppearance": "2026-09-23"
   },
   {
-    "name": "Davy Ray Bennett",
-    "totalPlays": 18,
-    "uniqueSongs": 9,
-    "uniqueAlbums": 1,
-    "episodeCount": 18,
-    "firstAppearance": "2025-01-08",
-    "lastAppearance": "2026-02-11"
-  },
-  {
     "name": "Eric Lewis & Tommy Burroughs",
     "totalPlays": 18,
     "uniqueSongs": 6,
@@ -5299,15 +5308,6 @@
     "episodeCount": 18,
     "firstAppearance": "2024-12-14",
     "lastAppearance": "2025-11-05"
-  },
-  {
-    "name": "Jaimee Harris",
-    "totalPlays": 18,
-    "uniqueSongs": 6,
-    "uniqueAlbums": 1,
-    "episodeCount": 18,
-    "firstAppearance": "2023-03-04",
-    "lastAppearance": "2026-03-07"
   },
   {
     "name": "Luther Dickinson & Sisters Of The Strawberry Moon",
@@ -5544,6 +5544,15 @@
     "lastAppearance": "2021-02-10"
   },
   {
+    "name": "Anne Harris",
+    "totalPlays": 16,
+    "uniqueSongs": 10,
+    "uniqueAlbums": 2,
+    "episodeCount": 16,
+    "firstAppearance": "2024-09-11",
+    "lastAppearance": "2026-12-05"
+  },
+  {
     "name": "Cody Dickinson",
     "totalPlays": 16,
     "uniqueSongs": 8,
@@ -5670,15 +5679,6 @@
     "lastAppearance": "2022-11-09"
   },
   {
-    "name": "Anne Harris",
-    "totalPlays": 15,
-    "uniqueSongs": 9,
-    "uniqueAlbums": 2,
-    "episodeCount": 15,
-    "firstAppearance": "2024-09-11",
-    "lastAppearance": "2026-03-04"
-  },
-  {
     "name": "Chuck Mead",
     "totalPlays": 15,
     "uniqueSongs": 8,
@@ -5758,6 +5758,15 @@
     "episodeCount": 15,
     "firstAppearance": "2015-09-19",
     "lastAppearance": "2026-10-31"
+  },
+  {
+    "name": "Suzzy Roche & Lucy Wainwright Roche",
+    "totalPlays": 15,
+    "uniqueSongs": 5,
+    "uniqueAlbums": 1,
+    "episodeCount": 15,
+    "firstAppearance": "2020-11-25",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "The Peter Malick Group",
@@ -5850,15 +5859,6 @@
     "lastAppearance": "2026-02-28"
   },
   {
-    "name": "Suzzy Roche & Lucy Wainwright Roche",
-    "totalPlays": 14,
-    "uniqueSongs": 5,
-    "uniqueAlbums": 1,
-    "episodeCount": 14,
-    "firstAppearance": "2020-11-25",
-    "lastAppearance": "2026-02-21"
-  },
-  {
     "name": "The V-Roys",
     "totalPlays": 14,
     "uniqueSongs": 9,
@@ -5866,6 +5866,15 @@
     "episodeCount": 14,
     "firstAppearance": "2016-11-02",
     "lastAppearance": "2023-11-15"
+  },
+  {
+    "name": "Walt Wilkins & The Mystiqueros",
+    "totalPlays": 14,
+    "uniqueSongs": 7,
+    "uniqueAlbums": 5,
+    "episodeCount": 14,
+    "firstAppearance": "2013-06-22",
+    "lastAppearance": "2026-12-02"
   },
   {
     "name": "A.J. Croce",
@@ -5931,6 +5940,15 @@
     "lastAppearance": "2026-08-26"
   },
   {
+    "name": "Nathan Graham",
+    "totalPlays": 13,
+    "uniqueSongs": 6,
+    "uniqueAlbums": 2,
+    "episodeCount": 13,
+    "firstAppearance": "2025-06-14",
+    "lastAppearance": "2026-12-05"
+  },
+  {
     "name": "Peter Mulvey & SistaStrings",
     "totalPlays": 13,
     "uniqueSongs": 8,
@@ -5985,15 +6003,6 @@
     "lastAppearance": "2026-08-15"
   },
   {
-    "name": "Walt Wilkins & The Mystiqueros",
-    "totalPlays": 13,
-    "uniqueSongs": 6,
-    "uniqueAlbums": 5,
-    "episodeCount": 13,
-    "firstAppearance": "2013-06-22",
-    "lastAppearance": "2026-05-09"
-  },
-  {
     "name": "Alejandro Escovedo String Quintet",
     "totalPlays": 12,
     "uniqueSongs": 5,
@@ -6039,6 +6048,15 @@
     "lastAppearance": "2025-10-29"
   },
   {
+    "name": "Freakwater",
+    "totalPlays": 12,
+    "uniqueSongs": 11,
+    "uniqueAlbums": 4,
+    "episodeCount": 12,
+    "firstAppearance": "2023-01-07",
+    "lastAppearance": "2026-11-21"
+  },
+  {
     "name": "John Prine & Mac Wiseman",
     "totalPlays": 12,
     "uniqueSongs": 4,
@@ -6082,15 +6100,6 @@
     "episodeCount": 12,
     "firstAppearance": "2021-05-26",
     "lastAppearance": "2022-04-02"
-  },
-  {
-    "name": "Nathan Graham",
-    "totalPlays": 12,
-    "uniqueSongs": 5,
-    "uniqueAlbums": 2,
-    "episodeCount": 12,
-    "firstAppearance": "2025-06-14",
-    "lastAppearance": "2026-02-28"
   },
   {
     "name": "Paul \"Snowflake\" Taylor",
@@ -6183,13 +6192,13 @@
     "lastAppearance": "2021-01-09"
   },
   {
-    "name": "Freakwater",
+    "name": "Cassandra Wilson",
     "totalPlays": 11,
-    "uniqueSongs": 10,
-    "uniqueAlbums": 4,
+    "uniqueSongs": 9,
+    "uniqueAlbums": 6,
     "episodeCount": 11,
-    "firstAppearance": "2023-01-07",
-    "lastAppearance": "2026-02-25"
+    "firstAppearance": "2023-03-08",
+    "lastAppearance": "2026-11-18"
   },
   {
     "name": "Fred Eaglesmith & The Flying Squirrels",
@@ -6372,15 +6381,6 @@
     "lastAppearance": "2023-04-15"
   },
   {
-    "name": "Cassandra Wilson",
-    "totalPlays": 10,
-    "uniqueSongs": 8,
-    "uniqueAlbums": 5,
-    "episodeCount": 10,
-    "firstAppearance": "2023-03-08",
-    "lastAppearance": "2026-02-14"
-  },
-  {
     "name": "Five Chinese Brothers",
     "totalPlays": 10,
     "uniqueSongs": 5,
@@ -6424,6 +6424,15 @@
     "episodeCount": 10,
     "firstAppearance": "2023-01-04",
     "lastAppearance": "2026-10-03"
+  },
+  {
+    "name": "Miko Marks",
+    "totalPlays": 10,
+    "uniqueSongs": 8,
+    "uniqueAlbums": 2,
+    "episodeCount": 10,
+    "firstAppearance": "2024-05-22",
+    "lastAppearance": "2026-12-05"
   },
   {
     "name": "Patterson Hood",
@@ -6579,6 +6588,15 @@
     "lastAppearance": "2024-02-07"
   },
   {
+    "name": "Leon Timbo",
+    "totalPlays": 9,
+    "uniqueSongs": 5,
+    "uniqueAlbums": 2,
+    "episodeCount": 9,
+    "firstAppearance": "2024-02-10",
+    "lastAppearance": "2026-12-09"
+  },
+  {
     "name": "Linda Ronstadt & Emmylou Harris",
     "totalPlays": 9,
     "uniqueSongs": 4,
@@ -6586,6 +6604,15 @@
     "episodeCount": 9,
     "firstAppearance": "2015-01-07",
     "lastAppearance": "2025-01-25"
+  },
+  {
+    "name": "Loudon Wainwright",
+    "totalPlays": 9,
+    "uniqueSongs": 8,
+    "uniqueAlbums": 7,
+    "episodeCount": 9,
+    "firstAppearance": "2013-09-28",
+    "lastAppearance": "2026-11-25"
   },
   {
     "name": "Sunny Sweeney",
@@ -6669,6 +6696,15 @@
     "lastAppearance": "2021-10-02"
   },
   {
+    "name": "Circle Birds",
+    "totalPlays": 8,
+    "uniqueSongs": 7,
+    "uniqueAlbums": 1,
+    "episodeCount": 8,
+    "firstAppearance": "2026-11-11",
+    "lastAppearance": "2026-12-09"
+  },
+  {
     "name": "Dwight Yoakam",
     "totalPlays": 8,
     "uniqueSongs": 2,
@@ -6687,6 +6723,15 @@
     "lastAppearance": "2026-05-27"
   },
   {
+    "name": "Jim Infantino",
+    "totalPlays": 8,
+    "uniqueSongs": 6,
+    "uniqueAlbums": 1,
+    "episodeCount": 8,
+    "firstAppearance": "2025-11-15",
+    "lastAppearance": "2026-11-14"
+  },
+  {
     "name": "Judee Sill",
     "totalPlays": 8,
     "uniqueSongs": 7,
@@ -6694,24 +6739,6 @@
     "episodeCount": 8,
     "firstAppearance": "2023-01-11",
     "lastAppearance": "2026-09-19"
-  },
-  {
-    "name": "Leon Timbo",
-    "totalPlays": 8,
-    "uniqueSongs": 5,
-    "uniqueAlbums": 2,
-    "episodeCount": 8,
-    "firstAppearance": "2024-02-10",
-    "lastAppearance": "2026-02-21"
-  },
-  {
-    "name": "Loudon Wainwright",
-    "totalPlays": 8,
-    "uniqueSongs": 7,
-    "uniqueAlbums": 7,
-    "episodeCount": 8,
-    "firstAppearance": "2013-09-28",
-    "lastAppearance": "2025-12-24"
   },
   {
     "name": "S.G. Goodman",
@@ -6795,13 +6822,22 @@
     "lastAppearance": "2025-06-18"
   },
   {
-    "name": "Jim Infantino",
+    "name": "Gaby Moreno",
     "totalPlays": 7,
     "uniqueSongs": 5,
+    "uniqueAlbums": 3,
+    "episodeCount": 7,
+    "firstAppearance": "2024-05-01",
+    "lastAppearance": "2026-11-28"
+  },
+  {
+    "name": "Jack Barksdale",
+    "totalPlays": 7,
+    "uniqueSongs": 6,
     "uniqueAlbums": 1,
     "episodeCount": 7,
-    "firstAppearance": "2025-11-15",
-    "lastAppearance": "2026-02-14"
+    "firstAppearance": "2026-11-14",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Kelley Mickwee, Colin Brooks & John Chipman",
@@ -6829,6 +6865,15 @@
     "episodeCount": 7,
     "firstAppearance": "2021-05-15",
     "lastAppearance": "2026-01-03"
+  },
+  {
+    "name": "Lizz Wright & Kenny Banks",
+    "totalPlays": 7,
+    "uniqueSongs": 5,
+    "uniqueAlbums": 1,
+    "episodeCount": 7,
+    "firstAppearance": "2026-10-03",
+    "lastAppearance": "2026-12-05"
   },
   {
     "name": "Margo Price",
@@ -6948,15 +6993,6 @@
     "lastAppearance": "2026-10-03"
   },
   {
-    "name": "Gaby Moreno",
-    "totalPlays": 6,
-    "uniqueSongs": 4,
-    "uniqueAlbums": 2,
-    "episodeCount": 6,
-    "firstAppearance": "2024-05-01",
-    "lastAppearance": "2026-02-28"
-  },
-  {
     "name": "Gerry Mulligan Quartet",
     "totalPlays": 6,
     "uniqueSongs": 6,
@@ -7036,15 +7072,6 @@
     "episodeCount": 6,
     "firstAppearance": "2025-09-13",
     "lastAppearance": "2026-08-26"
-  },
-  {
-    "name": "Lizz Wright & Kenny Banks",
-    "totalPlays": 6,
-    "uniqueSongs": 5,
-    "uniqueAlbums": 1,
-    "episodeCount": 6,
-    "firstAppearance": "2026-10-03",
-    "lastAppearance": "2026-11-11"
   },
   {
     "name": "Neil Young & The International Harvesters",
@@ -7479,6 +7506,15 @@
     "lastAppearance": "2026-10-10"
   },
   {
+    "name": "Floyd Mercantile",
+    "totalPlays": 4,
+    "uniqueSongs": 4,
+    "uniqueAlbums": 1,
+    "episodeCount": 4,
+    "firstAppearance": "2026-08-22",
+    "lastAppearance": "2026-11-18"
+  },
+  {
     "name": "Greg Hisky & His Dixie Whiskey Boys",
     "totalPlays": 4,
     "uniqueSongs": 1,
@@ -7495,6 +7531,15 @@
     "episodeCount": 4,
     "firstAppearance": "2014-12-20",
     "lastAppearance": "2024-12-21"
+  },
+  {
+    "name": "Herbie Mann",
+    "totalPlays": 4,
+    "uniqueSongs": 2,
+    "uniqueAlbums": 0,
+    "episodeCount": 4,
+    "firstAppearance": "2022-09-24",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Jason & The Scorchers",
@@ -7560,13 +7605,13 @@
     "lastAppearance": "2026-04-08"
   },
   {
-    "name": "Miko Marks",
+    "name": "Mary Hatley",
     "totalPlays": 4,
     "uniqueSongs": 4,
-    "uniqueAlbums": 2,
+    "uniqueAlbums": 1,
     "episodeCount": 4,
-    "firstAppearance": "2024-05-22",
-    "lastAppearance": "2026-11-11"
+    "firstAppearance": "2026-11-28",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Miranda Lambert",
@@ -7693,6 +7738,15 @@
     "episodeCount": 4,
     "firstAppearance": "2021-03-03",
     "lastAppearance": "2026-09-19"
+  },
+  {
+    "name": "The Hellecasters",
+    "totalPlays": 4,
+    "uniqueSongs": 2,
+    "uniqueAlbums": 0,
+    "episodeCount": 4,
+    "firstAppearance": "2022-10-01",
+    "lastAppearance": "2026-12-02"
   },
   {
     "name": "The Meters",
@@ -7848,6 +7902,15 @@
     "lastAppearance": "2018-10-10"
   },
   {
+    "name": "Corey Harris",
+    "totalPlays": 3,
+    "uniqueSongs": 3,
+    "uniqueAlbums": 2,
+    "episodeCount": 3,
+    "firstAppearance": "2025-09-06",
+    "lastAppearance": "2026-11-21"
+  },
+  {
     "name": "Corinne Bailey Rae",
     "totalPlays": 3,
     "uniqueSongs": 1,
@@ -7891,15 +7954,6 @@
     "episodeCount": 3,
     "firstAppearance": "2022-07-09",
     "lastAppearance": "2026-01-14"
-  },
-  {
-    "name": "Floyd Mercantile",
-    "totalPlays": 3,
-    "uniqueSongs": 3,
-    "uniqueAlbums": 1,
-    "episodeCount": 3,
-    "firstAppearance": "2026-08-22",
-    "lastAppearance": "2026-10-07"
   },
   {
     "name": "Galactic",
@@ -7963,15 +8017,6 @@
     "episodeCount": 3,
     "firstAppearance": "2021-11-10",
     "lastAppearance": "2025-03-08"
-  },
-  {
-    "name": "Herbie Mann",
-    "totalPlays": 3,
-    "uniqueSongs": 2,
-    "uniqueAlbums": 0,
-    "episodeCount": 3,
-    "firstAppearance": "2022-09-24",
-    "lastAppearance": "2025-05-07"
   },
   {
     "name": "Holly Cole",
@@ -8089,6 +8134,15 @@
     "episodeCount": 3,
     "firstAppearance": "2022-08-03",
     "lastAppearance": "2025-11-05"
+  },
+  {
+    "name": "Manzanita y su Conjunto",
+    "totalPlays": 3,
+    "uniqueSongs": 1,
+    "uniqueAlbums": 0,
+    "episodeCount": 3,
+    "firstAppearance": "2023-02-18",
+    "lastAppearance": "2026-11-18"
   },
   {
     "name": "Martin Denny",
@@ -8323,15 +8377,6 @@
     "episodeCount": 3,
     "firstAppearance": "2018-12-08",
     "lastAppearance": "2025-12-20"
-  },
-  {
-    "name": "The Hellecasters",
-    "totalPlays": 3,
-    "uniqueSongs": 1,
-    "uniqueAlbums": 0,
-    "episodeCount": 3,
-    "firstAppearance": "2022-10-01",
-    "lastAppearance": "2025-02-26"
   },
   {
     "name": "The McCrary Sisters",
@@ -8676,15 +8721,6 @@
     "lastAppearance": "2019-03-27"
   },
   {
-    "name": "Corey Harris",
-    "totalPlays": 2,
-    "uniqueSongs": 2,
-    "uniqueAlbums": 1,
-    "episodeCount": 2,
-    "firstAppearance": "2025-09-06",
-    "lastAppearance": "2026-02-14"
-  },
-  {
     "name": "Cotton & Coal",
     "totalPlays": 2,
     "uniqueSongs": 1,
@@ -8737,6 +8773,15 @@
     "episodeCount": 2,
     "firstAppearance": "2016-08-06",
     "lastAppearance": "2017-09-09"
+  },
+  {
+    "name": "Deion James",
+    "totalPlays": 2,
+    "uniqueSongs": 2,
+    "uniqueAlbums": 0,
+    "episodeCount": 2,
+    "firstAppearance": "2026-12-05",
+    "lastAppearance": "2026-12-09"
   },
   {
     "name": "Derek Trucks & Susan Tedeschi",
@@ -9144,15 +9189,6 @@
     "lastAppearance": "2020-02-08"
   },
   {
-    "name": "Manzanita y su Conjunto",
-    "totalPlays": 2,
-    "uniqueSongs": 1,
-    "uniqueAlbums": 0,
-    "episodeCount": 2,
-    "firstAppearance": "2023-02-18",
-    "lastAppearance": "2025-01-15"
-  },
-  {
     "name": "Margo Price & Joshua Hedley",
     "totalPlays": 2,
     "uniqueSongs": 1,
@@ -9459,6 +9495,15 @@
     "lastAppearance": "2019-04-10"
   },
   {
+    "name": "Vince Guaraldi Trio",
+    "totalPlays": 2,
+    "uniqueSongs": 2,
+    "uniqueAlbums": 0,
+    "episodeCount": 2,
+    "firstAppearance": "2022-03-02",
+    "lastAppearance": "2026-11-25"
+  },
+  {
     "name": "Willie Mitchell",
     "totalPlays": 2,
     "uniqueSongs": 2,
@@ -9493,6 +9538,15 @@
     "episodeCount": 1,
     "firstAppearance": "2018-10-31",
     "lastAppearance": "2018-10-31"
+  },
+  {
+    "name": "Alban Berg Quartett",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "uniqueAlbums": 0,
+    "episodeCount": 1,
+    "firstAppearance": "2026-11-28",
+    "lastAppearance": "2026-11-28"
   },
   {
     "name": "Albert Collins",
@@ -9855,15 +9909,6 @@
     "lastAppearance": "2014-11-01"
   },
   {
-    "name": "Circle Birds",
-    "totalPlays": 1,
-    "uniqueSongs": 1,
-    "uniqueAlbums": 1,
-    "episodeCount": 1,
-    "firstAppearance": "2026-11-11",
-    "lastAppearance": "2026-11-11"
-  },
-  {
     "name": "Coleman Hawkins & Manny Alban",
     "totalPlays": 1,
     "uniqueSongs": 1,
@@ -10062,6 +10107,15 @@
     "lastAppearance": "2023-08-12"
   },
   {
+    "name": "Eddie Lang, Joe Venuti and Their All Star Orchestra",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "uniqueAlbums": 0,
+    "episodeCount": 1,
+    "firstAppearance": "2026-11-14",
+    "lastAppearance": "2026-11-14"
+  },
+  {
     "name": "Edgar Meyer & Chris Thile",
     "totalPlays": 1,
     "uniqueSongs": 1,
@@ -10078,6 +10132,15 @@
     "episodeCount": 1,
     "firstAppearance": "2026-03-14",
     "lastAppearance": "2026-03-14"
+  },
+  {
+    "name": "El Michel's Affair",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "uniqueAlbums": 0,
+    "episodeCount": 1,
+    "firstAppearance": "2026-11-21",
+    "lastAppearance": "2026-11-21"
   },
   {
     "name": "Eliza Gilkyson, John Gorka, Lynn Miles, et al",
@@ -10105,6 +10168,15 @@
     "episodeCount": 1,
     "firstAppearance": "2016-12-24",
     "lastAppearance": "2016-12-24"
+  },
+  {
+    "name": "Elizabeth Cook & Wynona",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "uniqueAlbums": 1,
+    "episodeCount": 1,
+    "firstAppearance": "2026-11-14",
+    "lastAppearance": "2026-11-14"
   },
   {
     "name": "Emmanuel Ax & Yo Yo Ma",
@@ -11590,15 +11662,6 @@
     "episodeCount": 1,
     "firstAppearance": "2019-06-01",
     "lastAppearance": "2019-06-01"
-  },
-  {
-    "name": "Vince Guaraldi Trio",
-    "totalPlays": 1,
-    "uniqueSongs": 1,
-    "uniqueAlbums": 0,
-    "episodeCount": 1,
-    "firstAppearance": "2022-03-02",
-    "lastAppearance": "2022-03-02"
   },
   {
     "name": "Waylon Jennings",

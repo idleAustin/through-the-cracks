@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-11-14T06:00:10.731Z",
-  "latestEpisodeId": "4423069433994810612",
-  "totalEpisodes": 1344,
-  "totalSongPlays": 37659,
-  "uniqueArtists": 1292,
-  "uniqueAlbums": 5199,
-  "uniqueSongs": 16285,
-  "oneSpinArtists": 239,
-  "oneSpinSongs": 6996,
+  "lastUpdated": "2026-12-10T22:52:45.064Z",
+  "latestEpisodeId": "7653473064653297153",
+  "totalEpisodes": 1352,
+  "totalSongPlays": 37890,
+  "uniqueArtists": 1299,
+  "uniqueAlbums": 5213,
+  "uniqueSongs": 16376,
+  "oneSpinArtists": 241,
+  "oneSpinSongs": 7032,
   "dateRange": {
     "earliest": "2013-06-22",
-    "latest": "2026-11-11"
+    "latest": "2026-12-09"
   },
   "topArtists": [
     {
       "name": "Todd Snider",
-      "plays": 308
+      "plays": 310
     },
     {
       "name": "Bob Dylan",
@@ -27,7 +27,7 @@
     },
     {
       "name": "Jim Lauderdale",
-      "plays": 214
+      "plays": 215
     },
     {
       "name": "John Prine",
@@ -47,11 +47,11 @@
     },
     {
       "name": "Bonnie Raitt",
-      "plays": 177
+      "plays": 179
     },
     {
-      "name": "Rodney Crowell",
-      "plays": 175
+      "name": "Dan Montgomery",
+      "plays": 177
     }
   ],
   "topSongs": [
@@ -197,9 +197,9 @@
     },
     {
       "year": "2026",
-      "episodeCount": 86,
-      "songCount": 2466,
-      "uniqueArtists": 726
+      "episodeCount": 94,
+      "songCount": 2697,
+      "uniqueArtists": 741
     }
   ]
 }
