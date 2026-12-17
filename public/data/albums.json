@@ -2,9 +2,16 @@
   {
     "artist": "Rebecca Almond",
     "album": "Rebecca Almond",
-    "totalPlays": 50,
+    "totalPlays": 51,
     "uniqueSongs": 7,
     "firstAppearance": "2013-07-31"
+  },
+  {
+    "artist": "Kinky Friedman",
+    "album": "Resurrection",
+    "totalPlays": 43,
+    "uniqueSongs": 7,
+    "firstAppearance": "2019-11-02"
   },
   {
     "artist": "Delta Joe Sanders",
@@ -12,13 +19,6 @@
     "totalPlays": 42,
     "uniqueSongs": 8,
     "firstAppearance": "2019-12-07"
-  },
-  {
-    "artist": "Kinky Friedman",
-    "album": "Resurrection",
-    "totalPlays": 42,
-    "uniqueSongs": 7,
-    "firstAppearance": "2019-11-02"
   },
   {
     "artist": "Amy LaVere",
@@ -105,6 +105,20 @@
     "firstAppearance": "2019-02-02"
   },
   {
+    "artist": "David Halley",
+    "album": "Stray Dog Talk",
+    "totalPlays": 34,
+    "uniqueSongs": 9,
+    "firstAppearance": "2014-01-08"
+  },
+  {
+    "artist": "Don Bryant",
+    "album": "You Make Me Feel",
+    "totalPlays": 34,
+    "uniqueSongs": 8,
+    "firstAppearance": "2020-06-17"
+  },
+  {
     "artist": "Donna The Buffalo",
     "album": "Positive Friction",
     "totalPlays": 34,
@@ -126,20 +140,6 @@
     "firstAppearance": "2019-05-11"
   },
   {
-    "artist": "David Halley",
-    "album": "Stray Dog Talk",
-    "totalPlays": 33,
-    "uniqueSongs": 9,
-    "firstAppearance": "2014-01-08"
-  },
-  {
-    "artist": "Don Bryant",
-    "album": "You Make Me Feel",
-    "totalPlays": 33,
-    "uniqueSongs": 8,
-    "firstAppearance": "2020-06-17"
-  },
-  {
     "artist": "K.C. Jones",
     "album": "Queen Of The In Between",
     "totalPlays": 33,
@@ -159,6 +159,13 @@
     "totalPlays": 33,
     "uniqueSongs": 6,
     "firstAppearance": "2015-12-12"
+  },
+  {
+    "artist": "Kait Lawson",
+    "album": "Until We Drown",
+    "totalPlays": 32,
+    "uniqueSongs": 6,
+    "firstAppearance": "2013-11-02"
   },
   {
     "artist": "Kelsey Waldon",
@@ -222,13 +229,6 @@
     "totalPlays": 31,
     "uniqueSongs": 7,
     "firstAppearance": "2019-08-31"
-  },
-  {
-    "artist": "Kait Lawson",
-    "album": "Until We Drown",
-    "totalPlays": 31,
-    "uniqueSongs": 6,
-    "firstAppearance": "2013-11-02"
   },
   {
     "artist": "Linda Gail Lewis & Robbie Fulks",
@@ -308,6 +308,13 @@
     "firstAppearance": "2017-08-12"
   },
   {
+    "artist": "Skip Battin",
+    "album": "Skip",
+    "totalPlays": 30,
+    "uniqueSongs": 7,
+    "firstAppearance": "2014-10-01"
+  },
+  {
     "artist": "William Bell",
     "album": "This Is Where I Live",
     "totalPlays": 30,
@@ -327,6 +334,20 @@
     "totalPlays": 29,
     "uniqueSongs": 8,
     "firstAppearance": "2021-07-07"
+  },
+  {
+    "artist": "Heather Eatman",
+    "album": "Gorgeous Maze",
+    "totalPlays": 29,
+    "uniqueSongs": 13,
+    "firstAppearance": "2021-03-06"
+  },
+  {
+    "artist": "It's A Beautiful Day",
+    "album": "It's A Beautiful Day",
+    "totalPlays": 29,
+    "uniqueSongs": 3,
+    "firstAppearance": "2014-08-27"
   },
   {
     "artist": "Kim Richardson",
@@ -357,18 +378,25 @@
     "firstAppearance": "2013-10-16"
   },
   {
-    "artist": "Skip Battin",
-    "album": "Skip",
-    "totalPlays": 29,
-    "uniqueSongs": 7,
-    "firstAppearance": "2014-10-01"
-  },
-  {
     "artist": "Southern Avenue",
     "album": "Keep On",
     "totalPlays": 29,
     "uniqueSongs": 6,
     "firstAppearance": "2019-05-18"
+  },
+  {
+    "artist": "Susan McKeown & The Chanting House",
+    "album": "Bones",
+    "totalPlays": 29,
+    "uniqueSongs": 10,
+    "firstAppearance": "2014-03-15"
+  },
+  {
+    "artist": "T-Bone Burnett",
+    "album": "The Criminal Under My Own Hat",
+    "totalPlays": 29,
+    "uniqueSongs": 8,
+    "firstAppearance": "2013-09-04"
   },
   {
     "artist": "The Secret Sisters",
@@ -392,18 +420,11 @@
     "firstAppearance": "2014-01-04"
   },
   {
-    "artist": "Heather Eatman",
-    "album": "Gorgeous Maze",
+    "artist": "Help Yourself",
+    "album": "Strange Affair",
     "totalPlays": 28,
-    "uniqueSongs": 13,
-    "firstAppearance": "2021-03-06"
-  },
-  {
-    "artist": "It's A Beautiful Day",
-    "album": "It's A Beautiful Day",
-    "totalPlays": 28,
-    "uniqueSongs": 3,
-    "firstAppearance": "2014-08-27"
+    "uniqueSongs": 7,
+    "firstAppearance": "2014-12-10"
   },
   {
     "artist": "J.D. Souther",
@@ -411,6 +432,13 @@
     "totalPlays": 28,
     "uniqueSongs": 6,
     "firstAppearance": "2013-10-09"
+  },
+  {
+    "artist": "Jimmy Stephens, Jr. & The BCRD",
+    "album": "Road Ready",
+    "totalPlays": 28,
+    "uniqueSongs": 6,
+    "firstAppearance": "2017-01-07"
   },
   {
     "artist": "Kieran Kane & Rayna Gellert",
@@ -439,20 +467,6 @@
     "totalPlays": 28,
     "uniqueSongs": 6,
     "firstAppearance": "2019-10-26"
-  },
-  {
-    "artist": "Susan McKeown & The Chanting House",
-    "album": "Bones",
-    "totalPlays": 28,
-    "uniqueSongs": 9,
-    "firstAppearance": "2014-03-15"
-  },
-  {
-    "artist": "T-Bone Burnett",
-    "album": "The Criminal Under My Own Hat",
-    "totalPlays": 28,
-    "uniqueSongs": 7,
-    "firstAppearance": "2013-09-04"
   },
   {
     "artist": "Tony Manard & The Big Ole Band",
@@ -497,18 +511,18 @@
     "firstAppearance": "2013-08-08"
   },
   {
+    "artist": "David Crosby",
+    "album": "If I Could Only Remember My Name",
+    "totalPlays": 27,
+    "uniqueSongs": 6,
+    "firstAppearance": "2013-12-07"
+  },
+  {
     "artist": "Drew Holcomb & The Neighbors",
     "album": "Dragons",
     "totalPlays": 27,
     "uniqueSongs": 8,
     "firstAppearance": "2019-08-24"
-  },
-  {
-    "artist": "Help Yourself",
-    "album": "Strange Affair",
-    "totalPlays": 27,
-    "uniqueSongs": 7,
-    "firstAppearance": "2014-12-10"
   },
   {
     "artist": "Jen Mize",
@@ -523,13 +537,6 @@
     "totalPlays": 27,
     "uniqueSongs": 7,
     "firstAppearance": "2019-06-22"
-  },
-  {
-    "artist": "Jimmy Stephens, Jr. & The BCRD",
-    "album": "Road Ready",
-    "totalPlays": 27,
-    "uniqueSongs": 6,
-    "firstAppearance": "2017-01-07"
   },
   {
     "artist": "Joe Henry",
@@ -714,13 +721,6 @@
     "firstAppearance": "2016-09-17"
   },
   {
-    "artist": "David Crosby",
-    "album": "If I Could Only Remember My Name",
-    "totalPlays": 26,
-    "uniqueSongs": 6,
-    "firstAppearance": "2013-12-07"
-  },
-  {
     "artist": "Hem",
     "album": "Eveningland",
     "totalPlays": 26,
@@ -742,6 +742,13 @@
     "firstAppearance": "2019-01-26"
   },
   {
+    "artist": "Kim Richey",
+    "album": "Thorn In My Heart",
+    "totalPlays": 26,
+    "uniqueSongs": 6,
+    "firstAppearance": "2013-06-22"
+  },
+  {
     "artist": "Larkin Poe",
     "album": "Venom & Faith",
     "totalPlays": 26,
@@ -754,6 +761,13 @@
     "totalPlays": 26,
     "uniqueSongs": 6,
     "firstAppearance": "2013-06-22"
+  },
+  {
+    "artist": "Melody Gardot",
+    "album": "Currency Of Man",
+    "totalPlays": 26,
+    "uniqueSongs": 5,
+    "firstAppearance": "2015-08-29"
   },
   {
     "artist": "Nicki Bluhm & The Gramblers",
@@ -869,6 +883,13 @@
   },
   {
     "artist": "Dan Montgomery",
+    "album": "Dispatches From The Desert",
+    "totalPlays": 25,
+    "uniqueSongs": 9,
+    "firstAppearance": "2026-02-04"
+  },
+  {
+    "artist": "Dan Montgomery",
     "album": "Smoke And Mirrors",
     "totalPlays": 25,
     "uniqueSongs": 8,
@@ -880,13 +901,6 @@
     "totalPlays": 25,
     "uniqueSongs": 8,
     "firstAppearance": "2013-09-11"
-  },
-  {
-    "artist": "Kim Richey",
-    "album": "Thorn In My Heart",
-    "totalPlays": 25,
-    "uniqueSongs": 6,
-    "firstAppearance": "2013-06-22"
   },
   {
     "artist": "Larkin Poe",
@@ -915,13 +929,6 @@
     "totalPlays": 25,
     "uniqueSongs": 8,
     "firstAppearance": "2020-05-02"
-  },
-  {
-    "artist": "Melody Gardot",
-    "album": "Currency Of Man",
-    "totalPlays": 25,
-    "uniqueSongs": 5,
-    "firstAppearance": "2015-08-29"
   },
   {
     "artist": "Memphis Ukulele Band",
@@ -994,6 +1001,13 @@
     "firstAppearance": "2020-02-29"
   },
   {
+    "artist": "Sarah Lee Guthrie & Johnny Irion",
+    "album": "Wassaic Way",
+    "totalPlays": 25,
+    "uniqueSongs": 6,
+    "firstAppearance": "2013-08-31"
+  },
+  {
     "artist": "Sid Selvidge",
     "album": "A Little Bit Of Rain",
     "totalPlays": 25,
@@ -1013,6 +1027,13 @@
     "totalPlays": 25,
     "uniqueSongs": 5,
     "firstAppearance": "2019-03-09"
+  },
+  {
+    "artist": "Tim Krekel",
+    "album": "Happy Town",
+    "totalPlays": 25,
+    "uniqueSongs": 6,
+    "firstAppearance": "2013-08-28"
   },
   {
     "artist": "Todd Snider",
@@ -1183,6 +1204,13 @@
     "firstAppearance": "2017-08-26"
   },
   {
+    "artist": "Mary Stuart",
+    "album": "Scribble",
+    "totalPlays": 24,
+    "uniqueSongs": 8,
+    "firstAppearance": "2013-12-04"
+  },
+  {
     "artist": "Memphis Dawls",
     "album": "Rooted In The Bone",
     "totalPlays": 24,
@@ -1202,13 +1230,6 @@
     "totalPlays": 24,
     "uniqueSongs": 11,
     "firstAppearance": "2021-12-15"
-  },
-  {
-    "artist": "Sarah Lee Guthrie & Johnny Irion",
-    "album": "Wassaic Way",
-    "totalPlays": 24,
-    "uniqueSongs": 6,
-    "firstAppearance": "2013-08-31"
   },
   {
     "artist": "Ted Horrell & The Monday Night Card",
@@ -1244,13 +1265,6 @@
     "totalPlays": 24,
     "uniqueSongs": 5,
     "firstAppearance": "2015-03-28"
-  },
-  {
-    "artist": "Tim Krekel",
-    "album": "Happy Town",
-    "totalPlays": 24,
-    "uniqueSongs": 6,
-    "firstAppearance": "2013-08-28"
   },
   {
     "artist": "Tommy Malone",
@@ -1300,6 +1314,13 @@
     "totalPlays": 23,
     "uniqueSongs": 11,
     "firstAppearance": "2021-01-13"
+  },
+  {
+    "artist": "Dolly Varden",
+    "album": "For A While",
+    "totalPlays": 23,
+    "uniqueSongs": 8,
+    "firstAppearance": "2013-08-03"
   },
   {
     "artist": "Frazey Ford",
@@ -1365,18 +1386,18 @@
     "firstAppearance": "2013-10-02"
   },
   {
-    "artist": "Mary Stuart",
-    "album": "Scribble",
-    "totalPlays": 23,
-    "uniqueSongs": 8,
-    "firstAppearance": "2013-12-04"
-  },
-  {
     "artist": "Patty Griffin",
     "album": "Patty Griffin",
     "totalPlays": 23,
     "uniqueSongs": 7,
     "firstAppearance": "2019-03-09"
+  },
+  {
+    "artist": "Peter Case",
+    "album": "Doctor Moan",
+    "totalPlays": 23,
+    "uniqueSongs": 9,
+    "firstAppearance": "2023-04-08"
   },
   {
     "artist": "South Memphis String Band",
@@ -1391,6 +1412,13 @@
     "totalPlays": 23,
     "uniqueSongs": 10,
     "firstAppearance": "2021-07-28"
+  },
+  {
+    "artist": "The Local Honeys",
+    "album": "The Local Honeys",
+    "totalPlays": 23,
+    "uniqueSongs": 8,
+    "firstAppearance": "2022-08-03"
   },
   {
     "artist": "The Roches",
@@ -1470,6 +1498,13 @@
     "firstAppearance": "2013-08-17"
   },
   {
+    "artist": "Brigitte Demeyer",
+    "album": "Savannah Road",
+    "totalPlays": 22,
+    "uniqueSongs": 8,
+    "firstAppearance": "2015-01-17"
+  },
+  {
     "artist": "Colin Brooks, Kelley Mickwee & John Chipman",
     "album": "Birds Of A Feather",
     "totalPlays": 22,
@@ -1503,13 +1538,6 @@
     "totalPlays": 22,
     "uniqueSongs": 7,
     "firstAppearance": "2014-06-21"
-  },
-  {
-    "artist": "Dolly Varden",
-    "album": "For A While",
-    "totalPlays": 22,
-    "uniqueSongs": 8,
-    "firstAppearance": "2013-08-03"
   },
   {
     "artist": "Gurf Morlix",
@@ -1561,13 +1589,6 @@
     "firstAppearance": "2021-08-11"
   },
   {
-    "artist": "Peter Case",
-    "album": "Doctor Moan",
-    "totalPlays": 22,
-    "uniqueSongs": 9,
-    "firstAppearance": "2023-04-08"
-  },
-  {
     "artist": "Peter Mulvey",
     "album": "Silver Ladder",
     "totalPlays": 22,
@@ -1603,6 +1624,13 @@
     "firstAppearance": "2020-06-13"
   },
   {
+    "artist": "Shemekia Copeland",
+    "album": "Done Come Too Far",
+    "totalPlays": 22,
+    "uniqueSongs": 9,
+    "firstAppearance": "2022-09-03"
+  },
+  {
     "artist": "Shovels & Rope",
     "album": "Swimmin' Time",
     "totalPlays": 22,
@@ -1615,13 +1643,6 @@
     "totalPlays": 22,
     "uniqueSongs": 11,
     "firstAppearance": "2022-09-10"
-  },
-  {
-    "artist": "The Local Honeys",
-    "album": "The Local Honeys",
-    "totalPlays": 22,
-    "uniqueSongs": 8,
-    "firstAppearance": "2022-08-03"
   },
   {
     "artist": "The Roches",
@@ -1643,6 +1664,20 @@
     "totalPlays": 22,
     "uniqueSongs": 8,
     "firstAppearance": "2021-03-20"
+  },
+  {
+    "artist": "Watkins Family Hour",
+    "album": "Vol. II",
+    "totalPlays": 22,
+    "uniqueSongs": 9,
+    "firstAppearance": "2022-08-31"
+  },
+  {
+    "artist": "Alejandro Escovedo",
+    "album": "The Crossing",
+    "totalPlays": 21,
+    "uniqueSongs": 7,
+    "firstAppearance": "2018-09-23"
   },
   {
     "artist": "Amy Ray",
@@ -1692,13 +1727,6 @@
     "totalPlays": 21,
     "uniqueSongs": 5,
     "firstAppearance": "2013-08-08"
-  },
-  {
-    "artist": "Brigitte Demeyer",
-    "album": "Savannah Road",
-    "totalPlays": 21,
-    "uniqueSongs": 8,
-    "firstAppearance": "2015-01-17"
   },
   {
     "artist": "Brigitte Demeyer",
@@ -1764,6 +1792,13 @@
     "firstAppearance": "2013-12-04"
   },
   {
+    "artist": "Eddie L. Smith",
+    "album": "I'm Stayin' Long",
+    "totalPlays": 21,
+    "uniqueSongs": 6,
+    "firstAppearance": "2015-02-28"
+  },
+  {
     "artist": "Hayes Carll",
     "album": "Alone Together Sessions",
     "totalPlays": 21,
@@ -1811,6 +1846,20 @@
     "totalPlays": 21,
     "uniqueSongs": 3,
     "firstAppearance": "2016-01-09"
+  },
+  {
+    "artist": "Kelley McRae",
+    "album": "This Side Of Night",
+    "totalPlays": 21,
+    "uniqueSongs": 7,
+    "firstAppearance": "2021-01-13"
+  },
+  {
+    "artist": "Konner James",
+    "album": "Konner James Radio",
+    "totalPlays": 21,
+    "uniqueSongs": 13,
+    "firstAppearance": "2021-11-10"
   },
   {
     "artist": "Larkin Poe",
@@ -1876,6 +1925,13 @@
     "firstAppearance": "2015-03-11"
   },
   {
+    "artist": "Lynn Miles",
+    "album": "Winter",
+    "totalPlays": 21,
+    "uniqueSongs": 11,
+    "firstAppearance": "2016-01-23"
+  },
+  {
     "artist": "Madison Cunningham",
     "album": "Revealer",
     "totalPlays": 21,
@@ -1902,6 +1958,13 @@
     "totalPlays": 21,
     "uniqueSongs": 6,
     "firstAppearance": "2014-05-31"
+  },
+  {
+    "artist": "Ray Davies",
+    "album": "Americana",
+    "totalPlays": 21,
+    "uniqueSongs": 7,
+    "firstAppearance": "2017-04-29"
   },
   {
     "artist": "River Whyless",
@@ -1932,11 +1995,11 @@
     "firstAppearance": "2022-12-14"
   },
   {
-    "artist": "Shemekia Copeland",
-    "album": "Done Come Too Far",
+    "artist": "Serena Ryder",
+    "album": "The Art Of Falling Apart",
     "totalPlays": 21,
-    "uniqueSongs": 9,
-    "firstAppearance": "2022-09-03"
+    "uniqueSongs": 10,
+    "firstAppearance": "2021-04-28"
   },
   {
     "artist": "Terri Binion",
@@ -1974,13 +2037,6 @@
     "firstAppearance": "2013-07-13"
   },
   {
-    "artist": "Alejandro Escovedo",
-    "album": "The Crossing",
-    "totalPlays": 20,
-    "uniqueSongs": 7,
-    "firstAppearance": "2018-09-23"
-  },
-  {
     "artist": "Amanda Shires",
     "album": "Take It Like A Man",
     "totalPlays": 20,
@@ -1993,6 +2049,20 @@
     "totalPlays": 20,
     "uniqueSongs": 5,
     "firstAppearance": "2014-01-29"
+  },
+  {
+    "artist": "Anny Celsi",
+    "album": "Tangle-Free World",
+    "totalPlays": 20,
+    "uniqueSongs": 8,
+    "firstAppearance": "2013-11-13"
+  },
+  {
+    "artist": "Big Star",
+    "album": "#1 Record",
+    "totalPlays": 20,
+    "uniqueSongs": 8,
+    "firstAppearance": "2013-11-06"
   },
   {
     "artist": "Blair Combest",
@@ -2023,13 +2093,6 @@
     "firstAppearance": "2016-07-02"
   },
   {
-    "artist": "Dan Montgomery",
-    "album": "Dispatches From The Desert",
-    "totalPlays": 20,
-    "uniqueSongs": 8,
-    "firstAppearance": "2026-02-04"
-  },
-  {
     "artist": "Dave Carter & Tracy Grammer",
     "album": "Drum Hat Buddha",
     "totalPlays": 20,
@@ -2051,13 +2114,6 @@
     "firstAppearance": "2015-01-24"
   },
   {
-    "artist": "Eddie L. Smith",
-    "album": "I'm Stayin' Long",
-    "totalPlays": 20,
-    "uniqueSongs": 6,
-    "firstAppearance": "2015-02-28"
-  },
-  {
     "artist": "Eliza Gilkyson",
     "album": "Home",
     "totalPlays": 20,
@@ -2070,6 +2126,13 @@
     "totalPlays": 20,
     "uniqueSongs": 8,
     "firstAppearance": "2021-06-19"
+  },
+  {
+    "artist": "Grayson Capps",
+    "album": "Scarlett Roses",
+    "totalPlays": 20,
+    "uniqueSongs": 7,
+    "firstAppearance": "2018-02-04"
   },
   {
     "artist": "Indigo Girls",
@@ -2128,25 +2191,11 @@
     "firstAppearance": "2013-12-04"
   },
   {
-    "artist": "Kelley McRae",
-    "album": "This Side Of Night",
-    "totalPlays": 20,
-    "uniqueSongs": 7,
-    "firstAppearance": "2021-01-13"
-  },
-  {
     "artist": "Kelley Mickwee",
     "album": "Everything Beautiful",
     "totalPlays": 20,
     "uniqueSongs": 8,
     "firstAppearance": "2024-10-05"
-  },
-  {
-    "artist": "Konner James",
-    "album": "Konner James Radio",
-    "totalPlays": 20,
-    "uniqueSongs": 13,
-    "firstAppearance": "2021-11-10"
   },
   {
     "artist": "Larry Campbell & Teresa Williams",
@@ -2189,13 +2238,6 @@
     "totalPlays": 20,
     "uniqueSongs": 4,
     "firstAppearance": "2016-11-05"
-  },
-  {
-    "artist": "Lynn Miles",
-    "album": "Winter",
-    "totalPlays": 20,
-    "uniqueSongs": 11,
-    "firstAppearance": "2016-01-23"
   },
   {
     "artist": "Madeleine Peyroux",
@@ -2269,17 +2311,17 @@
   },
   {
     "artist": "Randall Bramblett",
+    "album": "Paradise Breakdown",
+    "totalPlays": 20,
+    "uniqueSongs": 12,
+    "firstAppearance": "2024-11-06"
+  },
+  {
+    "artist": "Randall Bramblett",
     "album": "Pine Needle Fire",
     "totalPlays": 20,
     "uniqueSongs": 12,
     "firstAppearance": "2021-01-02"
-  },
-  {
-    "artist": "Ray Davies",
-    "album": "Americana",
-    "totalPlays": 20,
-    "uniqueSongs": 7,
-    "firstAppearance": "2017-04-29"
   },
   {
     "artist": "Ray Wylie Hubbard",
@@ -2294,6 +2336,13 @@
     "totalPlays": 20,
     "uniqueSongs": 8,
     "firstAppearance": "2017-02-25"
+  },
+  {
+    "artist": "Rick Danko",
+    "album": "Rick Danko",
+    "totalPlays": 20,
+    "uniqueSongs": 5,
+    "firstAppearance": "2014-10-11"
   },
   {
     "artist": "Rosanne Cash",
@@ -2322,13 +2371,6 @@
     "totalPlays": 20,
     "uniqueSongs": 11,
     "firstAppearance": "2024-02-03"
-  },
-  {
-    "artist": "Serena Ryder",
-    "album": "The Art Of Falling Apart",
-    "totalPlays": 20,
-    "uniqueSongs": 10,
-    "firstAppearance": "2021-04-28"
   },
   {
     "artist": "Shannon McNally",
@@ -2408,6 +2450,13 @@
     "firstAppearance": "2020-07-18"
   },
   {
+    "artist": "The Stray Birds",
+    "album": "Let It Pass",
+    "totalPlays": 20,
+    "uniqueSongs": 7,
+    "firstAppearance": "2018-09-23"
+  },
+  {
     "artist": "Tony Manard",
     "album": "Know Why",
     "totalPlays": 20,
@@ -2422,13 +2471,6 @@
     "firstAppearance": "2023-06-21"
   },
   {
-    "artist": "Watkins Family Hour",
-    "album": "Vol. II",
-    "totalPlays": 20,
-    "uniqueSongs": 8,
-    "firstAppearance": "2022-08-31"
-  },
-  {
     "artist": "Will Kimbrough",
     "album": "Spring Break",
     "totalPlays": 20,
@@ -2441,6 +2483,13 @@
     "totalPlays": 20,
     "uniqueSongs": 5,
     "firstAppearance": "2020-10-14"
+  },
+  {
+    "artist": "Willie Sugarcapps",
+    "album": "Magnolia Springs",
+    "totalPlays": 20,
+    "uniqueSongs": 4,
+    "firstAppearance": "2014-05-24"
   },
   {
     "artist": "Amy Speace & The Orphan Brigade",
@@ -2464,13 +2513,6 @@
     "firstAppearance": "2019-08-24"
   },
   {
-    "artist": "Anny Celsi",
-    "album": "Tangle-Free World",
-    "totalPlays": 19,
-    "uniqueSongs": 7,
-    "firstAppearance": "2013-11-13"
-  },
-  {
     "artist": "Becca Mancari",
     "album": "Good Woman",
     "totalPlays": 19,
@@ -2483,13 +2525,6 @@
     "totalPlays": 19,
     "uniqueSongs": 9,
     "firstAppearance": "2018-05-19"
-  },
-  {
-    "artist": "Big Star",
-    "album": "#1 Record",
-    "totalPlays": 19,
-    "uniqueSongs": 8,
-    "firstAppearance": "2013-11-06"
   },
   {
     "artist": "Birds Of Chicago",
@@ -2541,6 +2576,13 @@
     "firstAppearance": "2023-08-23"
   },
   {
+    "artist": "Davy Ray Bennett",
+    "album": "Out Here",
+    "totalPlays": 19,
+    "uniqueSongs": 10,
+    "firstAppearance": "2025-01-08"
+  },
+  {
     "artist": "Drew Holcomb & The Neighbors",
     "album": "Strangers No More",
     "totalPlays": 19,
@@ -2553,6 +2595,13 @@
     "totalPlays": 19,
     "uniqueSongs": 8,
     "firstAppearance": "2022-07-20"
+  },
+  {
+    "artist": "Elizabeth King & The Gospel Souls",
+    "album": "Living In The Last Days",
+    "totalPlays": 19,
+    "uniqueSongs": 7,
+    "firstAppearance": "2021-06-09"
   },
   {
     "artist": "Emily Scott Robinson",
@@ -2583,13 +2632,6 @@
     "firstAppearance": "2013-08-08"
   },
   {
-    "artist": "Grayson Capps",
-    "album": "Scarlett Roses",
-    "totalPlays": 19,
-    "uniqueSongs": 7,
-    "firstAppearance": "2018-02-04"
-  },
-  {
     "artist": "Gretchen Peters",
     "album": "The Show: Live From The UK",
     "totalPlays": 19,
@@ -2609,6 +2651,20 @@
     "totalPlays": 19,
     "uniqueSongs": 7,
     "firstAppearance": "2018-02-10"
+  },
+  {
+    "artist": "Ida Mae",
+    "album": "Thunder Above You",
+    "totalPlays": 19,
+    "uniqueSongs": 12,
+    "firstAppearance": "2023-11-11"
+  },
+  {
+    "artist": "Jaimee Harris",
+    "album": "Boomerang Town",
+    "totalPlays": 19,
+    "uniqueSongs": 6,
+    "firstAppearance": "2023-03-04"
   },
   {
     "artist": "Jeffrey Foucault",
@@ -2709,6 +2765,13 @@
     "firstAppearance": "2020-10-14"
   },
   {
+    "artist": "Libbi Bosworth",
+    "album": "Outskirts Of You",
+    "totalPlays": 19,
+    "uniqueSongs": 5,
+    "firstAppearance": "2014-01-01"
+  },
+  {
     "artist": "Loveland Duren",
     "album": "Next",
     "totalPlays": 19,
@@ -2786,20 +2849,6 @@
     "firstAppearance": "2023-06-24"
   },
   {
-    "artist": "Randall Bramblett",
-    "album": "Paradise Breakdown",
-    "totalPlays": 19,
-    "uniqueSongs": 11,
-    "firstAppearance": "2024-11-06"
-  },
-  {
-    "artist": "Rick Danko",
-    "album": "Rick Danko",
-    "totalPlays": 19,
-    "uniqueSongs": 4,
-    "firstAppearance": "2014-10-11"
-  },
-  {
     "artist": "River Whyless",
     "album": "Monoflora",
     "totalPlays": 19,
@@ -2826,6 +2875,13 @@
     "totalPlays": 19,
     "uniqueSongs": 5,
     "firstAppearance": "2013-08-03"
+  },
+  {
+    "artist": "Shovels & Rope",
+    "album": "Little Seeds",
+    "totalPlays": 19,
+    "uniqueSongs": 6,
+    "firstAppearance": "2016-10-29"
   },
   {
     "artist": "Stephen Stills",
@@ -2863,13 +2919,6 @@
     "firstAppearance": "2016-06-11"
   },
   {
-    "artist": "The Stray Birds",
-    "album": "Let It Pass",
-    "totalPlays": 19,
-    "uniqueSongs": 7,
-    "firstAppearance": "2018-09-23"
-  },
-  {
     "artist": "The Weepies",
     "album": "Hideaway",
     "totalPlays": 19,
@@ -2896,13 +2945,6 @@
     "totalPlays": 19,
     "uniqueSongs": 8,
     "firstAppearance": "2023-07-26"
-  },
-  {
-    "artist": "Willie Sugarcapps",
-    "album": "Magnolia Springs",
-    "totalPlays": 19,
-    "uniqueSongs": 4,
-    "firstAppearance": "2014-05-24"
   },
   {
     "artist": "Alejandro Escovedo",
@@ -3010,13 +3052,6 @@
     "firstAppearance": "2013-07-31"
   },
   {
-    "artist": "Davy Ray Bennett",
-    "album": "Out Here",
-    "totalPlays": 18,
-    "uniqueSongs": 9,
-    "firstAppearance": "2025-01-08"
-  },
-  {
     "artist": "Dayna Kurtz",
     "album": "Secret Canon Vol. 2",
     "totalPlays": 18,
@@ -3052,18 +3087,18 @@
     "firstAppearance": "2018-02-10"
   },
   {
-    "artist": "Elizabeth King & The Gospel Souls",
-    "album": "Living In The Last Days",
-    "totalPlays": 18,
-    "uniqueSongs": 7,
-    "firstAppearance": "2021-06-09"
-  },
-  {
     "artist": "Gary Louris",
     "album": "Dark Country",
     "totalPlays": 18,
     "uniqueSongs": 9,
     "firstAppearance": "2025-02-22"
+  },
+  {
+    "artist": "George Harrison",
+    "album": "Living In The Material World",
+    "totalPlays": 18,
+    "uniqueSongs": 4,
+    "firstAppearance": "2013-09-04"
   },
   {
     "artist": "Gretchen Peters",
@@ -3087,25 +3122,11 @@
     "firstAppearance": "2018-07-21"
   },
   {
-    "artist": "Ida Mae",
-    "album": "Thunder Above You",
-    "totalPlays": 18,
-    "uniqueSongs": 12,
-    "firstAppearance": "2023-11-11"
-  },
-  {
     "artist": "Jack Hardy & Friends",
     "album": "Live On TTC 1.8.00",
     "totalPlays": 18,
     "uniqueSongs": 5,
     "firstAppearance": "2017-07-19"
-  },
-  {
-    "artist": "Jaimee Harris",
-    "album": "Boomerang Town",
-    "totalPlays": 18,
-    "uniqueSongs": 6,
-    "firstAppearance": "2023-03-04"
   },
   {
     "artist": "Jason Isbell & The 400 Unit",
@@ -3190,13 +3211,6 @@
     "totalPlays": 18,
     "uniqueSongs": 7,
     "firstAppearance": "2015-07-11"
-  },
-  {
-    "artist": "Libbi Bosworth",
-    "album": "Outskirts Of You",
-    "totalPlays": 18,
-    "uniqueSongs": 5,
-    "firstAppearance": "2014-01-01"
   },
   {
     "artist": "Lori McKenna",
@@ -3311,13 +3325,6 @@
     "firstAppearance": "2021-05-29"
   },
   {
-    "artist": "Shovels & Rope",
-    "album": "Little Seeds",
-    "totalPlays": 18,
-    "uniqueSongs": 6,
-    "firstAppearance": "2016-10-29"
-  },
-  {
     "artist": "Slaid Cleaves",
     "album": "Ghost On The Car Radio",
     "totalPlays": 18,
@@ -3358,6 +3365,13 @@
     "totalPlays": 18,
     "uniqueSongs": 7,
     "firstAppearance": "2022-11-02"
+  },
+  {
+    "artist": "Terri Binion",
+    "album": "Fool",
+    "totalPlays": 18,
+    "uniqueSongs": 6,
+    "firstAppearance": "2013-09-21"
   },
   {
     "artist": "The Band",
@@ -3542,11 +3556,25 @@
     "firstAppearance": "2020-06-27"
   },
   {
+    "artist": "Bonnie Raitt",
+    "album": "Bonnie Raitt",
+    "totalPlays": 17,
+    "uniqueSongs": 9,
+    "firstAppearance": "2013-12-14"
+  },
+  {
     "artist": "Brandi Carlile",
     "album": "In These Silent Days",
     "totalPlays": 17,
     "uniqueSongs": 6,
     "firstAppearance": "2021-10-09"
+  },
+  {
+    "artist": "Brennen Leigh",
+    "album": "Ain't Through Honky Tonkin' Yet",
+    "totalPlays": 17,
+    "uniqueSongs": 12,
+    "firstAppearance": "2023-08-16"
   },
   {
     "artist": "Bruce Cockburn",
@@ -3682,13 +3710,6 @@
     "firstAppearance": "2025-01-25"
   },
   {
-    "artist": "George Harrison",
-    "album": "Living In The Material World",
-    "totalPlays": 17,
-    "uniqueSongs": 3,
-    "firstAppearance": "2013-09-04"
-  },
-  {
     "artist": "Graham Parker",
     "album": "The Mona Lisa's Sister",
     "totalPlays": 17,
@@ -3736,6 +3757,13 @@
     "totalPlays": 17,
     "uniqueSongs": 5,
     "firstAppearance": "2016-08-17"
+  },
+  {
+    "artist": "Jana Jana",
+    "album": "Anderson Coral",
+    "totalPlays": 17,
+    "uniqueSongs": 5,
+    "firstAppearance": "2019-07-17"
   },
   {
     "artist": "Jeremy Scott",
@@ -3990,6 +4018,13 @@
     "firstAppearance": "2022-06-15"
   },
   {
+    "artist": "Sunny War",
+    "album": "Armageddon In A Summer Dress",
+    "totalPlays": 17,
+    "uniqueSongs": 8,
+    "firstAppearance": "2025-03-08"
+  },
+  {
     "artist": "Sweetwater",
     "album": "Cycles: The Reprise Collection",
     "totalPlays": 17,
@@ -4002,13 +4037,6 @@
     "totalPlays": 17,
     "uniqueSongs": 11,
     "firstAppearance": "2024-09-25"
-  },
-  {
-    "artist": "Terri Binion",
-    "album": "Fool",
-    "totalPlays": 17,
-    "uniqueSongs": 6,
-    "firstAppearance": "2013-09-21"
   },
   {
     "artist": "The Backsliders",
@@ -4123,20 +4151,6 @@
     "firstAppearance": "2013-07-31"
   },
   {
-    "artist": "Bonnie Raitt",
-    "album": "Bonnie Raitt",
-    "totalPlays": 16,
-    "uniqueSongs": 8,
-    "firstAppearance": "2013-12-14"
-  },
-  {
-    "artist": "Brennen Leigh",
-    "album": "Ain't Through Honky Tonkin' Yet",
-    "totalPlays": 16,
-    "uniqueSongs": 11,
-    "firstAppearance": "2023-08-16"
-  },
-  {
     "artist": "Carrie Rodriguez",
     "album": "Live In Louisville",
     "totalPlays": 16,
@@ -4198,6 +4212,13 @@
     "totalPlays": 16,
     "uniqueSongs": 9,
     "firstAppearance": "2023-06-21"
+  },
+  {
+    "artist": "Daddy",
+    "album": "For A Second Time",
+    "totalPlays": 16,
+    "uniqueSongs": 6,
+    "firstAppearance": "2013-07-24"
   },
   {
     "artist": "Dan Bern & Jane's Great Dane",
@@ -4289,13 +4310,6 @@
     "totalPlays": 16,
     "uniqueSongs": 5,
     "firstAppearance": "2013-09-18"
-  },
-  {
-    "artist": "Jana Jana",
-    "album": "Anderson Coral",
-    "totalPlays": 16,
-    "uniqueSongs": 5,
-    "firstAppearance": "2019-07-17"
   },
   {
     "artist": "Jesse Winchester",
@@ -4529,6 +4543,13 @@
     "firstAppearance": "2022-02-23"
   },
   {
+    "artist": "Marlee MacLeod",
+    "album": "Vertigo",
+    "totalPlays": 16,
+    "uniqueSongs": 5,
+    "firstAppearance": "2014-03-05"
+  },
+  {
     "artist": "Marshall Crenshaw",
     "album": "#392: The EP Collection",
     "totalPlays": 16,
@@ -4611,6 +4632,13 @@
     "totalPlays": 16,
     "uniqueSongs": 5,
     "firstAppearance": "2013-09-21"
+  },
+  {
+    "artist": "Paul Kelly",
+    "album": "The Merri Soul Sessions",
+    "totalPlays": 16,
+    "uniqueSongs": 8,
+    "firstAppearance": "2015-01-24"
   },
   {
     "artist": "Peter Wolf",
@@ -4753,13 +4781,6 @@
     "firstAppearance": "2021-11-17"
   },
   {
-    "artist": "Sunny War",
-    "album": "Armageddon In A Summer Dress",
-    "totalPlays": 16,
-    "uniqueSongs": 8,
-    "firstAppearance": "2025-03-08"
-  },
-  {
     "artist": "Taj Mahal",
     "album": "Giant Step/ De Ole Folks At Home",
     "totalPlays": 16,
@@ -4779,6 +4800,13 @@
     "totalPlays": 16,
     "uniqueSongs": 8,
     "firstAppearance": "2021-11-17"
+  },
+  {
+    "artist": "The Duhks",
+    "album": "Fast Paced World",
+    "totalPlays": 16,
+    "uniqueSongs": 8,
+    "firstAppearance": "2015-06-24"
   },
   {
     "artist": "The Little Willies",
@@ -4823,11 +4851,25 @@
     "firstAppearance": "2013-12-04"
   },
   {
+    "artist": "Tony Joe White",
+    "album": "Smoke From The Chimney",
+    "totalPlays": 16,
+    "uniqueSongs": 9,
+    "firstAppearance": "2021-05-22"
+  },
+  {
     "artist": "Tracy Grammer",
     "album": "Low Tide",
     "totalPlays": 16,
     "uniqueSongs": 6,
     "firstAppearance": "2018-02-04"
+  },
+  {
+    "artist": "Victor Mecyssne",
+    "album": "Personal Mercury",
+    "totalPlays": 16,
+    "uniqueSongs": 6,
+    "firstAppearance": "2013-10-12"
   },
   {
     "artist": "Walt Wilkins",
@@ -4886,6 +4928,13 @@
     "firstAppearance": "2013-10-09"
   },
   {
+    "artist": "Bailey Bigger",
+    "album": "Coyote Red",
+    "totalPlays": 15,
+    "uniqueSongs": 8,
+    "firstAppearance": "2022-03-26"
+  },
+  {
     "artist": "Ben Vaughn",
     "album": "Dressed In Black",
     "totalPlays": 15,
@@ -4919,6 +4968,20 @@
     "totalPlays": 15,
     "uniqueSongs": 8,
     "firstAppearance": "2023-08-26"
+  },
+  {
+    "artist": "Bob Schneider",
+    "album": "The Texas Bluegrass Massacre",
+    "totalPlays": 15,
+    "uniqueSongs": 9,
+    "firstAppearance": "2025-12-06"
+  },
+  {
+    "artist": "Bonnie Raitt",
+    "album": "Fundamental",
+    "totalPlays": 15,
+    "uniqueSongs": 9,
+    "firstAppearance": "2013-07-31"
   },
   {
     "artist": "Bonnie Raitt",
@@ -4975,13 +5038,6 @@
     "totalPlays": 15,
     "uniqueSongs": 9,
     "firstAppearance": "2021-01-20"
-  },
-  {
-    "artist": "Daddy",
-    "album": "For A Second Time",
-    "totalPlays": 15,
-    "uniqueSongs": 6,
-    "firstAppearance": "2013-07-24"
   },
   {
     "artist": "Dan Hicks & His Hot Licks",
@@ -5244,6 +5300,13 @@
   },
   {
     "artist": "Justin Townes Earle",
+    "album": "Harlem River Blues",
+    "totalPlays": 15,
+    "uniqueSongs": 7,
+    "firstAppearance": "2014-01-29"
+  },
+  {
+    "artist": "Justin Townes Earle",
     "album": "Single Mothers",
     "totalPlays": 15,
     "uniqueSongs": 5,
@@ -5255,6 +5318,13 @@
     "totalPlays": 15,
     "uniqueSongs": 7,
     "firstAppearance": "2013-08-31"
+  },
+  {
+    "artist": "Kevin Welch",
+    "album": "Life Down Here On Earth",
+    "totalPlays": 15,
+    "uniqueSongs": 4,
+    "firstAppearance": "2014-01-15"
   },
   {
     "artist": "Kim Richey",
@@ -5320,6 +5390,13 @@
     "firstAppearance": "2013-07-20"
   },
   {
+    "artist": "Lucius",
+    "album": "Lucius",
+    "totalPlays": 15,
+    "uniqueSongs": 9,
+    "firstAppearance": "2025-05-24"
+  },
+  {
     "artist": "Lucy Kaplansky",
     "album": "Over The Hills",
     "totalPlays": 15,
@@ -5376,13 +5453,6 @@
     "firstAppearance": "2013-08-17"
   },
   {
-    "artist": "Marlee MacLeod",
-    "album": "Vertigo",
-    "totalPlays": 15,
-    "uniqueSongs": 4,
-    "firstAppearance": "2014-03-05"
-  },
-  {
     "artist": "Marshall Chapman",
     "album": "Inside Job",
     "totalPlays": 15,
@@ -5402,6 +5472,13 @@
     "totalPlays": 15,
     "uniqueSongs": 6,
     "firstAppearance": "2025-03-22"
+  },
+  {
+    "artist": "Mose Allison",
+    "album": "The Way Of The World",
+    "totalPlays": 15,
+    "uniqueSongs": 3,
+    "firstAppearance": "2013-08-08"
   },
   {
     "artist": "Natalie Merchant",
@@ -5444,13 +5521,6 @@
     "totalPlays": 15,
     "uniqueSongs": 7,
     "firstAppearance": "2017-09-09"
-  },
-  {
-    "artist": "Paul Kelly",
-    "album": "The Merri Soul Sessions",
-    "totalPlays": 15,
-    "uniqueSongs": 8,
-    "firstAppearance": "2015-01-24"
   },
   {
     "artist": "Paul Thorn",
@@ -5607,6 +5677,13 @@
     "firstAppearance": "2014-04-19"
   },
   {
+    "artist": "Suzzy Roche & Lucy Wainwright Roche",
+    "album": "I Can Still Hear You",
+    "totalPlays": 15,
+    "uniqueSongs": 5,
+    "firstAppearance": "2020-11-25"
+  },
+  {
     "artist": "Taj Mahal",
     "album": "Savoy",
     "totalPlays": 15,
@@ -5621,13 +5698,6 @@
     "firstAppearance": "2015-10-17"
   },
   {
-    "artist": "The Duhks",
-    "album": "Fast Paced World",
-    "totalPlays": 15,
-    "uniqueSongs": 8,
-    "firstAppearance": "2015-06-24"
-  },
-  {
     "artist": "The Peter Malick Group",
     "album": "New York City",
     "totalPlays": 15,
@@ -5640,6 +5710,13 @@
     "totalPlays": 15,
     "uniqueSongs": 5,
     "firstAppearance": "2014-07-19"
+  },
+  {
+    "artist": "The Stray Birds",
+    "album": "Magic Fire",
+    "totalPlays": 15,
+    "uniqueSongs": 6,
+    "firstAppearance": "2016-08-27"
   },
   {
     "artist": "The Wealthy West",
@@ -5663,13 +5740,6 @@
     "firstAppearance": "2021-11-24"
   },
   {
-    "artist": "Tony Joe White",
-    "album": "Smoke From The Chimney",
-    "totalPlays": 15,
-    "uniqueSongs": 9,
-    "firstAppearance": "2021-05-22"
-  },
-  {
     "artist": "Van Duren",
     "album": "Idiot Optimism",
     "totalPlays": 15,
@@ -5677,18 +5747,18 @@
     "firstAppearance": "2020-11-14"
   },
   {
-    "artist": "Victor Mecyssne",
-    "album": "Personal Mercury",
-    "totalPlays": 15,
-    "uniqueSongs": 6,
-    "firstAppearance": "2013-10-12"
-  },
-  {
     "artist": "Willie Nelson",
     "album": "A Beautiful Time",
     "totalPlays": 15,
     "uniqueSongs": 8,
     "firstAppearance": "2022-05-21"
+  },
+  {
+    "artist": "Allison Moorer",
+    "album": "Wish For You",
+    "totalPlays": 14,
+    "uniqueSongs": 5,
+    "firstAppearance": "2022-02-26"
   },
   {
     "artist": "Amanda Shires & Bobbie Nelson",
@@ -5717,27 +5787,6 @@
     "totalPlays": 14,
     "uniqueSongs": 5,
     "firstAppearance": "2013-12-14"
-  },
-  {
-    "artist": "Bailey Bigger",
-    "album": "Coyote Red",
-    "totalPlays": 14,
-    "uniqueSongs": 7,
-    "firstAppearance": "2022-03-26"
-  },
-  {
-    "artist": "Bob Schneider",
-    "album": "The Texas Bluegrass Massacre",
-    "totalPlays": 14,
-    "uniqueSongs": 9,
-    "firstAppearance": "2025-12-06"
-  },
-  {
-    "artist": "Bonnie Raitt",
-    "album": "Fundamental",
-    "totalPlays": 14,
-    "uniqueSongs": 8,
-    "firstAppearance": "2013-07-31"
   },
   {
     "artist": "Bonny Light Horseman",
@@ -6062,6 +6111,13 @@
     "firstAppearance": "2014-05-03"
   },
   {
+    "artist": "Joni Mitchell",
+    "album": "Hejira",
+    "totalPlays": 14,
+    "uniqueSongs": 7,
+    "firstAppearance": "2014-01-08"
+  },
+  {
     "artist": "Jules Shear",
     "album": "Allow Me",
     "totalPlays": 14,
@@ -6074,13 +6130,6 @@
     "totalPlays": 14,
     "uniqueSongs": 7,
     "firstAppearance": "2018-03-10"
-  },
-  {
-    "artist": "Justin Townes Earle",
-    "album": "Harlem River Blues",
-    "totalPlays": 14,
-    "uniqueSongs": 6,
-    "firstAppearance": "2014-01-29"
   },
   {
     "artist": "Kasey Chambers",
@@ -6109,13 +6158,6 @@
     "totalPlays": 14,
     "uniqueSongs": 7,
     "firstAppearance": "2024-06-05"
-  },
-  {
-    "artist": "Kevin Welch",
-    "album": "Life Down Here On Earth",
-    "totalPlays": 14,
-    "uniqueSongs": 4,
-    "firstAppearance": "2014-01-15"
   },
   {
     "artist": "Kieran Kane",
@@ -6172,13 +6214,6 @@
     "totalPlays": 14,
     "uniqueSongs": 6,
     "firstAppearance": "2018-08-04"
-  },
-  {
-    "artist": "Lucius",
-    "album": "Lucius",
-    "totalPlays": 14,
-    "uniqueSongs": 9,
-    "firstAppearance": "2025-05-24"
   },
   {
     "artist": "Lydia Loveless",
@@ -6258,13 +6293,6 @@
     "firstAppearance": "2023-06-03"
   },
   {
-    "artist": "Mose Allison",
-    "album": "The Way Of The World",
-    "totalPlays": 14,
-    "uniqueSongs": 3,
-    "firstAppearance": "2013-08-08"
-  },
-  {
     "artist": "Nanci Griffith",
     "album": "Flyer",
     "totalPlays": 14,
@@ -6333,6 +6361,13 @@
     "totalPlays": 14,
     "uniqueSongs": 6,
     "firstAppearance": "2015-01-03"
+  },
+  {
+    "artist": "Reigning Sound",
+    "album": "Break Up...Break Down",
+    "totalPlays": 14,
+    "uniqueSongs": 6,
+    "firstAppearance": "2017-06-03"
   },
   {
     "artist": "Rice Drewry",
@@ -6413,6 +6448,13 @@
   },
   {
     "artist": "Short In The Sleeve",
+    "album": "9 From 20",
+    "totalPlays": 14,
+    "uniqueSongs": 8,
+    "firstAppearance": "2021-05-08"
+  },
+  {
+    "artist": "Short In The Sleeve",
     "album": "A Message Lost Down The Wire",
     "totalPlays": 14,
     "uniqueSongs": 6,
@@ -6475,13 +6517,6 @@
     "firstAppearance": "2013-11-20"
   },
   {
-    "artist": "Suzzy Roche & Lucy Wainwright Roche",
-    "album": "I Can Still Hear You",
-    "totalPlays": 14,
-    "uniqueSongs": 5,
-    "firstAppearance": "2020-11-25"
-  },
-  {
     "artist": "T-Bone Burnett",
     "album": "The Other Side",
     "totalPlays": 14,
@@ -6531,11 +6566,11 @@
     "firstAppearance": "2026-01-10"
   },
   {
-    "artist": "The Stray Birds",
-    "album": "Magic Fire",
+    "artist": "The Waifs",
+    "album": "Sink Or Swim",
     "totalPlays": 14,
     "uniqueSongs": 6,
-    "firstAppearance": "2016-08-27"
+    "firstAppearance": "2015-01-24"
   },
   {
     "artist": "The Weepies",
@@ -6571,6 +6606,13 @@
     "totalPlays": 14,
     "uniqueSongs": 6,
     "firstAppearance": "2025-12-10"
+  },
+  {
+    "artist": "Toni Price",
+    "album": "Midnight Pumpkin",
+    "totalPlays": 14,
+    "uniqueSongs": 4,
+    "firstAppearance": "2013-07-24"
   },
   {
     "artist": "Tony Manard",
@@ -6650,18 +6692,18 @@
     "firstAppearance": "2017-03-25"
   },
   {
+    "artist": "Aimee Mann",
+    "album": "Queens Of The Summer Hotel",
+    "totalPlays": 13,
+    "uniqueSongs": 7,
+    "firstAppearance": "2021-11-20"
+  },
+  {
     "artist": "Allison Moorer",
     "album": "Alabama Song",
     "totalPlays": 13,
     "uniqueSongs": 5,
     "firstAppearance": "2013-10-23"
-  },
-  {
-    "artist": "Allison Moorer",
-    "album": "Wish For You",
-    "totalPlays": 13,
-    "uniqueSongs": 5,
-    "firstAppearance": "2022-02-26"
   },
   {
     "artist": "Amy Rigby",
@@ -6739,6 +6781,13 @@
     "totalPlays": 13,
     "uniqueSongs": 6,
     "firstAppearance": "2018-02-24"
+  },
+  {
+    "artist": "Brandy Zdan",
+    "album": "Falcon",
+    "totalPlays": 13,
+    "uniqueSongs": 6,
+    "firstAppearance": "2021-11-06"
   },
   {
     "artist": "Brigitte Demeyer & Will Kimbrough",
@@ -6874,6 +6923,13 @@
     "firstAppearance": "2014-03-29"
   },
   {
+    "artist": "Elizabeth Cook",
+    "album": "Great Television",
+    "totalPlays": 13,
+    "uniqueSongs": 8,
+    "firstAppearance": "2026-08-26"
+  },
+  {
     "artist": "Emmylou Harris",
     "album": "Elite Hotel",
     "totalPlays": 13,
@@ -6900,6 +6956,13 @@
     "totalPlays": 13,
     "uniqueSongs": 4,
     "firstAppearance": "2013-09-11"
+  },
+  {
+    "artist": "Grace Askew",
+    "album": "Adobe Red",
+    "totalPlays": 13,
+    "uniqueSongs": 5,
+    "firstAppearance": "2021-04-03"
   },
   {
     "artist": "Grayson Capps",
@@ -7063,6 +7126,13 @@
     "firstAppearance": "2013-08-21"
   },
   {
+    "artist": "Jonathan Byrd",
+    "album": "Cackalack",
+    "totalPlays": 13,
+    "uniqueSongs": 6,
+    "firstAppearance": "2013-08-10"
+  },
+  {
     "artist": "Jonell Mosser",
     "album": "Enough Rope",
     "totalPlays": 13,
@@ -7075,13 +7145,6 @@
     "totalPlays": 13,
     "uniqueSongs": 5,
     "firstAppearance": "2013-09-25"
-  },
-  {
-    "artist": "Joni Mitchell",
-    "album": "Hejira",
-    "totalPlays": 13,
-    "uniqueSongs": 7,
-    "firstAppearance": "2014-01-08"
   },
   {
     "artist": "k.d. lang",
@@ -7231,6 +7294,13 @@
     "firstAppearance": "2013-08-21"
   },
   {
+    "artist": "Marti Jones",
+    "album": "Any Kind Of Lie",
+    "totalPlays": 13,
+    "uniqueSongs": 3,
+    "firstAppearance": "2013-09-04"
+  },
+  {
     "artist": "Martin Sexton",
     "album": "The American",
     "totalPlays": 13,
@@ -7315,6 +7385,13 @@
     "firstAppearance": "2013-08-17"
   },
   {
+    "artist": "Ollabelle",
+    "album": "Before This Time",
+    "totalPlays": 13,
+    "uniqueSongs": 6,
+    "firstAppearance": "2013-11-30"
+  },
+  {
     "artist": "Over The Rhine",
     "album": "The Trumpet Child",
     "totalPlays": 13,
@@ -7390,13 +7467,6 @@
     "totalPlays": 13,
     "uniqueSongs": 4,
     "firstAppearance": "2015-01-31"
-  },
-  {
-    "artist": "Reigning Sound",
-    "album": "Break Up...Break Down",
-    "totalPlays": 13,
-    "uniqueSongs": 6,
-    "firstAppearance": "2017-06-03"
   },
   {
     "artist": "Rhiannon Giddens & Francesco Turrisi",
@@ -7511,18 +7581,18 @@
     "firstAppearance": "2013-08-08"
   },
   {
-    "artist": "Short In The Sleeve",
-    "album": "9 From 20",
-    "totalPlays": 13,
-    "uniqueSongs": 8,
-    "firstAppearance": "2021-05-08"
-  },
-  {
     "artist": "Sir Douglas Quintet",
     "album": "The Best Of...",
     "totalPlays": 13,
     "uniqueSongs": 6,
     "firstAppearance": "2014-07-09"
+  },
+  {
+    "artist": "Sonny Landreth",
+    "album": "From The Reach",
+    "totalPlays": 13,
+    "uniqueSongs": 6,
+    "firstAppearance": "2014-10-01"
   },
   {
     "artist": "Susan Werner",
@@ -7544,6 +7614,13 @@
     "totalPlays": 13,
     "uniqueSongs": 4,
     "firstAppearance": "2013-08-08"
+  },
+  {
+    "artist": "The Jayhawks",
+    "album": "Sanctuary Park",
+    "totalPlays": 13,
+    "uniqueSongs": 11,
+    "firstAppearance": "2026-09-02"
   },
   {
     "artist": "The Kinks",
@@ -7579,13 +7656,6 @@
     "totalPlays": 13,
     "uniqueSongs": 4,
     "firstAppearance": "2020-06-24"
-  },
-  {
-    "artist": "The Waifs",
-    "album": "Sink Or Swim",
-    "totalPlays": 13,
-    "uniqueSongs": 6,
-    "firstAppearance": "2015-01-24"
   },
   {
     "artist": "The Youngbloods",
@@ -7658,18 +7728,18 @@
     "firstAppearance": "2024-08-17"
   },
   {
-    "artist": "Toni Price",
-    "album": "Midnight Pumpkin",
-    "totalPlays": 13,
-    "uniqueSongs": 4,
-    "firstAppearance": "2013-07-24"
-  },
-  {
     "artist": "Townes Van Zandt",
     "album": "No Deeper Blue",
     "totalPlays": 13,
     "uniqueSongs": 5,
     "firstAppearance": "2013-07-24"
+  },
+  {
+    "artist": "Van Morrison",
+    "album": "Saint Dominic's Preview",
+    "totalPlays": 13,
+    "uniqueSongs": 5,
+    "firstAppearance": "2013-10-16"
   },
   {
     "artist": "Walt Wilkins",
@@ -7700,13 +7770,6 @@
     "firstAppearance": "2013-10-05"
   },
   {
-    "artist": "Aimee Mann",
-    "album": "Queens Of The Summer Hotel",
-    "totalPlays": 12,
-    "uniqueSongs": 7,
-    "firstAppearance": "2021-11-20"
-  },
-  {
     "artist": "Alejandro Escovedo String Quintet",
     "album": "Room Of Songs",
     "totalPlays": 12,
@@ -7726,6 +7789,13 @@
     "totalPlays": 12,
     "uniqueSongs": 6,
     "firstAppearance": "2013-08-15"
+  },
+  {
+    "artist": "Big Star",
+    "album": "Third/ Sister Lovers",
+    "totalPlays": 12,
+    "uniqueSongs": 4,
+    "firstAppearance": "2014-12-24"
   },
   {
     "artist": "Bob Dylan",
@@ -7775,13 +7845,6 @@
     "totalPlays": 12,
     "uniqueSongs": 3,
     "firstAppearance": "2013-10-23"
-  },
-  {
-    "artist": "Brandy Zdan",
-    "album": "Falcon",
-    "totalPlays": 12,
-    "uniqueSongs": 6,
-    "firstAppearance": "2021-11-06"
   },
   {
     "artist": "Buddy Miller",
@@ -7882,11 +7945,11 @@
     "firstAppearance": "2014-01-08"
   },
   {
-    "artist": "Elizabeth Cook",
-    "album": "Great Television",
+    "artist": "Emmylou Harris",
+    "album": "Cowgirl's Prayer",
     "totalPlays": 12,
-    "uniqueSongs": 8,
-    "firstAppearance": "2026-08-26"
+    "uniqueSongs": 6,
+    "firstAppearance": "2014-04-12"
   },
   {
     "artist": "Emmylou Harris",
@@ -7922,13 +7985,6 @@
     "totalPlays": 12,
     "uniqueSongs": 5,
     "firstAppearance": "2013-07-27"
-  },
-  {
-    "artist": "Grace Askew",
-    "album": "Adobe Red",
-    "totalPlays": 12,
-    "uniqueSongs": 5,
-    "firstAppearance": "2021-04-03"
   },
   {
     "artist": "Graham Nash",
@@ -8078,11 +8134,11 @@
     "firstAppearance": "2013-08-15"
   },
   {
-    "artist": "Jonathan Byrd",
-    "album": "Cackalack",
+    "artist": "Jonatha Brooke",
+    "album": "Back In The Circus",
     "totalPlays": 12,
-    "uniqueSongs": 6,
-    "firstAppearance": "2013-08-10"
+    "uniqueSongs": 5,
+    "firstAppearance": "2013-10-05"
   },
   {
     "artist": "Jonell Mosser",
@@ -8104,6 +8160,13 @@
     "totalPlays": 12,
     "uniqueSongs": 5,
     "firstAppearance": "2013-10-30"
+  },
+  {
+    "artist": "Judy Collins",
+    "album": "Who Knows Where The Time Goes",
+    "totalPlays": 12,
+    "uniqueSongs": 5,
+    "firstAppearance": "2015-05-02"
   },
   {
     "artist": "Kate Campbell",
@@ -8191,6 +8254,13 @@
   },
   {
     "artist": "Lynn Miles",
+    "album": "Fall For Beauty",
+    "totalPlays": 12,
+    "uniqueSongs": 3,
+    "firstAppearance": "2013-11-20"
+  },
+  {
+    "artist": "Lynn Miles",
     "album": "TumbleWeedy World",
     "totalPlays": 12,
     "uniqueSongs": 8,
@@ -8237,13 +8307,6 @@
     "totalPlays": 12,
     "uniqueSongs": 7,
     "firstAppearance": "2014-01-08"
-  },
-  {
-    "artist": "Marti Jones",
-    "album": "Any Kind Of Lie",
-    "totalPlays": 12,
-    "uniqueSongs": 3,
-    "firstAppearance": "2013-09-04"
   },
   {
     "artist": "Martin Sexton",
@@ -8302,6 +8365,13 @@
     "firstAppearance": "2014-02-08"
   },
   {
+    "artist": "Michelle Malone",
+    "album": "Sugarfoot",
+    "totalPlays": 12,
+    "uniqueSongs": 5,
+    "firstAppearance": "2013-11-06"
+  },
+  {
     "artist": "Miko Marks & The Resurrectors",
     "album": "Feel Like Going Home",
     "totalPlays": 12,
@@ -8335,13 +8405,6 @@
     "totalPlays": 12,
     "uniqueSongs": 4,
     "firstAppearance": "2013-12-11"
-  },
-  {
-    "artist": "Ollabelle",
-    "album": "Before This Time",
-    "totalPlays": 12,
-    "uniqueSongs": 6,
-    "firstAppearance": "2013-11-30"
   },
   {
     "artist": "Patty Griffin",
@@ -8379,6 +8442,13 @@
     "firstAppearance": "2022-04-20"
   },
   {
+    "artist": "Pieta Brown",
+    "album": "Dreamin' Of",
+    "totalPlays": 12,
+    "uniqueSongs": 9,
+    "firstAppearance": "2026-08-26"
+  },
+  {
     "artist": "Punch Brothers",
     "album": "Hell On Church Street",
     "totalPlays": 12,
@@ -8398,6 +8468,13 @@
     "totalPlays": 12,
     "uniqueSongs": 6,
     "firstAppearance": "2015-06-24"
+  },
+  {
+    "artist": "Ray Wylie Hubbard",
+    "album": "Reel 2 Reel 4 Real",
+    "totalPlays": 12,
+    "uniqueSongs": 9,
+    "firstAppearance": "2026-08-26"
   },
   {
     "artist": "Reckless Sleepers",
@@ -8428,11 +8505,25 @@
     "firstAppearance": "2014-08-23"
   },
   {
+    "artist": "Ruthie Foster",
+    "album": "Just Say Yes",
+    "totalPlays": 12,
+    "uniqueSongs": 10,
+    "firstAppearance": "2026-09-09"
+  },
+  {
     "artist": "Samantha Crain",
     "album": "Gumshoe",
     "totalPlays": 12,
     "uniqueSongs": 10,
     "firstAppearance": "2025-05-14"
+  },
+  {
+    "artist": "Sarah Harmer",
+    "album": "You Were Here",
+    "totalPlays": 12,
+    "uniqueSongs": 6,
+    "firstAppearance": "2013-10-19"
   },
   {
     "artist": "Shawn Colvin",
@@ -8468,13 +8559,6 @@
     "totalPlays": 12,
     "uniqueSongs": 4,
     "firstAppearance": "2013-08-08"
-  },
-  {
-    "artist": "Sonny Landreth",
-    "album": "From The Reach",
-    "totalPlays": 12,
-    "uniqueSongs": 6,
-    "firstAppearance": "2014-10-01"
   },
   {
     "artist": "Squeeze",
@@ -8624,6 +8708,13 @@
     "firstAppearance": "2014-11-29"
   },
   {
+    "artist": "Timbuk 3",
+    "album": "Looks Like Dark To Me",
+    "totalPlays": 12,
+    "uniqueSongs": 5,
+    "firstAppearance": "2013-11-13"
+  },
+  {
     "artist": "Todd Snider",
     "album": "High, Lonesome And Then Some",
     "totalPlays": 12,
@@ -8645,18 +8736,18 @@
     "firstAppearance": "2014-09-13"
   },
   {
-    "artist": "Van Morrison",
-    "album": "Saint Dominic's Preview",
-    "totalPlays": 12,
-    "uniqueSongs": 5,
-    "firstAppearance": "2013-10-16"
-  },
-  {
     "artist": "Walter Hyatt",
     "album": "Some Unfinished Business, Vol. 1",
     "totalPlays": 12,
     "uniqueSongs": 7,
     "firstAppearance": "2013-12-07"
+  },
+  {
+    "artist": "Willie Nelson",
+    "album": "The Border",
+    "totalPlays": 12,
+    "uniqueSongs": 6,
+    "firstAppearance": "2024-06-26"
   },
   {
     "artist": "Your Academy",
@@ -8706,13 +8797,6 @@
     "totalPlays": 11,
     "uniqueSongs": 8,
     "firstAppearance": "2025-12-10"
-  },
-  {
-    "artist": "Big Star",
-    "album": "Third/ Sister Lovers",
-    "totalPlays": 11,
-    "uniqueSongs": 4,
-    "firstAppearance": "2014-12-24"
   },
   {
     "artist": "Bill Kirchen",
@@ -8827,6 +8911,13 @@
     "firstAppearance": "2014-01-22"
   },
   {
+    "artist": "Cory Branan",
+    "album": "You'll Live",
+    "totalPlays": 11,
+    "uniqueSongs": 6,
+    "firstAppearance": "2026-10-14"
+  },
+  {
     "artist": "Crooked Still",
     "album": "Friends Of Fall",
     "totalPlays": 11,
@@ -8918,11 +9009,11 @@
     "firstAppearance": "2020-03-07"
   },
   {
-    "artist": "Emmylou Harris",
-    "album": "Cowgirl's Prayer",
+    "artist": "Eilen Jewell",
+    "album": "Letters From Sinners & Strangers",
     "totalPlays": 11,
-    "uniqueSongs": 6,
-    "firstAppearance": "2014-04-12"
+    "uniqueSongs": 5,
+    "firstAppearance": "2013-08-15"
   },
   {
     "artist": "Eric Lewis",
@@ -8930,6 +9021,13 @@
     "totalPlays": 11,
     "uniqueSongs": 6,
     "firstAppearance": "2019-05-04"
+  },
+  {
+    "artist": "Erin McKeown",
+    "album": "Sing You Sinners",
+    "totalPlays": 11,
+    "uniqueSongs": 5,
+    "firstAppearance": "2013-09-11"
   },
   {
     "artist": "Grace Askew",
@@ -9114,13 +9212,6 @@
     "firstAppearance": "2015-09-02"
   },
   {
-    "artist": "Jonatha Brooke",
-    "album": "Back In The Circus",
-    "totalPlays": 11,
-    "uniqueSongs": 5,
-    "firstAppearance": "2013-10-05"
-  },
-  {
     "artist": "Jonathan Edwards",
     "album": "Honky-Tonk Stardust Cowboy",
     "totalPlays": 11,
@@ -9154,13 +9245,6 @@
     "totalPlays": 11,
     "uniqueSongs": 5,
     "firstAppearance": "2014-09-06"
-  },
-  {
-    "artist": "Judy Collins",
-    "album": "Who Knows Where The Time Goes",
-    "totalPlays": 11,
-    "uniqueSongs": 5,
-    "firstAppearance": "2015-05-02"
   },
   {
     "artist": "Jules Shear",
@@ -9241,13 +9325,6 @@
   },
   {
     "artist": "Lynn Miles",
-    "album": "Fall For Beauty",
-    "totalPlays": 11,
-    "uniqueSongs": 3,
-    "firstAppearance": "2013-11-20"
-  },
-  {
-    "artist": "Lynn Miles",
     "album": "Love Sweet Love",
     "totalPlays": 11,
     "uniqueSongs": 4,
@@ -9287,6 +9364,20 @@
     "totalPlays": 11,
     "uniqueSongs": 5,
     "firstAppearance": "2014-09-27"
+  },
+  {
+    "artist": "Margaret Glaspy",
+    "album": "I Am Both",
+    "totalPlays": 11,
+    "uniqueSongs": 8,
+    "firstAppearance": "2026-08-19"
+  },
+  {
+    "artist": "Margo Cilker",
+    "album": "Little White Cross",
+    "totalPlays": 11,
+    "uniqueSongs": 7,
+    "firstAppearance": "2026-10-28"
   },
   {
     "artist": "Mark Edgar Stuart",
@@ -9338,13 +9429,6 @@
     "firstAppearance": "2020-04-08"
   },
   {
-    "artist": "Michelle Malone",
-    "album": "Sugarfoot",
-    "totalPlays": 11,
-    "uniqueSongs": 5,
-    "firstAppearance": "2013-11-06"
-  },
-  {
     "artist": "Michelle Shocked",
     "album": "Short Sharp Shocked",
     "totalPlays": 11,
@@ -9380,6 +9464,13 @@
     "firstAppearance": "2025-06-14"
   },
   {
+    "artist": "Neko Case",
+    "album": "The Tigers Have Spoken",
+    "totalPlays": 11,
+    "uniqueSongs": 4,
+    "firstAppearance": "2013-09-21"
+  },
+  {
     "artist": "Nora Jane Struthers",
     "album": "Champion",
     "totalPlays": 11,
@@ -9406,20 +9497,6 @@
     "totalPlays": 11,
     "uniqueSongs": 3,
     "firstAppearance": "2013-10-23"
-  },
-  {
-    "artist": "Pieta Brown",
-    "album": "Dreamin' Of",
-    "totalPlays": 11,
-    "uniqueSongs": 9,
-    "firstAppearance": "2026-08-26"
-  },
-  {
-    "artist": "Ray Wylie Hubbard",
-    "album": "Reel 2 Reel 4 Real",
-    "totalPlays": 11,
-    "uniqueSongs": 9,
-    "firstAppearance": "2026-08-26"
   },
   {
     "artist": "Richie Havens",
@@ -9483,13 +9560,6 @@
     "totalPlays": 11,
     "uniqueSongs": 4,
     "firstAppearance": "2013-12-11"
-  },
-  {
-    "artist": "Sarah Harmer",
-    "album": "You Were Here",
-    "totalPlays": 11,
-    "uniqueSongs": 6,
-    "firstAppearance": "2013-10-19"
   },
   {
     "artist": "Savannah Brister",
@@ -9597,13 +9667,6 @@
     "firstAppearance": "2016-06-04"
   },
   {
-    "artist": "The Jayhawks",
-    "album": "Sanctuary Park",
-    "totalPlays": 11,
-    "uniqueSongs": 10,
-    "firstAppearance": "2026-09-02"
-  },
-  {
     "artist": "The Kinks",
     "album": "Misfits",
     "totalPlays": 11,
@@ -9688,13 +9751,6 @@
     "firstAppearance": "2014-11-29"
   },
   {
-    "artist": "Timbuk 3",
-    "album": "Looks Like Dark To Me",
-    "totalPlays": 11,
-    "uniqueSongs": 4,
-    "firstAppearance": "2013-11-13"
-  },
-  {
     "artist": "Van Morrison",
     "album": "Remembering Now",
     "totalPlays": 11,
@@ -9724,13 +9780,6 @@
   },
   {
     "artist": "Willie Nelson",
-    "album": "The Border",
-    "totalPlays": 11,
-    "uniqueSongs": 6,
-    "firstAppearance": "2024-06-26"
-  },
-  {
-    "artist": "Willie Nelson",
     "album": "Workin' Man: Willie Sings Merle",
     "totalPlays": 11,
     "uniqueSongs": 8,
@@ -9742,6 +9791,13 @@
     "totalPlays": 11,
     "uniqueSongs": 4,
     "firstAppearance": "2014-10-01"
+  },
+  {
+    "artist": "Aaron Lee Tasjan",
+    "album": "Get Over It, Underdog",
+    "totalPlays": 10,
+    "uniqueSongs": 6,
+    "firstAppearance": "2026-08-19"
   },
   {
     "artist": "Alana Davis",
@@ -9934,13 +9990,6 @@
   },
   {
     "artist": "Eilen Jewell",
-    "album": "Letters From Sinners & Strangers",
-    "totalPlays": 10,
-    "uniqueSongs": 4,
-    "firstAppearance": "2013-08-15"
-  },
-  {
-    "artist": "Eilen Jewell",
     "album": "Queen Of The Minor Key",
     "totalPlays": 10,
     "uniqueSongs": 3,
@@ -9969,17 +10018,17 @@
   },
   {
     "artist": "Erin McKeown",
-    "album": "Sing You Sinners",
-    "totalPlays": 10,
-    "uniqueSongs": 4,
-    "firstAppearance": "2013-09-11"
-  },
-  {
-    "artist": "Erin McKeown",
     "album": "We Will Become Like Birds",
     "totalPlays": 10,
     "uniqueSongs": 4,
     "firstAppearance": "2014-01-22"
+  },
+  {
+    "artist": "Garrison Starr",
+    "album": "The Gospel Truth",
+    "totalPlays": 10,
+    "uniqueSongs": 8,
+    "firstAppearance": "2026-09-30"
   },
   {
     "artist": "Garrison Starr",
@@ -10001,6 +10050,13 @@
     "totalPlays": 10,
     "uniqueSongs": 5,
     "firstAppearance": "2015-08-15"
+  },
+  {
+    "artist": "Graham Winchester",
+    "album": "Feelin' Like Dealin'",
+    "totalPlays": 10,
+    "uniqueSongs": 9,
+    "firstAppearance": "2026-08-29"
   },
   {
     "artist": "Greg Brown",
@@ -10038,6 +10094,13 @@
     "firstAppearance": "2016-06-11"
   },
   {
+    "artist": "Hayes Carll",
+    "album": "We're Only Human",
+    "totalPlays": 10,
+    "uniqueSongs": 5,
+    "firstAppearance": "2025-08-20"
+  },
+  {
     "artist": "Indigo Girls",
     "album": "Swamp Ophelia",
     "totalPlays": 10,
@@ -10071,6 +10134,13 @@
     "totalPlays": 10,
     "uniqueSongs": 4,
     "firstAppearance": "2022-07-02"
+  },
+  {
+    "artist": "Jeff Hulett",
+    "album": "Summer Plans",
+    "totalPlays": 10,
+    "uniqueSongs": 2,
+    "firstAppearance": "2026-08-22"
   },
   {
     "artist": "Jeff Hulett & The Blue Shift Ensemble",
@@ -10297,13 +10367,6 @@
     "firstAppearance": "2014-05-10"
   },
   {
-    "artist": "Margaret Glaspy",
-    "album": "I Am Both",
-    "totalPlays": 10,
-    "uniqueSongs": 7,
-    "firstAppearance": "2026-08-19"
-  },
-  {
     "artist": "Maria McKee",
     "album": "High Dive",
     "totalPlays": 10,
@@ -10381,6 +10444,13 @@
     "firstAppearance": "2013-08-08"
   },
   {
+    "artist": "Nancy Apple",
+    "album": "Shine",
+    "totalPlays": 10,
+    "uniqueSongs": 4,
+    "firstAppearance": "2014-06-21"
+  },
+  {
     "artist": "Natalia Zukerman",
     "album": "Come Thief Come Fire",
     "totalPlays": 10,
@@ -10414,13 +10484,6 @@
     "totalPlays": 10,
     "uniqueSongs": 9,
     "firstAppearance": "2022-01-05"
-  },
-  {
-    "artist": "Neko Case",
-    "album": "The Tigers Have Spoken",
-    "totalPlays": 10,
-    "uniqueSongs": 4,
-    "firstAppearance": "2013-09-21"
   },
   {
     "artist": "Neville Brothers",
@@ -10794,13 +10857,6 @@
     "firstAppearance": "2013-12-04"
   },
   {
-    "artist": "Aaron Lee Tasjan",
-    "album": "Get Over It, Underdog",
-    "totalPlays": 9,
-    "uniqueSongs": 6,
-    "firstAppearance": "2026-08-19"
-  },
-  {
     "artist": "Aimee Mann",
     "album": "Charmer",
     "totalPlays": 9,
@@ -10871,6 +10927,13 @@
     "firstAppearance": "2025-08-06"
   },
   {
+    "artist": "Ben Vaughn",
+    "album": "Magnetic East: The Deer Tick Sessions",
+    "totalPlays": 9,
+    "uniqueSongs": 8,
+    "firstAppearance": "2026-11-04"
+  },
+  {
     "artist": "BettySoo",
     "album": "If You Never Go Away",
     "totalPlays": 9,
@@ -10897,6 +10960,20 @@
     "totalPlays": 9,
     "uniqueSongs": 4,
     "firstAppearance": "2013-12-04"
+  },
+  {
+    "artist": "Bruce Robison & Kelly Willis",
+    "album": "Cheater's Game",
+    "totalPlays": 9,
+    "uniqueSongs": 2,
+    "firstAppearance": "2013-10-23"
+  },
+  {
+    "artist": "Buddy Miller",
+    "album": "Buddy Miller",
+    "totalPlays": 9,
+    "uniqueSongs": 7,
+    "firstAppearance": "2026-09-16"
   },
   {
     "artist": "Butch Hancock",
@@ -10946,6 +11023,13 @@
     "totalPlays": 9,
     "uniqueSongs": 6,
     "firstAppearance": "2013-10-23"
+  },
+  {
+    "artist": "Circle Birds",
+    "album": "Circle Birds",
+    "totalPlays": 9,
+    "uniqueSongs": 7,
+    "firstAppearance": "2026-11-11"
   },
   {
     "artist": "Cory Branan",
@@ -11095,20 +11179,6 @@
     "firstAppearance": "2013-08-15"
   },
   {
-    "artist": "Graham Winchester",
-    "album": "Feelin' Like Dealin'",
-    "totalPlays": 9,
-    "uniqueSongs": 9,
-    "firstAppearance": "2026-08-29"
-  },
-  {
-    "artist": "Hayes Carll",
-    "album": "We're Only Human",
-    "totalPlays": 9,
-    "uniqueSongs": 5,
-    "firstAppearance": "2025-08-20"
-  },
-  {
     "artist": "Hem",
     "album": "Departure And Farewell",
     "totalPlays": 9,
@@ -11121,6 +11191,13 @@
     "totalPlays": 9,
     "uniqueSongs": 4,
     "firstAppearance": "2013-12-28"
+  },
+  {
+    "artist": "Jack Barksdale",
+    "album": "Battleground",
+    "totalPlays": 9,
+    "uniqueSongs": 7,
+    "firstAppearance": "2026-11-14"
   },
   {
     "artist": "James McMurtry",
@@ -11340,6 +11417,13 @@
     "firstAppearance": "2014-01-01"
   },
   {
+    "artist": "Laura Love",
+    "album": "Welcome To Pagan Place",
+    "totalPlays": 9,
+    "uniqueSongs": 5,
+    "firstAppearance": "2015-01-10"
+  },
+  {
     "artist": "Levon Helm",
     "album": "Ramble At The Ryman",
     "totalPlays": 9,
@@ -11396,6 +11480,13 @@
     "firstAppearance": "2013-12-11"
   },
   {
+    "artist": "Marcia Ball",
+    "album": "Presumed Innocent",
+    "totalPlays": 9,
+    "uniqueSongs": 6,
+    "firstAppearance": "2016-06-22"
+  },
+  {
     "artist": "Maria Muldaur",
     "album": "Maria Muldaur & Her Garden Of Joy",
     "totalPlays": 9,
@@ -11438,6 +11529,13 @@
     "firstAppearance": "2015-04-08"
   },
   {
+    "artist": "Maya De Vitry",
+    "album": "All My Faith",
+    "totalPlays": 9,
+    "uniqueSongs": 7,
+    "firstAppearance": "2026-08-19"
+  },
+  {
     "artist": "Michael Fracasso",
     "album": "World In A Drop Of Water",
     "totalPlays": 9,
@@ -11459,11 +11557,11 @@
     "firstAppearance": "2014-01-15"
   },
   {
-    "artist": "Nancy Apple",
-    "album": "Shine",
+    "artist": "Miko Marks",
+    "album": "Hell Or High Water",
     "totalPlays": 9,
-    "uniqueSongs": 4,
-    "firstAppearance": "2014-06-21"
+    "uniqueSongs": 7,
+    "firstAppearance": "2026-11-04"
   },
   {
     "artist": "Natalie Merchant",
@@ -11541,6 +11639,13 @@
     "totalPlays": 9,
     "uniqueSongs": 6,
     "firstAppearance": "2014-08-13"
+  },
+  {
+    "artist": "Rhiannon Giddens",
+    "album": "Hope Is The Thing With Feathers",
+    "totalPlays": 9,
+    "uniqueSongs": 8,
+    "firstAppearance": "2026-09-23"
   },
   {
     "artist": "Richard Shindell",
@@ -11632,13 +11737,6 @@
     "totalPlays": 9,
     "uniqueSongs": 3,
     "firstAppearance": "2014-12-20"
-  },
-  {
-    "artist": "Ruthie Foster",
-    "album": "Just Say Yes",
-    "totalPlays": 9,
-    "uniqueSongs": 9,
-    "firstAppearance": "2026-09-09"
   },
   {
     "artist": "Ruthie Foster",
@@ -11873,6 +11971,13 @@
   },
   {
     "artist": "Todd Snider",
+    "album": "My Second Rodeo",
+    "totalPlays": 9,
+    "uniqueSongs": 4,
+    "firstAppearance": "2026-10-07"
+  },
+  {
+    "artist": "Todd Snider",
     "album": "Viva Satellite (Purple Version)",
     "totalPlays": 9,
     "uniqueSongs": 8,
@@ -12024,13 +12129,6 @@
     "totalPlays": 8,
     "uniqueSongs": 3,
     "firstAppearance": "2013-11-06"
-  },
-  {
-    "artist": "Bruce Robison & Kelly Willis",
-    "album": "Cheater's Game",
-    "totalPlays": 8,
-    "uniqueSongs": 2,
-    "firstAppearance": "2013-10-23"
   },
   {
     "artist": "Caitlin Cary & Thad Cockrell",
@@ -12306,13 +12404,6 @@
     "firstAppearance": "2019-10-12"
   },
   {
-    "artist": "Jeff Hulett",
-    "album": "Summer Plans",
-    "totalPlays": 8,
-    "uniqueSongs": 2,
-    "firstAppearance": "2026-08-22"
-  },
-  {
     "artist": "Jeffrey Foucault",
     "album": "Stripping Cane",
     "totalPlays": 8,
@@ -12325,6 +12416,13 @@
     "totalPlays": 8,
     "uniqueSongs": 6,
     "firstAppearance": "2014-10-15"
+  },
+  {
+    "artist": "Jim Infantino",
+    "album": "Assemble Yourself",
+    "totalPlays": 8,
+    "uniqueSongs": 6,
+    "firstAppearance": "2025-11-15"
   },
   {
     "artist": "Jim Lauderdale & The Po' Ramblin' Boys",
@@ -12360,6 +12458,13 @@
     "totalPlays": 8,
     "uniqueSongs": 4,
     "firstAppearance": "2015-03-25"
+  },
+  {
+    "artist": "John Hiatt",
+    "album": "Bring The Family",
+    "totalPlays": 8,
+    "uniqueSongs": 5,
+    "firstAppearance": "2014-11-01"
   },
   {
     "artist": "John Hiatt",
@@ -12481,13 +12586,6 @@
     "firstAppearance": "2013-12-11"
   },
   {
-    "artist": "Laura Love",
-    "album": "Welcome To Pagan Place",
-    "totalPlays": 8,
-    "uniqueSongs": 4,
-    "firstAppearance": "2015-01-10"
-  },
-  {
     "artist": "Leo Kottke",
     "album": "Great Big Boy",
     "totalPlays": 8,
@@ -12530,11 +12628,11 @@
     "firstAppearance": "2015-04-08"
   },
   {
-    "artist": "Marcia Ball",
-    "album": "Presumed Innocent",
+    "artist": "Madison Cunningham",
+    "album": "Ace",
     "totalPlays": 8,
     "uniqueSongs": 5,
-    "firstAppearance": "2016-06-22"
+    "firstAppearance": "2025-10-29"
   },
   {
     "artist": "Marcia Ball",
@@ -12570,13 +12668,6 @@
     "totalPlays": 8,
     "uniqueSongs": 4,
     "firstAppearance": "2013-06-29"
-  },
-  {
-    "artist": "Maya De Vitry",
-    "album": "All My Faith",
-    "totalPlays": 8,
-    "uniqueSongs": 6,
-    "firstAppearance": "2026-08-19"
   },
   {
     "artist": "Melissa Ferrick",
@@ -12635,6 +12726,13 @@
     "firstAppearance": "2014-09-20"
   },
   {
+    "artist": "Nick Drake",
+    "album": "Pink Moon",
+    "totalPlays": 8,
+    "uniqueSongs": 3,
+    "firstAppearance": "2013-11-20"
+  },
+  {
     "artist": "Nicki Bluhm",
     "album": "Rancho Deluxe",
     "totalPlays": 8,
@@ -12647,6 +12745,13 @@
     "totalPlays": 8,
     "uniqueSongs": 5,
     "firstAppearance": "2024-01-13"
+  },
+  {
+    "artist": "Nora Jane Struthers",
+    "album": "Carnival",
+    "totalPlays": 8,
+    "uniqueSongs": 4,
+    "firstAppearance": "2013-08-24"
   },
   {
     "artist": "Nora Jane Struthers",
@@ -13140,6 +13245,13 @@
   },
   {
     "artist": "Bruce Cockburn",
+    "album": "Small Source Of Comfort",
+    "totalPlays": 7,
+    "uniqueSongs": 4,
+    "firstAppearance": "2019-10-26"
+  },
+  {
+    "artist": "Bruce Cockburn",
     "album": "You've Never Seen Everything",
     "totalPlays": 7,
     "uniqueSongs": 3,
@@ -13151,13 +13263,6 @@
     "totalPlays": 7,
     "uniqueSongs": 4,
     "firstAppearance": "2014-05-24"
-  },
-  {
-    "artist": "Buddy Miller",
-    "album": "Buddy Miller",
-    "totalPlays": 7,
-    "uniqueSongs": 6,
-    "firstAppearance": "2026-09-16"
   },
   {
     "artist": "Caroline Spence",
@@ -13200,6 +13305,13 @@
     "totalPlays": 7,
     "uniqueSongs": 7,
     "firstAppearance": "2022-09-07"
+  },
+  {
+    "artist": "Cowboy Junkies",
+    "album": "More Acoustic Junk",
+    "totalPlays": 7,
+    "uniqueSongs": 7,
+    "firstAppearance": "2025-11-15"
   },
   {
     "artist": "Crooked Still",
@@ -13284,13 +13396,6 @@
     "totalPlays": 7,
     "uniqueSongs": 5,
     "firstAppearance": "2014-05-21"
-  },
-  {
-    "artist": "Garrison Starr",
-    "album": "The Gospel Truth",
-    "totalPlays": 7,
-    "uniqueSongs": 6,
-    "firstAppearance": "2026-09-30"
   },
   {
     "artist": "Grace Askew & The Black Market Goods",
@@ -13405,13 +13510,6 @@
     "firstAppearance": "2014-08-02"
   },
   {
-    "artist": "Jim Infantino",
-    "album": "Assemble Yourself",
-    "totalPlays": 7,
-    "uniqueSongs": 5,
-    "firstAppearance": "2025-11-15"
-  },
-  {
     "artist": "Jim Lauderdale",
     "album": "The Long And Lonesome Letting Go",
     "totalPlays": 7,
@@ -13424,13 +13522,6 @@
     "totalPlays": 7,
     "uniqueSongs": 3,
     "firstAppearance": "2013-08-28"
-  },
-  {
-    "artist": "John Hiatt",
-    "album": "Bring The Family",
-    "totalPlays": 7,
-    "uniqueSongs": 5,
-    "firstAppearance": "2014-11-01"
   },
   {
     "artist": "John Prine",
@@ -13538,6 +13629,13 @@
     "firstAppearance": "2014-01-25"
   },
   {
+    "artist": "Kevin Gordon",
+    "album": "Cadillac Jack's #1 Son",
+    "totalPlays": 7,
+    "uniqueSongs": 4,
+    "firstAppearance": "2015-07-18"
+  },
+  {
     "artist": "Kieran Kane & Kevin Welch",
     "album": "You Can't Save Everybody",
     "totalPlays": 7,
@@ -13599,6 +13697,13 @@
     "totalPlays": 7,
     "uniqueSongs": 5,
     "firstAppearance": "2017-03-22"
+  },
+  {
+    "artist": "Lizz Wright & Kenny Banks",
+    "album": "Nearness",
+    "totalPlays": 7,
+    "uniqueSongs": 5,
+    "firstAppearance": "2026-10-03"
   },
   {
     "artist": "Los Lobos",
@@ -13678,13 +13783,6 @@
     "firstAppearance": "2014-03-26"
   },
   {
-    "artist": "Madison Cunningham",
-    "album": "Ace",
-    "totalPlays": 7,
-    "uniqueSongs": 5,
-    "firstAppearance": "2025-10-29"
-  },
-  {
     "artist": "Maia Sharp",
     "album": "Echo",
     "totalPlays": 7,
@@ -13699,6 +13797,13 @@
     "firstAppearance": "2013-12-28"
   },
   {
+    "artist": "Marshall Chapman",
+    "album": "Big Lonesome",
+    "totalPlays": 7,
+    "uniqueSongs": 4,
+    "firstAppearance": "2013-07-06"
+  },
+  {
     "artist": "Martin Mull",
     "album": "Martin Mull",
     "totalPlays": 7,
@@ -13711,6 +13816,20 @@
     "totalPlays": 7,
     "uniqueSongs": 4,
     "firstAppearance": "2014-07-05"
+  },
+  {
+    "artist": "Mary Gauthier",
+    "album": "Reckoning",
+    "totalPlays": 7,
+    "uniqueSongs": 6,
+    "firstAppearance": "2026-10-03"
+  },
+  {
+    "artist": "Mavis Staples",
+    "album": "Have A Little Faith",
+    "totalPlays": 7,
+    "uniqueSongs": 5,
+    "firstAppearance": "2014-07-16"
   },
   {
     "artist": "Melissa Ferrick",
@@ -13805,13 +13924,6 @@
   },
   {
     "artist": "Nick Drake",
-    "album": "Pink Moon",
-    "totalPlays": 7,
-    "uniqueSongs": 3,
-    "firstAppearance": "2013-11-20"
-  },
-  {
-    "artist": "Nick Drake",
     "album": "Way To Blue",
     "totalPlays": 7,
     "uniqueSongs": 4,
@@ -13823,13 +13935,6 @@
     "totalPlays": 7,
     "uniqueSongs": 4,
     "firstAppearance": "2024-02-07"
-  },
-  {
-    "artist": "Nora Jane Struthers",
-    "album": "Carnival",
-    "totalPlays": 7,
-    "uniqueSongs": 4,
-    "firstAppearance": "2013-08-24"
   },
   {
     "artist": "NRBQ",
@@ -13935,13 +14040,6 @@
     "totalPlays": 7,
     "uniqueSongs": 5,
     "firstAppearance": "2014-09-20"
-  },
-  {
-    "artist": "Rhiannon Giddens",
-    "album": "Hope Is The Thing With Feathers",
-    "totalPlays": 7,
-    "uniqueSongs": 6,
-    "firstAppearance": "2026-09-23"
   },
   {
     "artist": "Richie Havens",
@@ -14161,6 +14259,13 @@
     "firstAppearance": "2014-03-08"
   },
   {
+    "artist": "Talibah Safiya",
+    "album": "Eternal",
+    "totalPlays": 7,
+    "uniqueSongs": 4,
+    "firstAppearance": "2026-08-19"
+  },
+  {
     "artist": "Teddy Thompson",
     "album": "Live At The Rogue Folk Club",
     "totalPlays": 7,
@@ -14215,6 +14320,13 @@
     "totalPlays": 7,
     "uniqueSongs": 2,
     "firstAppearance": "2016-12-14"
+  },
+  {
+    "artist": "The Flatlanders",
+    "album": "Hills And Valleys",
+    "totalPlays": 7,
+    "uniqueSongs": 5,
+    "firstAppearance": "2014-02-22"
   },
   {
     "artist": "The Jayhawks",
@@ -14322,6 +14434,20 @@
     "firstAppearance": "2013-09-07"
   },
   {
+    "artist": "Toni Price",
+    "album": "Born To Be Blue",
+    "totalPlays": 7,
+    "uniqueSongs": 3,
+    "firstAppearance": "2013-11-09"
+  },
+  {
+    "artist": "Valerie June",
+    "album": "Brighter Blue (ext. single)",
+    "totalPlays": 7,
+    "uniqueSongs": 3,
+    "firstAppearance": "2026-09-30"
+  },
+  {
     "artist": "Van Morrison",
     "album": "Astral Weeks",
     "totalPlays": 7,
@@ -14406,6 +14532,13 @@
     "firstAppearance": "2013-07-24"
   },
   {
+    "artist": "Al Anderson",
+    "album": "Pawn Shop Guitars",
+    "totalPlays": 6,
+    "uniqueSongs": 5,
+    "firstAppearance": "2023-04-26"
+  },
+  {
     "artist": "Alejandro Escovedo",
     "album": "Bourbonitis Blues",
     "totalPlays": 6,
@@ -14469,6 +14602,13 @@
     "firstAppearance": "2013-10-23"
   },
   {
+    "artist": "Biff Rose",
+    "album": "Children Of Light",
+    "totalPlays": 6,
+    "uniqueSongs": 2,
+    "firstAppearance": "2018-03-10"
+  },
+  {
     "artist": "Bill Kirchen",
     "album": "Cat Out Of The Bag",
     "totalPlays": 6,
@@ -14530,13 +14670,6 @@
     "totalPlays": 6,
     "uniqueSongs": 3,
     "firstAppearance": "2015-04-01"
-  },
-  {
-    "artist": "Bruce Cockburn",
-    "album": "Small Source Of Comfort",
-    "totalPlays": 6,
-    "uniqueSongs": 3,
-    "firstAppearance": "2019-10-26"
   },
   {
     "artist": "Bruce Cockburn",
@@ -14623,6 +14756,13 @@
     "firstAppearance": "2025-11-08"
   },
   {
+    "artist": "Continental Drifters",
+    "album": "Drifted: In The Beginning And Beyond",
+    "totalPlays": 6,
+    "uniqueSongs": 3,
+    "firstAppearance": "2015-08-29"
+  },
+  {
     "artist": "Cory Branan",
     "album": "12 Songs",
     "totalPlays": 6,
@@ -14635,13 +14775,6 @@
     "totalPlays": 6,
     "uniqueSongs": 4,
     "firstAppearance": "2014-12-10"
-  },
-  {
-    "artist": "Cowboy Junkies",
-    "album": "More Acoustic Junk",
-    "totalPlays": 6,
-    "uniqueSongs": 6,
-    "firstAppearance": "2025-11-15"
   },
   {
     "artist": "Daddy",
@@ -14701,10 +14834,24 @@
   },
   {
     "artist": "Delbert McClinton",
+    "album": "Cost Of Living",
+    "totalPlays": 6,
+    "uniqueSongs": 4,
+    "firstAppearance": "2016-07-16"
+  },
+  {
+    "artist": "Delbert McClinton",
     "album": "Nothing Personal",
     "totalPlays": 6,
     "uniqueSongs": 3,
     "firstAppearance": "2015-09-16"
+  },
+  {
+    "artist": "Dolly Varden",
+    "album": "The Dumbest Magnets",
+    "totalPlays": 6,
+    "uniqueSongs": 6,
+    "firstAppearance": "2022-07-27"
   },
   {
     "artist": "Elvis Costello & The Attractions",
@@ -14875,6 +15022,13 @@
     "firstAppearance": "2014-08-27"
   },
   {
+    "artist": "Jesse Winchester",
+    "album": "Learn To Love It",
+    "totalPlays": 6,
+    "uniqueSongs": 5,
+    "firstAppearance": "2014-04-12"
+  },
+  {
     "artist": "Jim Lauderdale",
     "album": "Persimmons",
     "totalPlays": 6,
@@ -14957,6 +15111,13 @@
     "totalPlays": 6,
     "uniqueSongs": 2,
     "firstAppearance": "2013-06-22"
+  },
+  {
+    "artist": "Jon Dee Graham",
+    "album": "Escape From Monster Island",
+    "totalPlays": 6,
+    "uniqueSongs": 4,
+    "firstAppearance": "2015-01-17"
   },
   {
     "artist": "Jonatha Brooke",
@@ -15092,13 +15253,6 @@
     "firstAppearance": "2015-11-18"
   },
   {
-    "artist": "Kevin Gordon",
-    "album": "Cadillac Jack's #1 Son",
-    "totalPlays": 6,
-    "uniqueSongs": 4,
-    "firstAppearance": "2015-07-18"
-  },
-  {
     "artist": "Kieran Kane",
     "album": "Dead Rekoning",
     "totalPlays": 6,
@@ -15120,6 +15274,13 @@
     "firstAppearance": "2013-12-18"
   },
   {
+    "artist": "Leon Timbo",
+    "album": "What Love's All About",
+    "totalPlays": 6,
+    "uniqueSongs": 3,
+    "firstAppearance": "2024-02-10"
+  },
+  {
     "artist": "Leonard Cohen",
     "album": "Old Ideas",
     "totalPlays": 6,
@@ -15127,11 +15288,11 @@
     "firstAppearance": "2014-09-27"
   },
   {
-    "artist": "Lizz Wright & Kenny Banks",
-    "album": "Nearness",
+    "artist": "Lori McKenna",
+    "album": "Pieces Of Me",
     "totalPlays": 6,
-    "uniqueSongs": 5,
-    "firstAppearance": "2026-10-03"
+    "uniqueSongs": 3,
+    "firstAppearance": "2017-07-22"
   },
   {
     "artist": "Loudon Wainwright III",
@@ -15160,6 +15321,13 @@
     "totalPlays": 6,
     "uniqueSongs": 3,
     "firstAppearance": "2014-10-01"
+  },
+  {
+    "artist": "Lucinda Williams",
+    "album": "World Without Tears",
+    "totalPlays": 6,
+    "uniqueSongs": 4,
+    "firstAppearance": "2013-07-13"
   },
   {
     "artist": "Luka Bloom",
@@ -15218,13 +15386,6 @@
     "firstAppearance": "2015-02-11"
   },
   {
-    "artist": "Marshall Chapman",
-    "album": "Big Lonesome",
-    "totalPlays": 6,
-    "uniqueSongs": 4,
-    "firstAppearance": "2013-07-06"
-  },
-  {
     "artist": "Marshall Crenshaw",
     "album": "From The Hellhole",
     "totalPlays": 6,
@@ -15239,18 +15400,11 @@
     "firstAppearance": "2015-05-30"
   },
   {
-    "artist": "Mary Gauthier",
-    "album": "Reckoning",
+    "artist": "Mary Hatley",
+    "album": "Game You'll Lose",
     "totalPlays": 6,
     "uniqueSongs": 6,
-    "firstAppearance": "2026-10-03"
-  },
-  {
-    "artist": "Mavis Staples",
-    "album": "Have A Little Faith",
-    "totalPlays": 6,
-    "uniqueSongs": 4,
-    "firstAppearance": "2014-07-16"
+    "firstAppearance": "2026-11-28"
   },
   {
     "artist": "Memphis Dawls",
@@ -15512,6 +15666,13 @@
     "firstAppearance": "2013-08-15"
   },
   {
+    "artist": "Rodney Crowell",
+    "album": "Then Again",
+    "totalPlays": 6,
+    "uniqueSongs": 5,
+    "firstAppearance": "2026-08-19"
+  },
+  {
     "artist": "Ron Sexsmith",
     "album": "Exit Strategy Of The Soul",
     "totalPlays": 6,
@@ -15552,6 +15713,13 @@
     "totalPlays": 6,
     "uniqueSongs": 3,
     "firstAppearance": "2014-03-12"
+  },
+  {
+    "artist": "Ry Cooder",
+    "album": "Chicken Skin Music",
+    "totalPlays": 6,
+    "uniqueSongs": 3,
+    "firstAppearance": "2015-09-16"
   },
   {
     "artist": "Ry Cooder",
@@ -15673,13 +15841,6 @@
     "firstAppearance": "2015-01-17"
   },
   {
-    "artist": "Talibah Safiya",
-    "album": "Eternal",
-    "totalPlays": 6,
-    "uniqueSongs": 4,
-    "firstAppearance": "2026-08-19"
-  },
-  {
     "artist": "Teddy Thompson",
     "album": "A Piece Of What You Need",
     "totalPlays": 6,
@@ -15715,13 +15876,6 @@
     "firstAppearance": "2013-12-04"
   },
   {
-    "artist": "The Flatlanders",
-    "album": "Hills And Valleys",
-    "totalPlays": 6,
-    "uniqueSongs": 4,
-    "firstAppearance": "2014-02-22"
-  },
-  {
     "artist": "The Jayhawks",
     "album": "Mockingbird Time",
     "totalPlays": 6,
@@ -15734,6 +15888,13 @@
     "totalPlays": 6,
     "uniqueSongs": 2,
     "firstAppearance": "2013-08-15"
+  },
+  {
+    "artist": "Tift Merritt",
+    "album": "Sugar",
+    "totalPlays": 6,
+    "uniqueSongs": 4,
+    "firstAppearance": "2026-08-19"
   },
   {
     "artist": "Tift Merritt",
@@ -15762,13 +15923,6 @@
     "totalPlays": 6,
     "uniqueSongs": 6,
     "firstAppearance": "2024-10-26"
-  },
-  {
-    "artist": "Todd Snider",
-    "album": "My Second Rodeo",
-    "totalPlays": 6,
-    "uniqueSongs": 3,
-    "firstAppearance": "2026-10-07"
   },
   {
     "artist": "Todd Snider",
@@ -15806,11 +15960,11 @@
     "firstAppearance": "2015-06-03"
   },
   {
-    "artist": "Toni Price",
-    "album": "Born To Be Blue",
+    "artist": "Twin Fiction",
+    "album": "Twin Fiction",
     "totalPlays": 6,
-    "uniqueSongs": 2,
-    "firstAppearance": "2013-11-09"
+    "uniqueSongs": 6,
+    "firstAppearance": "2026-08-22"
   },
   {
     "artist": "Valerie June",
@@ -15832,6 +15986,13 @@
     "totalPlays": 6,
     "uniqueSongs": 1,
     "firstAppearance": "2014-01-01"
+  },
+  {
+    "artist": "Walt Wilkins & The Mystiqueros",
+    "album": "Diamonds In The Sun",
+    "totalPlays": 6,
+    "uniqueSongs": 3,
+    "firstAppearance": "2015-11-21"
   },
   {
     "artist": "Warren Zevon",
@@ -15888,13 +16049,6 @@
     "totalPlays": 5,
     "uniqueSongs": 2,
     "firstAppearance": "2013-08-28"
-  },
-  {
-    "artist": "Al Anderson",
-    "album": "Pawn Shop Guitars",
-    "totalPlays": 5,
-    "uniqueSongs": 4,
-    "firstAppearance": "2023-04-26"
   },
   {
     "artist": "Alejandro Escovedo",
@@ -15958,13 +16112,6 @@
     "totalPlays": 5,
     "uniqueSongs": 3,
     "firstAppearance": "2014-04-16"
-  },
-  {
-    "artist": "Biff Rose",
-    "album": "Children Of Light",
-    "totalPlays": 5,
-    "uniqueSongs": 2,
-    "firstAppearance": "2018-03-10"
   },
   {
     "artist": "Billy Joe Shaver",
@@ -16101,6 +16248,13 @@
   },
   {
     "artist": "Catie Curtis",
+    "album": "C'mon Butterfly",
+    "totalPlays": 5,
+    "uniqueSongs": 5,
+    "firstAppearance": "2026-08-22"
+  },
+  {
+    "artist": "Catie Curtis",
     "album": "My Shirt Looks Good On You",
     "totalPlays": 5,
     "uniqueSongs": 4,
@@ -16177,25 +16331,11 @@
     "firstAppearance": "2013-11-09"
   },
   {
-    "artist": "Continental Drifters",
-    "album": "Drifted: In The Beginning And Beyond",
-    "totalPlays": 5,
-    "uniqueSongs": 3,
-    "firstAppearance": "2015-08-29"
-  },
-  {
     "artist": "Cory Branan",
     "album": "Live At The High Dive",
     "totalPlays": 5,
     "uniqueSongs": 3,
     "firstAppearance": "2016-07-13"
-  },
-  {
-    "artist": "Cory Branan",
-    "album": "You'll Live",
-    "totalPlays": 5,
-    "uniqueSongs": 4,
-    "firstAppearance": "2026-10-14"
   },
   {
     "artist": "Courtney Marie Andrews",
@@ -16269,13 +16409,6 @@
   },
   {
     "artist": "Delbert McClinton",
-    "album": "Cost Of Living",
-    "totalPlays": 5,
-    "uniqueSongs": 3,
-    "firstAppearance": "2016-07-16"
-  },
-  {
-    "artist": "Delbert McClinton",
     "album": "One Of The Fortunate Few",
     "totalPlays": 5,
     "uniqueSongs": 3,
@@ -16287,13 +16420,6 @@
     "totalPlays": 5,
     "uniqueSongs": 4,
     "firstAppearance": "2020-05-13"
-  },
-  {
-    "artist": "Dolly Varden",
-    "album": "The Dumbest Magnets",
-    "totalPlays": 5,
-    "uniqueSongs": 5,
-    "firstAppearance": "2022-07-27"
   },
   {
     "artist": "Donna The Buffalo",
@@ -16350,6 +16476,13 @@
     "totalPlays": 5,
     "uniqueSongs": 2,
     "firstAppearance": "2014-12-06"
+  },
+  {
+    "artist": "Freakwater",
+    "album": "Old Paint",
+    "totalPlays": 5,
+    "uniqueSongs": 5,
+    "firstAppearance": "2023-01-07"
   },
   {
     "artist": "Gaby Moreno",
@@ -16457,6 +16590,13 @@
     "firstAppearance": "2014-12-24"
   },
   {
+    "artist": "Holly Palmer",
+    "album": "I Confess",
+    "totalPlays": 5,
+    "uniqueSongs": 3,
+    "firstAppearance": "2023-08-19"
+  },
+  {
     "artist": "Hoyt Axton",
     "album": "Rusty Old Halo",
     "totalPlays": 5,
@@ -16542,13 +16682,6 @@
   },
   {
     "artist": "Jesse Winchester",
-    "album": "Learn To Love It",
-    "totalPlays": 5,
-    "uniqueSongs": 4,
-    "firstAppearance": "2014-04-12"
-  },
-  {
-    "artist": "Jesse Winchester",
     "album": "Live From Mountain Stage",
     "totalPlays": 5,
     "uniqueSongs": 2,
@@ -16588,6 +16721,13 @@
     "totalPlays": 5,
     "uniqueSongs": 3,
     "firstAppearance": "2014-03-01"
+  },
+  {
+    "artist": "Joan Osborne",
+    "album": "Relish Reimagined",
+    "totalPlays": 5,
+    "uniqueSongs": 5,
+    "firstAppearance": "2026-12-02"
   },
   {
     "artist": "Joe Ely",
@@ -16651,13 +16791,6 @@
     "totalPlays": 5,
     "uniqueSongs": 5,
     "firstAppearance": "2016-10-01"
-  },
-  {
-    "artist": "Jon Dee Graham",
-    "album": "Escape From Monster Island",
-    "totalPlays": 5,
-    "uniqueSongs": 4,
-    "firstAppearance": "2015-01-17"
   },
   {
     "artist": "Jonatha Brooke",
@@ -16758,13 +16891,6 @@
     "firstAppearance": "2015-11-18"
   },
   {
-    "artist": "Leon Timbo",
-    "album": "What Love's All About",
-    "totalPlays": 5,
-    "uniqueSongs": 3,
-    "firstAppearance": "2024-02-10"
-  },
-  {
     "artist": "Leonard Cohen",
     "album": "Can't Forget; A Souvenir Of The Grand Tour",
     "totalPlays": 5,
@@ -16787,17 +16913,17 @@
   },
   {
     "artist": "Little Feat",
+    "album": "Feats Don't Fail Me Now",
+    "totalPlays": 5,
+    "uniqueSongs": 3,
+    "firstAppearance": "2016-12-31"
+  },
+  {
+    "artist": "Little Feat",
     "album": "Sailin' Shoes",
     "totalPlays": 5,
     "uniqueSongs": 3,
     "firstAppearance": "2015-01-10"
-  },
-  {
-    "artist": "Lori McKenna",
-    "album": "Pieces Of Me",
-    "totalPlays": 5,
-    "uniqueSongs": 3,
-    "firstAppearance": "2017-07-22"
   },
   {
     "artist": "Lori McKenna",
@@ -16840,13 +16966,6 @@
     "totalPlays": 5,
     "uniqueSongs": 2,
     "firstAppearance": "2014-12-13"
-  },
-  {
-    "artist": "Lucinda Williams",
-    "album": "World Without Tears",
-    "totalPlays": 5,
-    "uniqueSongs": 3,
-    "firstAppearance": "2013-07-13"
   },
   {
     "artist": "Lucy Kaplansky",
@@ -16959,6 +17078,13 @@
     "totalPlays": 5,
     "uniqueSongs": 2,
     "firstAppearance": "2014-02-26"
+  },
+  {
+    "artist": "Mary Gauthier",
+    "album": "Between Daylight And Dark",
+    "totalPlays": 5,
+    "uniqueSongs": 4,
+    "firstAppearance": "2015-03-21"
   },
   {
     "artist": "Mary Lee's Corvette",
@@ -17262,13 +17388,6 @@
     "firstAppearance": "2015-11-14"
   },
   {
-    "artist": "Rodney Crowell",
-    "album": "Then Again",
-    "totalPlays": 5,
-    "uniqueSongs": 5,
-    "firstAppearance": "2026-08-19"
-  },
-  {
     "artist": "Rodney Crowell, Emmylou Harris & Vince Gill",
     "album": "Quiet About It: Tribute To Jesse Winchester",
     "totalPlays": 5,
@@ -17302,13 +17421,6 @@
     "totalPlays": 5,
     "uniqueSongs": 5,
     "firstAppearance": "2016-06-01"
-  },
-  {
-    "artist": "Ry Cooder",
-    "album": "Chicken Skin Music",
-    "totalPlays": 5,
-    "uniqueSongs": 3,
-    "firstAppearance": "2015-09-16"
   },
   {
     "artist": "Scott Miller",
@@ -17451,6 +17563,13 @@
     "firstAppearance": "2024-04-06"
   },
   {
+    "artist": "Teddy Thompson",
+    "album": "Never Be The Same",
+    "totalPlays": 5,
+    "uniqueSongs": 5,
+    "firstAppearance": "2026-08-19"
+  },
+  {
     "artist": "Tedeschi Trucks Band",
     "album": "Everybody's Talkin'",
     "totalPlays": 5,
@@ -17498,13 +17617,6 @@
     "totalPlays": 5,
     "uniqueSongs": 4,
     "firstAppearance": "2019-02-09"
-  },
-  {
-    "artist": "Tift Merritt",
-    "album": "Sugar",
-    "totalPlays": 5,
-    "uniqueSongs": 4,
-    "firstAppearance": "2026-08-19"
   },
   {
     "artist": "Tim Easton",
@@ -17605,20 +17717,6 @@
     "firstAppearance": "2013-07-31"
   },
   {
-    "artist": "Twin Fiction",
-    "album": "Twin Fiction",
-    "totalPlays": 5,
-    "uniqueSongs": 5,
-    "firstAppearance": "2026-08-22"
-  },
-  {
-    "artist": "Valerie June",
-    "album": "Brighter Blue (ext. single)",
-    "totalPlays": 5,
-    "uniqueSongs": 3,
-    "firstAppearance": "2026-09-30"
-  },
-  {
     "artist": "Van Duren",
     "album": "Are You Serious?",
     "totalPlays": 5,
@@ -17654,11 +17752,11 @@
     "firstAppearance": "2014-05-14"
   },
   {
-    "artist": "Walt Wilkins & The Mystiqueros",
-    "album": "Diamonds In The Sun",
+    "artist": "Will Sexton",
+    "album": "Move The Balance",
     "totalPlays": 5,
-    "uniqueSongs": 2,
-    "firstAppearance": "2015-11-21"
+    "uniqueSongs": 4,
+    "firstAppearance": "2022-09-24"
   },
   {
     "artist": "William Lee Ellis",
@@ -18011,13 +18109,6 @@
     "firstAppearance": "2023-11-22"
   },
   {
-    "artist": "Catie Curtis",
-    "album": "C'mon Butterfly",
-    "totalPlays": 4,
-    "uniqueSongs": 4,
-    "firstAppearance": "2026-08-22"
-  },
-  {
     "artist": "Catie Curtis & Mary Gauthier",
     "album": "Hello, Stranger",
     "totalPlays": 4,
@@ -18242,6 +18333,13 @@
     "firstAppearance": "2015-10-24"
   },
   {
+    "artist": "Floyd Mercantile",
+    "album": "Floyd Mercantile",
+    "totalPlays": 4,
+    "uniqueSongs": 4,
+    "firstAppearance": "2026-08-22"
+  },
+  {
     "artist": "Flying Burrito Brothers",
     "album": "Farther Along: The Best Of...",
     "totalPlays": 4,
@@ -18261,13 +18359,6 @@
     "totalPlays": 4,
     "uniqueSongs": 4,
     "firstAppearance": "2023-11-29"
-  },
-  {
-    "artist": "Freakwater",
-    "album": "Old Paint",
-    "totalPlays": 4,
-    "uniqueSongs": 4,
-    "firstAppearance": "2023-01-07"
   },
   {
     "artist": "Fred Eaglesmith",
@@ -18359,13 +18450,6 @@
     "totalPlays": 4,
     "uniqueSongs": 4,
     "firstAppearance": "2024-11-09"
-  },
-  {
-    "artist": "Holly Palmer",
-    "album": "I Confess",
-    "totalPlays": 4,
-    "uniqueSongs": 3,
-    "firstAppearance": "2023-08-19"
   },
   {
     "artist": "Hurray For The Riff Raff",
@@ -18485,6 +18569,13 @@
     "totalPlays": 4,
     "uniqueSongs": 1,
     "firstAppearance": "2014-05-14"
+  },
+  {
+    "artist": "Jesse Sykes & The Sweet Hereafter",
+    "album": "Forever, I've Been Being Born",
+    "totalPlays": 4,
+    "uniqueSongs": 4,
+    "firstAppearance": "2026-01-03"
   },
   {
     "artist": "Jimmy Davis",
@@ -18761,13 +18852,6 @@
   },
   {
     "artist": "Little Feat",
-    "album": "Feats Don't Fail Me Now",
-    "totalPlays": 4,
-    "uniqueSongs": 2,
-    "firstAppearance": "2016-12-31"
-  },
-  {
-    "artist": "Little Feat",
     "album": "Little Feat",
     "totalPlays": 4,
     "uniqueSongs": 4,
@@ -18893,13 +18977,6 @@
     "firstAppearance": "2022-08-10"
   },
   {
-    "artist": "Margo Cilker",
-    "album": "Little White Cross",
-    "totalPlays": 4,
-    "uniqueSongs": 4,
-    "firstAppearance": "2026-10-28"
-  },
-  {
     "artist": "Maria Muldaur",
     "album": "...And Her Garden Of Joy",
     "totalPlays": 4,
@@ -18949,11 +19026,11 @@
     "firstAppearance": "2019-07-20"
   },
   {
-    "artist": "Mary Gauthier",
-    "album": "Between Daylight And Dark",
+    "artist": "Martin Sexton",
+    "album": "Wonder Bar",
     "totalPlays": 4,
-    "uniqueSongs": 3,
-    "firstAppearance": "2015-03-21"
+    "uniqueSongs": 4,
+    "firstAppearance": "2017-05-20"
   },
   {
     "artist": "Mary Lee's Corvette",
@@ -18961,6 +19038,13 @@
     "totalPlays": 4,
     "uniqueSongs": 3,
     "firstAppearance": "2017-06-03"
+  },
+  {
+    "artist": "Mary Lee's Corvette",
+    "album": "Blood On The Tracks, Arlene Gro., NYC",
+    "totalPlays": 4,
+    "uniqueSongs": 3,
+    "firstAppearance": "2023-08-12"
   },
   {
     "artist": "Matthews Southern Comfort",
@@ -19481,13 +19565,6 @@
     "firstAppearance": "2013-09-28"
   },
   {
-    "artist": "Teddy Thompson",
-    "album": "Never Be The Same",
-    "totalPlays": 4,
-    "uniqueSongs": 4,
-    "firstAppearance": "2026-08-19"
-  },
-  {
     "artist": "Tedeschi Trucks Band",
     "album": "I Am The Moon: II. Ascension",
     "totalPlays": 4,
@@ -19712,13 +19789,6 @@
     "firstAppearance": "2013-06-22"
   },
   {
-    "artist": "Will Sexton",
-    "album": "Move The Balance",
-    "totalPlays": 4,
-    "uniqueSongs": 3,
-    "firstAppearance": "2022-09-24"
-  },
-  {
     "artist": "Will Taylor & Strings Attached",
     "album": "Collaborations",
     "totalPlays": 4,
@@ -19838,6 +19908,13 @@
     "firstAppearance": "2014-04-16"
   },
   {
+    "artist": "Anne Harris",
+    "album": "Come Hither",
+    "totalPlays": 3,
+    "uniqueSongs": 3,
+    "firstAppearance": "2024-09-11"
+  },
+  {
     "artist": "Anny Celsi",
     "album": "Tangle Free World",
     "totalPlays": 3,
@@ -19850,13 +19927,6 @@
     "totalPlays": 3,
     "uniqueSongs": 1,
     "firstAppearance": "2021-09-08"
-  },
-  {
-    "artist": "Ben Vaughn",
-    "album": "Magnetic East: The Deer Tick Sessions",
-    "totalPlays": 3,
-    "uniqueSongs": 3,
-    "firstAppearance": "2026-11-04"
   },
   {
     "artist": "Bettye LaVette",
@@ -20042,6 +20112,13 @@
   },
   {
     "artist": "Chris Smither",
+    "album": "Drive You Home Again",
+    "totalPlays": 3,
+    "uniqueSongs": 3,
+    "firstAppearance": "2014-02-01"
+  },
+  {
+    "artist": "Chris Smither",
     "album": "Small Revelations",
     "totalPlays": 3,
     "uniqueSongs": 2,
@@ -20144,6 +20221,13 @@
     "totalPlays": 3,
     "uniqueSongs": 2,
     "firstAppearance": "2018-09-08"
+  },
+  {
+    "artist": "Darrell Scott",
+    "album": "A Crooked Road",
+    "totalPlays": 3,
+    "uniqueSongs": 3,
+    "firstAppearance": "2014-10-04"
   },
   {
     "artist": "Darrell Scott",
@@ -20349,13 +20433,6 @@
     "firstAppearance": "2019-12-21"
   },
   {
-    "artist": "Floyd Mercantile",
-    "album": "Floyd Mercantile",
-    "totalPlays": 3,
-    "uniqueSongs": 3,
-    "firstAppearance": "2026-08-22"
-  },
-  {
     "artist": "Flying Burrito Brothers",
     "album": "Gilded Palace Of Sin",
     "totalPlays": 3,
@@ -20550,13 +20627,6 @@
     "totalPlays": 3,
     "uniqueSongs": 2,
     "firstAppearance": "2016-03-23"
-  },
-  {
-    "artist": "Jesse Sykes & The Sweet Hereafter",
-    "album": "Forever, I've Been Being Born",
-    "totalPlays": 3,
-    "uniqueSongs": 3,
-    "firstAppearance": "2026-01-03"
   },
   {
     "artist": "Jesse Sykes & The Sweet Hereafter",
@@ -20993,6 +21063,13 @@
     "firstAppearance": "2013-08-03"
   },
   {
+    "artist": "Lucero",
+    "album": "Nobody's Darlings",
+    "totalPlays": 3,
+    "uniqueSongs": 1,
+    "firstAppearance": "2017-02-08"
+  },
+  {
     "artist": "Lucinda Williams",
     "album": "Blessed",
     "totalPlays": 3,
@@ -21105,13 +21182,6 @@
     "firstAppearance": "2018-07-07"
   },
   {
-    "artist": "Martin Sexton",
-    "album": "Wonder Bar",
-    "totalPlays": 3,
-    "uniqueSongs": 3,
-    "firstAppearance": "2017-05-20"
-  },
-  {
     "artist": "Mary Gauthier",
     "album": "Trouble And Love",
     "totalPlays": 3,
@@ -21124,13 +21194,6 @@
     "totalPlays": 3,
     "uniqueSongs": 3,
     "firstAppearance": "2018-09-12"
-  },
-  {
-    "artist": "Mary Lee's Corvette",
-    "album": "Blood On The Tracks, Arlene Gro., NYC",
-    "totalPlays": 3,
-    "uniqueSongs": 3,
-    "firstAppearance": "2023-08-12"
   },
   {
     "artist": "McKendree Spring",
@@ -21292,6 +21355,13 @@
     "totalPlays": 3,
     "uniqueSongs": 1,
     "firstAppearance": "2014-04-02"
+  },
+  {
+    "artist": "Nicki Bluhm",
+    "album": "Measure Of A Man (single)",
+    "totalPlays": 3,
+    "uniqueSongs": 2,
+    "firstAppearance": "2026-11-14"
   },
   {
     "artist": "Norah Jones",
@@ -21553,6 +21623,13 @@
     "firstAppearance": "2026-10-14"
   },
   {
+    "artist": "Robert Plant",
+    "album": "Saving Grace: All That Glitters...",
+    "totalPlays": 3,
+    "uniqueSongs": 2,
+    "firstAppearance": "2026-11-11"
+  },
+  {
     "artist": "Robert Plant & Alison Krauss",
     "album": "Love The Coopers",
     "totalPlays": 3,
@@ -21789,6 +21866,13 @@
     "totalPlays": 3,
     "uniqueSongs": 3,
     "firstAppearance": "2017-08-26"
+  },
+  {
+    "artist": "Sugar & The Hi Lows",
+    "album": "High Roller",
+    "totalPlays": 3,
+    "uniqueSongs": 2,
+    "firstAppearance": "2022-01-26"
   },
   {
     "artist": "Susan Marshall",
@@ -22344,13 +22428,6 @@
     "firstAppearance": "2019-11-30"
   },
   {
-    "artist": "Anne Harris",
-    "album": "Come Hither",
-    "totalPlays": 2,
-    "uniqueSongs": 2,
-    "firstAppearance": "2024-09-11"
-  },
-  {
     "artist": "Arlo Guthrie",
     "album": "Lost Of The Brooklyn Cowboys",
     "totalPlays": 2,
@@ -22716,13 +22793,6 @@
   },
   {
     "artist": "Chris Smither",
-    "album": "Drive You Home Again",
-    "totalPlays": 2,
-    "uniqueSongs": 2,
-    "firstAppearance": "2014-02-01"
-  },
-  {
-    "artist": "Chris Smither",
     "album": "Time Stands Still",
     "totalPlays": 2,
     "uniqueSongs": 2,
@@ -22891,13 +22961,6 @@
   },
   {
     "artist": "Darrell Scott",
-    "album": "A Crooked Road",
-    "totalPlays": 2,
-    "uniqueSongs": 2,
-    "firstAppearance": "2014-10-04"
-  },
-  {
-    "artist": "Darrell Scott",
     "album": "Invisible Man",
     "totalPlays": 2,
     "uniqueSongs": 2,
@@ -22951,6 +23014,13 @@
     "totalPlays": 2,
     "uniqueSongs": 2,
     "firstAppearance": "2022-09-07"
+  },
+  {
+    "artist": "Davis Coen",
+    "album": "These Things Shall Pass",
+    "totalPlays": 2,
+    "uniqueSongs": 1,
+    "firstAppearance": "2025-05-03"
   },
   {
     "artist": "Dayna Kurtz",
@@ -23140,6 +23210,13 @@
     "totalPlays": 2,
     "uniqueSongs": 2,
     "firstAppearance": "2025-11-01"
+  },
+  {
+    "artist": "Elvis Costello & The Attractions",
+    "album": "Almost Blue",
+    "totalPlays": 2,
+    "uniqueSongs": 1,
+    "firstAppearance": "2021-10-30"
   },
   {
     "artist": "Elvis Costello & The Attractions",
@@ -23378,6 +23455,13 @@
     "totalPlays": 2,
     "uniqueSongs": 2,
     "firstAppearance": "2014-12-20"
+  },
+  {
+    "artist": "Greg Trooper",
+    "album": "Upside-Down Town",
+    "totalPlays": 2,
+    "uniqueSongs": 2,
+    "firstAppearance": "2023-08-30"
   },
   {
     "artist": "Grin",
@@ -23805,6 +23889,13 @@
     "totalPlays": 2,
     "uniqueSongs": 2,
     "firstAppearance": "2014-08-02"
+  },
+  {
+    "artist": "John Hiatt",
+    "album": "Walk On",
+    "totalPlays": 2,
+    "uniqueSongs": 2,
+    "firstAppearance": "2013-09-28"
   },
   {
     "artist": "John Hiatt",
@@ -24305,13 +24396,6 @@
   },
   {
     "artist": "Lucero",
-    "album": "Nobody's Darlings",
-    "totalPlays": 2,
-    "uniqueSongs": 1,
-    "firstAppearance": "2017-02-08"
-  },
-  {
-    "artist": "Lucero",
     "album": "Rebels, Rogues And Sworn Brothers",
     "totalPlays": 2,
     "uniqueSongs": 2,
@@ -24444,6 +24528,13 @@
     "firstAppearance": "2013-12-28"
   },
   {
+    "artist": "Marcella Simien",
+    "album": "Vishuddha (Live In The Green Room)",
+    "totalPlays": 2,
+    "uniqueSongs": 2,
+    "firstAppearance": "2025-11-26"
+  },
+  {
     "artist": "Marcia Ball",
     "album": "Peace Love & BBQ",
     "totalPlays": 2,
@@ -24505,6 +24596,13 @@
     "totalPlays": 2,
     "uniqueSongs": 2,
     "firstAppearance": "2021-12-04"
+  },
+  {
+    "artist": "Mark-Almond",
+    "album": "Mark Almond II",
+    "totalPlays": 2,
+    "uniqueSongs": 2,
+    "firstAppearance": "2023-11-11"
   },
   {
     "artist": "Mark-Almond",
@@ -24661,13 +24759,6 @@
     "firstAppearance": "2014-09-27"
   },
   {
-    "artist": "Miko Marks",
-    "album": "Hell Or High Water",
-    "totalPlays": 2,
-    "uniqueSongs": 2,
-    "firstAppearance": "2026-11-04"
-  },
-  {
     "artist": "Milk Carton Kids",
     "album": "Christmas In A Minor Key",
     "totalPlays": 2,
@@ -24750,6 +24841,13 @@
     "totalPlays": 2,
     "uniqueSongs": 2,
     "firstAppearance": "2016-02-27"
+  },
+  {
+    "artist": "Nathan Graham",
+    "album": "Saint Of Second Chances",
+    "totalPlays": 2,
+    "uniqueSongs": 2,
+    "firstAppearance": "2026-02-28"
   },
   {
     "artist": "Neil Young",
@@ -25502,13 +25600,6 @@
   },
   {
     "artist": "Sugar & The Hi Lows",
-    "album": "High Roller",
-    "totalPlays": 2,
-    "uniqueSongs": 2,
-    "firstAppearance": "2022-01-26"
-  },
-  {
-    "artist": "Sugar & The Hi Lows",
     "album": "Shangri La",
     "totalPlays": 2,
     "uniqueSongs": 2,
@@ -25688,6 +25779,13 @@
     "totalPlays": 2,
     "uniqueSongs": 1,
     "firstAppearance": "2018-07-11"
+  },
+  {
+    "artist": "The Beatles",
+    "album": "Past Masters, Vol. 1",
+    "totalPlays": 2,
+    "uniqueSongs": 2,
+    "firstAppearance": "2021-01-16"
   },
   {
     "artist": "The Beatles",
@@ -27097,6 +27195,13 @@
     "firstAppearance": "2022-03-09"
   },
   {
+    "artist": "Brandi Carlile & I'm",
+    "album": "Coat Of Many Colors (ext. single)",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-12-16"
+  },
+  {
     "artist": "Brandon Kinder",
     "album": "Family Nog, Vol. 3",
     "totalPlays": 1,
@@ -27433,6 +27538,13 @@
     "firstAppearance": "2023-07-22"
   },
   {
+    "artist": "Cassandra Wilson",
+    "album": "Travelin' Miles",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-11-18"
+  },
+  {
     "artist": "Catie Curtis",
     "album": "A Crash Course In Roses",
     "totalPlays": 1,
@@ -27650,13 +27762,6 @@
     "firstAppearance": "2025-05-10"
   },
   {
-    "artist": "Circle Birds",
-    "album": "Circle Birds",
-    "totalPlays": 1,
-    "uniqueSongs": 1,
-    "firstAppearance": "2026-11-11"
-  },
-  {
     "artist": "Colin Brooks, John Chipman & Kelley Mickwee",
     "album": "Birds Of A Feather",
     "totalPlays": 1,
@@ -27746,6 +27851,13 @@
     "totalPlays": 1,
     "uniqueSongs": 1,
     "firstAppearance": "2018-05-26"
+  },
+  {
+    "artist": "Corey Harris",
+    "album": "Daily Bread",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-11-21"
   },
   {
     "artist": "Cory Branan",
@@ -27986,6 +28098,13 @@
     "firstAppearance": "2020-07-08"
   },
   {
+    "artist": "Darden Smith",
+    "album": "Love Callin'",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-11-21"
+  },
+  {
     "artist": "Darden Smith & Boo Hewerdine",
     "album": "Evidence",
     "totalPlays": 1,
@@ -28196,13 +28315,6 @@
     "firstAppearance": "2014-07-19"
   },
   {
-    "artist": "Davis Coen",
-    "album": "These Things Shall Pass",
-    "totalPlays": 1,
-    "uniqueSongs": 1,
-    "firstAppearance": "2025-05-03"
-  },
-  {
     "artist": "Dayna Kurtz",
     "album": "2/19/11",
     "totalPlays": 1,
@@ -28365,6 +28477,13 @@
   },
   {
     "artist": "Delbert McClinton",
+    "album": "KGSR's Broadcasts, Vol. 6",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-11-25"
+  },
+  {
+    "artist": "Delbert McClinton",
     "album": "Outdated Emotions",
     "totalPlays": 1,
     "uniqueSongs": 1,
@@ -28432,6 +28551,13 @@
     "totalPlays": 1,
     "uniqueSongs": 1,
     "firstAppearance": "2023-03-08"
+  },
+  {
+    "artist": "Donovan",
+    "album": "Fairy Tale",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-12-05"
   },
   {
     "artist": "Donovan",
@@ -28644,6 +28770,13 @@
     "firstAppearance": "2016-12-24"
   },
   {
+    "artist": "Elizabeth Cook & Wynona",
+    "album": "Great Television",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-11-14"
+  },
+  {
     "artist": "Elizabeth King & The Gospel Souls",
     "album": "Livng In The Last Days",
     "totalPlays": 1,
@@ -28684,13 +28817,6 @@
     "totalPlays": 1,
     "uniqueSongs": 1,
     "firstAppearance": "2024-07-27"
-  },
-  {
-    "artist": "Elvis Costello & The Attractions",
-    "album": "Almost Blue",
-    "totalPlays": 1,
-    "uniqueSongs": 1,
-    "firstAppearance": "2021-10-30"
   },
   {
     "artist": "Elvis Costello & The Imposters",
@@ -29099,6 +29225,13 @@
     "firstAppearance": "2024-05-01"
   },
   {
+    "artist": "Gaby Moreno",
+    "album": "X mi, Vol. 1",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-11-28"
+  },
+  {
     "artist": "Gamble Brothers Band",
     "album": "Coninuator",
     "totalPlays": 1,
@@ -29391,13 +29524,6 @@
     "totalPlays": 1,
     "uniqueSongs": 1,
     "firstAppearance": "2017-11-04"
-  },
-  {
-    "artist": "Greg Trooper",
-    "album": "Upside-Down Town",
-    "totalPlays": 1,
-    "uniqueSongs": 1,
-    "firstAppearance": "2023-08-30"
   },
   {
     "artist": "Gretchen Peters",
@@ -29869,6 +29995,13 @@
     "firstAppearance": "2025-03-19"
   },
   {
+    "artist": "Jeb Loy Nichols",
+    "album": "This House Is Empty Without You",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-12-12"
+  },
+  {
     "artist": "Jeb Loy Nichols and Cold Diamond & Mink",
     "album": "The House Is Empty Without You",
     "totalPlays": 1,
@@ -30157,6 +30290,13 @@
   },
   {
     "artist": "Jim Lauderdale",
+    "album": "Soul Searching, Vol. 1 - Memphis",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-11-25"
+  },
+  {
+    "artist": "Jim Lauderdale",
     "album": "Soul Searching/ Memphis",
     "totalPlays": 1,
     "uniqueSongs": 1,
@@ -30308,6 +30448,13 @@
     "totalPlays": 1,
     "uniqueSongs": 1,
     "firstAppearance": "2017-12-27"
+  },
+  {
+    "artist": "Joan Armatrading",
+    "album": "The Key",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-11-21"
   },
   {
     "artist": "Joan Armatrading",
@@ -30497,13 +30644,6 @@
     "totalPlays": 1,
     "uniqueSongs": 1,
     "firstAppearance": "2014-01-25"
-  },
-  {
-    "artist": "John Hiatt",
-    "album": "Walk On",
-    "totalPlays": 1,
-    "uniqueSongs": 1,
-    "firstAppearance": "2013-09-28"
   },
   {
     "artist": "John Hiatt",
@@ -31473,6 +31613,13 @@
   },
   {
     "artist": "Linda Gail Lewis & Robbie Fulks",
+    "album": "Wild, Wild, Wild",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-12-09"
+  },
+  {
+    "artist": "Linda Gail Lewis & Robbie Fulks",
     "album": "Wild, Wild, Wild!!!",
     "totalPlays": 1,
     "uniqueSongs": 1,
@@ -31561,6 +31708,13 @@
     "totalPlays": 1,
     "uniqueSongs": 1,
     "firstAppearance": "2015-07-18"
+  },
+  {
+    "artist": "Los Lobos",
+    "album": "The Town And The City",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-12-12"
   },
   {
     "artist": "Loudon Wainwright",
@@ -31844,6 +31998,13 @@
   },
   {
     "artist": "Luther Dickinson",
+    "album": "Dead Blues Vol. I",
+    "totalPlays": 1,
+    "uniqueSongs": 1,
+    "firstAppearance": "2026-12-12"
+  },
+  {
+    "artist": "Luther Dickinson",
     "album": "Dead Blues, Vol.. 1",
     "totalPlays": 1,
     "uniqueSongs": 1,
@@ -32018,13 +32179,6 @@
     "firstAppearance": "2024-10-23"
   },
   {
-    "artist": "Marcella Simien",
-    "album": "Vishuddha (Live In The Green Room)",
-    "totalPlays": 1,
-    "uniqueSongs": 1,
-    "firstAppearance": "2025-11-26"
-  },
-  {
     "artist": "Marcia Ball",
     "album": "Gatorythms",
     "totalPlays": 1,
@@ -32156,13 +32310,6 @@
     "totalPlays": 1,
     "uniqueSongs": 1,
     "firstAppearance": "2024-08-07"
-  },
-  {
-    "artist": "Mark-Almond",
-    "album": "Mark Almond II",
-    "totalPlays": 1,
-    "uniqueSongs": 1,
-    "firstAppearance": "2023-11-11"
   },
   {
     "artist": "Mark-Almond",
@@ -32877,13 +33024,6 @@
     "totalPlays": 1,
     "uniqueSongs": 1,
     "firstAppearance": "2021-09-11"
-  },
-  {
-    "artist": "Nathan Graham",
-    "album": "Saint Of Second Chances",
-    "totalPlays": 1,
-    "uniqueSongs": 1,
-    "firstAppearance": "2026-02-28"
   },
   {
     "artist": "Nathaniel Rateliff",
@@ -33920,13 +34060,6 @@
     "totalPlays": 1,
     "uniqueSongs": 1,
     "firstAppearance": "2022-06-25"
-  },
-  {
-    "artist": "Robert Plant",
-    "album": "Saving Grace: All That Glitters...",
-    "totalPlays": 1,
-    "uniqueSongs": 1,
-    "firstAppearance": "2026-11-11"
   },
   {
     "artist": "Robert Plant & Alison Krauss",
@@ -35208,13 +35341,6 @@
     "totalPlays": 1,
     "uniqueSongs": 1,
     "firstAppearance": "2020-04-29"
-  },
-  {
-    "artist": "The Beatles",
-    "album": "Past Masters, Vol. 1",
-    "totalPlays": 1,
-    "uniqueSongs": 1,
-    "firstAppearance": "2021-01-16"
   },
   {
     "artist": "The Beatles",
