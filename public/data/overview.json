@@ -1,37 +1,37 @@
 {
-  "lastUpdated": "2026-11-14T06:00:10.731Z",
-  "latestEpisodeId": "4423069433994810612",
-  "totalEpisodes": 1344,
-  "totalSongPlays": 37659,
-  "uniqueArtists": 1292,
-  "uniqueAlbums": 5199,
-  "uniqueSongs": 16285,
-  "oneSpinArtists": 239,
-  "oneSpinSongs": 6996,
+  "lastUpdated": "2026-12-31T14:38:45.267Z",
+  "latestEpisodeId": "5893879308474348908",
+  "totalEpisodes": 1358,
+  "totalSongPlays": 38077,
+  "uniqueArtists": 1310,
+  "uniqueAlbums": 5233,
+  "uniqueSongs": 16437,
+  "oneSpinArtists": 247,
+  "oneSpinSongs": 7046,
   "dateRange": {
     "earliest": "2013-06-22",
-    "latest": "2026-11-11"
+    "latest": "2026-12-30"
   },
   "topArtists": [
     {
       "name": "Todd Snider",
-      "plays": 308
+      "plays": 311
     },
     {
       "name": "Bob Dylan",
-      "plays": 271
+      "plays": 272
     },
     {
       "name": "Lucinda Williams",
-      "plays": 221
+      "plays": 222
     },
     {
       "name": "Jim Lauderdale",
-      "plays": 214
+      "plays": 216
     },
     {
       "name": "John Prine",
-      "plays": 199
+      "plays": 200
     },
     {
       "name": "Steve Forbert",
@@ -42,16 +42,16 @@
       "plays": 183
     },
     {
+      "name": "Dan Montgomery",
+      "plays": 180
+    },
+    {
       "name": "Rob Jungklas",
       "plays": 180
     },
     {
       "name": "Bonnie Raitt",
-      "plays": 177
-    },
-    {
-      "name": "Rodney Crowell",
-      "plays": 175
+      "plays": 179
     }
   ],
   "topSongs": [
@@ -197,9 +197,9 @@
     },
     {
       "year": "2026",
-      "episodeCount": 86,
-      "songCount": 2466,
-      "uniqueArtists": 726
+      "episodeCount": 100,
+      "songCount": 2884,
+      "uniqueArtists": 765
     }
   ]
 }
